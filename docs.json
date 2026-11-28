@@ -1279,7 +1279,7 @@
           "id": "case-01",
           "num": 1,
           "name": "",
-          "sub": "Cardiothoracic surgery",
+          "sub": "Orthopaedic surgery",
           "desc": "",
           "lecturer": "",
           "day": "",
@@ -1293,7 +1293,7 @@
           "id": "case-02",
           "num": 2,
           "name": "",
-          "sub": "Orthopaedic surgery",
+          "sub": "General surgery",
           "desc": "",
           "lecturer": "",
           "day": "",
@@ -1306,8 +1306,8 @@
         {
           "id": "case-03",
           "num": 3,
-          "name": "Laparoscopic LAR + colostomy",
-          "sub": "General surgery",
+          "name": "Posterior spinal fusion + O-arm (osteoporotic fracture)",
+          "sub": "Orthopaedic surgery",
           "desc": "",
           "lecturer": "",
           "day": "",
@@ -1317,8 +1317,13 @@
           "docs": [
             {
               "label": "รายงาน",
-              "tracking": "03-6911835_lap-lar-colostomy.pdf",
-              "url": "https://kttwatt.github.io/periop-mu55/slides/case/03-6911835_lap-lar-colostomy.pdf"
+              "tracking": "03-6911803_spinal-fusion-oarm-report.pdf",
+              "url": "https://kttwatt.github.io/periop-mu55/slides/case/03-6911803_spinal-fusion-oarm-report.pdf"
+            },
+            {
+              "label": "Slides",
+              "tracking": "03-6911803_spinal-fusion-oarm-slides.pdf",
+              "url": "https://kttwatt.github.io/periop-mu55/slides/case/03-6911803_spinal-fusion-oarm-slides.pdf"
             }
           ],
           "status": "ok"
@@ -1327,7 +1332,7 @@
           "id": "case-04",
           "num": 4,
           "name": "",
-          "sub": "Eye surgery",
+          "sub": "General surgery",
           "desc": "",
           "lecturer": "",
           "day": "",
@@ -1340,6 +1345,20 @@
         {
           "id": "case-05",
           "num": 5,
+          "name": "",
+          "sub": "Ear-Nose and Throat surgery",
+          "desc": "",
+          "lecturer": "",
+          "day": "",
+          "qrange": "",
+          "qcount": "",
+          "exam": "case",
+          "docs": [],
+          "status": "pending"
+        },
+        {
+          "id": "case-06",
+          "num": 6,
           "name": "BipoLEP (ต่อมลูกหมากผ่านท่อปัสสาวะ)",
           "sub": "Urology surgery",
           "desc": "",
@@ -1351,31 +1370,17 @@
           "docs": [
             {
               "label": "รายงาน",
-              "tracking": "05-6911806_bipolep-prostate.pdf",
-              "url": "https://kttwatt.github.io/periop-mu55/slides/case/05-6911806_bipolep-prostate.pdf"
+              "tracking": "06-6911806_bipolep-prostate.pdf",
+              "url": "https://kttwatt.github.io/periop-mu55/slides/case/06-6911806_bipolep-prostate.pdf"
             }
           ],
           "status": "ok"
         },
         {
-          "id": "case-06",
-          "num": 6,
-          "name": "",
-          "sub": "Obstetrics surgery",
-          "desc": "",
-          "lecturer": "",
-          "day": "",
-          "qrange": "",
-          "qcount": "",
-          "exam": "case",
-          "docs": [],
-          "status": "pending"
-        },
-        {
           "id": "case-07",
           "num": 7,
           "name": "",
-          "sub": "Obstetrics surgery",
+          "sub": "Cardiothoracic surgery",
           "desc": "",
           "lecturer": "",
           "day": "",
@@ -1389,7 +1394,7 @@
           "id": "case-08",
           "num": 8,
           "name": "",
-          "sub": "Obstetrics surgery",
+          "sub": "Eye surgery",
           "desc": "",
           "lecturer": "",
           "day": "",
@@ -1402,21 +1407,7 @@
         {
           "id": "case-09",
           "num": 9,
-          "name": "",
-          "sub": "Orthopaedic surgery",
-          "desc": "",
-          "lecturer": "",
-          "day": "",
-          "qrange": "",
-          "qcount": "",
-          "exam": "case",
-          "docs": [],
-          "status": "pending"
-        },
-        {
-          "id": "case-10",
-          "num": 10,
-          "name": "Total mastectomy + SLNB",
+          "name": "Right NSM + SLNB + IBR",
           "sub": "General surgery",
           "desc": "",
           "lecturer": "",
@@ -1427,37 +1418,45 @@
           "docs": [
             {
               "label": "รายงาน",
-              "tracking": "10-6911826_mastectomy-slnb.pdf",
-              "url": "https://kttwatt.github.io/periop-mu55/slides/case/10-6911826_mastectomy-slnb.pdf"
+              "tracking": "09-6911809_right-nsm-slnb-ibr.pdf",
+              "url": "https://kttwatt.github.io/periop-mu55/slides/case/09-6911809_right-nsm-slnb-ibr.pdf"
             }
           ],
           "status": "ok"
         },
         {
-          "id": "case-11",
-          "num": 11,
-          "name": "Tympanoplasty (ปะเยื่อแก้วหู)",
-          "sub": "Ear-Nose and Throat surgery",
+          "id": "case-10",
+          "num": 10,
+          "name": "",
+          "sub": "Urology surgery",
           "desc": "",
           "lecturer": "",
           "day": "",
           "qrange": "",
           "qcount": "",
           "exam": "case",
-          "docs": [
-            {
-              "label": "รายงาน",
-              "tracking": "11-6911829_tympanoplasty.pdf",
-              "url": "https://kttwatt.github.io/periop-mu55/slides/case/11-6911829_tympanoplasty.pdf"
-            }
-          ],
-          "status": "ok"
+          "docs": [],
+          "status": "pending"
+        },
+        {
+          "id": "case-11",
+          "num": 11,
+          "name": "",
+          "sub": "General surgery",
+          "desc": "",
+          "lecturer": "",
+          "day": "",
+          "qrange": "",
+          "qcount": "",
+          "exam": "case",
+          "docs": [],
+          "status": "pending"
         },
         {
           "id": "case-12",
           "num": 12,
           "name": "",
-          "sub": "Ear-Nose and Throat surgery",
+          "sub": "Neurology surgery",
           "desc": "",
           "lecturer": "",
           "day": "",
@@ -1471,7 +1470,7 @@
           "id": "case-13",
           "num": 13,
           "name": "",
-          "sub": "Eye surgery",
+          "sub": "Obstetrics surgery",
           "desc": "",
           "lecturer": "",
           "day": "",
@@ -1485,7 +1484,7 @@
           "id": "case-14",
           "num": 14,
           "name": "",
-          "sub": "Eye surgery",
+          "sub": "Ear-Nose and Throat surgery",
           "desc": "",
           "lecturer": "",
           "day": "",
@@ -1499,7 +1498,7 @@
           "id": "case-15",
           "num": 15,
           "name": "",
-          "sub": "Neurology surgery",
+          "sub": "Eye surgery",
           "desc": "",
           "lecturer": "",
           "day": "",
@@ -1513,7 +1512,7 @@
           "id": "case-16",
           "num": 16,
           "name": "",
-          "sub": "Neurology surgery",
+          "sub": "Obstetrics surgery",
           "desc": "",
           "lecturer": "",
           "day": "",
@@ -1527,7 +1526,7 @@
           "id": "case-17",
           "num": 17,
           "name": "",
-          "sub": "Eye surgery",
+          "sub": "General surgery",
           "desc": "",
           "lecturer": "",
           "day": "",
@@ -1541,7 +1540,7 @@
           "id": "case-18",
           "num": 18,
           "name": "",
-          "sub": "General surgery",
+          "sub": "Urology surgery",
           "desc": "",
           "lecturer": "",
           "day": "",
@@ -1555,7 +1554,7 @@
           "id": "case-19",
           "num": 19,
           "name": "",
-          "sub": "General surgery",
+          "sub": "Ear-Nose and Throat surgery",
           "desc": "",
           "lecturer": "",
           "day": "",
@@ -1569,7 +1568,7 @@
           "id": "case-20",
           "num": 20,
           "name": "",
-          "sub": "General surgery",
+          "sub": "Urology surgery",
           "desc": "",
           "lecturer": "",
           "day": "",
@@ -1583,7 +1582,7 @@
           "id": "case-21",
           "num": 21,
           "name": "",
-          "sub": "Urology surgery",
+          "sub": "Cardiothoracic surgery",
           "desc": "",
           "lecturer": "",
           "day": "",
@@ -1597,7 +1596,7 @@
           "id": "case-22",
           "num": 22,
           "name": "",
-          "sub": "Obstetrics surgery",
+          "sub": "Eye surgery",
           "desc": "",
           "lecturer": "",
           "day": "",
@@ -1611,7 +1610,7 @@
           "id": "case-23",
           "num": 23,
           "name": "",
-          "sub": "General surgery",
+          "sub": "Neurology surgery",
           "desc": "",
           "lecturer": "",
           "day": "",
@@ -1625,7 +1624,7 @@
           "id": "case-24",
           "num": 24,
           "name": "",
-          "sub": "Cardiothoracic surgery",
+          "sub": "Neurology surgery",
           "desc": "",
           "lecturer": "",
           "day": "",
@@ -1639,7 +1638,7 @@
           "id": "case-25",
           "num": 25,
           "name": "",
-          "sub": "General surgery",
+          "sub": "Neurology surgery",
           "desc": "",
           "lecturer": "",
           "day": "",
@@ -1652,22 +1651,28 @@
         {
           "id": "case-26",
           "num": 26,
-          "name": "",
-          "sub": "Neurology surgery",
+          "name": "Total mastectomy + SLNB",
+          "sub": "General surgery",
           "desc": "",
           "lecturer": "",
           "day": "",
           "qrange": "",
           "qcount": "",
           "exam": "case",
-          "docs": [],
-          "status": "pending"
+          "docs": [
+            {
+              "label": "รายงาน",
+              "tracking": "26-6911826_mastectomy-slnb.pdf",
+              "url": "https://kttwatt.github.io/periop-mu55/slides/case/26-6911826_mastectomy-slnb.pdf"
+            }
+          ],
+          "status": "ok"
         },
         {
           "id": "case-27",
           "num": 27,
           "name": "",
-          "sub": "Cardiothoracic surgery",
+          "sub": "General surgery",
           "desc": "",
           "lecturer": "",
           "day": "",
@@ -1681,7 +1686,7 @@
           "id": "case-28",
           "num": 28,
           "name": "",
-          "sub": "Urology surgery",
+          "sub": "Ear-Nose and Throat surgery",
           "desc": "",
           "lecturer": "",
           "day": "",
@@ -1694,8 +1699,8 @@
         {
           "id": "case-29",
           "num": 29,
-          "name": "Scoliosis spinal fusion + O-arm",
-          "sub": "Orthopaedic surgery",
+          "name": "Tympanoplasty (ปะเยื่อแก้วหู)",
+          "sub": "Ear-Nose and Throat surgery",
           "desc": "",
           "lecturer": "",
           "day": "",
@@ -1705,8 +1710,8 @@
           "docs": [
             {
               "label": "รายงาน",
-              "tracking": "29-6911842_scoliosis-spinal-fusion-oarm.pdf",
-              "url": "https://kttwatt.github.io/periop-mu55/slides/case/29-6911842_scoliosis-spinal-fusion-oarm.pdf"
+              "tracking": "29-6911829_tympanoplasty.pdf",
+              "url": "https://kttwatt.github.io/periop-mu55/slides/case/29-6911829_tympanoplasty.pdf"
             }
           ],
           "status": "ok"
@@ -1715,7 +1720,7 @@
           "id": "case-30",
           "num": 30,
           "name": "",
-          "sub": "Orthopaedic surgery",
+          "sub": "General surgery",
           "desc": "",
           "lecturer": "",
           "day": "",
@@ -1729,7 +1734,7 @@
           "id": "case-31",
           "num": 31,
           "name": "",
-          "sub": "Urology surgery",
+          "sub": "Cardiothoracic surgery",
           "desc": "",
           "lecturer": "",
           "day": "",
@@ -1743,7 +1748,7 @@
           "id": "case-32",
           "num": 32,
           "name": "",
-          "sub": "Orthopaedic surgery",
+          "sub": "Cardiothoracic surgery",
           "desc": "",
           "lecturer": "",
           "day": "",
@@ -1757,7 +1762,7 @@
           "id": "case-33",
           "num": 33,
           "name": "",
-          "sub": "General surgery",
+          "sub": "Orthopaedic surgery",
           "desc": "",
           "lecturer": "",
           "day": "",
@@ -1784,8 +1789,8 @@
         {
           "id": "case-35",
           "num": 35,
-          "name": "Posterior spinal fusion + O-arm (osteoporotic fracture)",
-          "sub": "Orthopaedic surgery",
+          "name": "Laparoscopic LAR + colostomy",
+          "sub": "General surgery",
           "desc": "",
           "lecturer": "",
           "day": "",
@@ -1795,13 +1800,8 @@
           "docs": [
             {
               "label": "รายงาน",
-              "tracking": "35-6911803_spinal-fusion-oarm-report.pdf",
-              "url": "https://kttwatt.github.io/periop-mu55/slides/case/35-6911803_spinal-fusion-oarm-report.pdf"
-            },
-            {
-              "label": "Slides",
-              "tracking": "35-6911803_spinal-fusion-oarm-slides.pdf",
-              "url": "https://kttwatt.github.io/periop-mu55/slides/case/35-6911803_spinal-fusion-oarm-slides.pdf"
+              "tracking": "35-6911835_lap-lar-colostomy.pdf",
+              "url": "https://kttwatt.github.io/periop-mu55/slides/case/35-6911835_lap-lar-colostomy.pdf"
             }
           ],
           "status": "ok"
@@ -1810,7 +1810,7 @@
           "id": "case-36",
           "num": 36,
           "name": "",
-          "sub": "General surgery",
+          "sub": "Orthopaedic surgery",
           "desc": "",
           "lecturer": "",
           "day": "",
@@ -1824,7 +1824,7 @@
           "id": "case-37",
           "num": 37,
           "name": "",
-          "sub": "Cardiothoracic surgery",
+          "sub": "Eye surgery",
           "desc": "",
           "lecturer": "",
           "day": "",
@@ -1838,7 +1838,7 @@
           "id": "case-38",
           "num": 38,
           "name": "",
-          "sub": "Ear-Nose and Throat surgery",
+          "sub": "Obstetrics surgery",
           "desc": "",
           "lecturer": "",
           "day": "",
@@ -1851,7 +1851,7 @@
         {
           "id": "case-39",
           "num": 39,
-          "name": "Right NSM + SLNB + IBR",
+          "name": "",
           "sub": "General surgery",
           "desc": "",
           "lecturer": "",
@@ -1859,20 +1859,14 @@
           "qrange": "",
           "qcount": "",
           "exam": "case",
-          "docs": [
-            {
-              "label": "รายงาน",
-              "tracking": "39-6911809_right-nsm-slnb-ibr.pdf",
-              "url": "https://kttwatt.github.io/periop-mu55/slides/case/39-6911809_right-nsm-slnb-ibr.pdf"
-            }
-          ],
-          "status": "ok"
+          "docs": [],
+          "status": "pending"
         },
         {
           "id": "case-40",
           "num": 40,
           "name": "",
-          "sub": "Neurology surgery",
+          "sub": "Cardiothoracic surgery",
           "desc": "",
           "lecturer": "",
           "day": "",
@@ -1899,22 +1893,28 @@
         {
           "id": "case-42",
           "num": 42,
-          "name": "",
-          "sub": "Obstetrics surgery",
+          "name": "Scoliosis spinal fusion + O-arm",
+          "sub": "Orthopaedic surgery",
           "desc": "",
           "lecturer": "",
           "day": "",
           "qrange": "",
           "qcount": "",
           "exam": "case",
-          "docs": [],
-          "status": "pending"
+          "docs": [
+            {
+              "label": "รายงาน",
+              "tracking": "42-6911842_scoliosis-spinal-fusion-oarm.pdf",
+              "url": "https://kttwatt.github.io/periop-mu55/slides/case/42-6911842_scoliosis-spinal-fusion-oarm.pdf"
+            }
+          ],
+          "status": "ok"
         },
         {
           "id": "case-43",
           "num": 43,
           "name": "",
-          "sub": "Cardiothoracic surgery",
+          "sub": "General surgery",
           "desc": "",
           "lecturer": "",
           "day": "",
@@ -1928,7 +1928,7 @@
           "id": "case-44",
           "num": 44,
           "name": "",
-          "sub": "General surgery",
+          "sub": "Orthopaedic surgery",
           "desc": "",
           "lecturer": "",
           "day": "",
@@ -1942,7 +1942,7 @@
           "id": "case-45",
           "num": 45,
           "name": "",
-          "sub": "Ear-Nose and Throat surgery",
+          "sub": "Obstetrics surgery",
           "desc": "",
           "lecturer": "",
           "day": "",
@@ -1956,7 +1956,7 @@
           "id": "case-46",
           "num": 46,
           "name": "",
-          "sub": "Cardiothoracic surgery",
+          "sub": "Obstetrics surgery",
           "desc": "",
           "lecturer": "",
           "day": "",
@@ -1984,7 +1984,7 @@
           "id": "case-48",
           "num": 48,
           "name": "",
-          "sub": "Ear-Nose and Throat surgery",
+          "sub": "Cardiothoracic surgery",
           "desc": "",
           "lecturer": "",
           "day": "",

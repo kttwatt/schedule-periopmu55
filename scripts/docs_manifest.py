@@ -89,21 +89,21 @@ CASE_ROSTER = {
 }
 
 CASE_DOCS = {
-    3: {"topic": "Laparoscopic LAR + colostomy", "sid": "6911835",
-        "files": [("03-6911835_lap-lar-colostomy.pdf", "รายงาน")]},
-    5: {"topic": "BipoLEP (ต่อมลูกหมากผ่านท่อปัสสาวะ)", "sid": "6911806",
-        "files": [("05-6911806_bipolep-prostate.pdf", "รายงาน")]},
-    10: {"topic": "Total mastectomy + SLNB", "sid": "6911826",
-         "files": [("10-6911826_mastectomy-slnb.pdf", "รายงาน")]},
-    11: {"topic": "Tympanoplasty (ปะเยื่อแก้วหู)", "sid": "6911829",
-         "files": [("11-6911829_tympanoplasty.pdf", "รายงาน")]},
-    29: {"topic": "Scoliosis spinal fusion + O-arm", "sid": "6911842",
-         "files": [("29-6911842_scoliosis-spinal-fusion-oarm.pdf", "รายงาน")]},
-    35: {"topic": "Posterior spinal fusion + O-arm (osteoporotic fracture)", "sid": "6911803",
-         "files": [("35-6911803_spinal-fusion-oarm-report.pdf", "รายงาน"),
-                   ("35-6911803_spinal-fusion-oarm-slides.pdf", "Slides")]},
-    39: {"topic": "Right NSM + SLNB + IBR", "sid": "6911809",
-         "files": [("39-6911809_right-nsm-slnb-ibr.pdf", "รายงาน")]},
+    3: {"topic": "Posterior spinal fusion + O-arm (osteoporotic fracture)", "sid": "6911803",
+        "files": [("03-6911803_spinal-fusion-oarm-report.pdf", "รายงาน"),
+                  ("03-6911803_spinal-fusion-oarm-slides.pdf", "Slides")]},
+    6: {"topic": "BipoLEP (ต่อมลูกหมากผ่านท่อปัสสาวะ)", "sid": "6911806",
+        "files": [("06-6911806_bipolep-prostate.pdf", "รายงาน")]},
+    9: {"topic": "Right NSM + SLNB + IBR", "sid": "6911809",
+        "files": [("09-6911809_right-nsm-slnb-ibr.pdf", "รายงาน")]},
+    26: {"topic": "Total mastectomy + SLNB", "sid": "6911826",
+         "files": [("26-6911826_mastectomy-slnb.pdf", "รายงาน")]},
+    29: {"topic": "Tympanoplasty (ปะเยื่อแก้วหู)", "sid": "6911829",
+         "files": [("29-6911829_tympanoplasty.pdf", "รายงาน")]},
+    35: {"topic": "Laparoscopic LAR + colostomy", "sid": "6911835",
+         "files": [("35-6911835_lap-lar-colostomy.pdf", "รายงาน")]},
+    42: {"topic": "Scoliosis spinal fusion + O-arm", "sid": "6911842",
+         "files": [("42-6911842_scoliosis-spinal-fusion-oarm.pdf", "รายงาน")]},
 }
 
 ADDITIONAL_CASE_DOCS = [
