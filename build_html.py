@@ -1230,6 +1230,16 @@ body.docs-mode #fabToday { display: none; }
 .chip.active { background: var(--card); color: var(--docs); border-top: 3px solid var(--docs);
   border-bottom: 1px solid var(--card); margin-bottom: -1px;
   box-shadow: 0 -2px 6px -3px rgba(15, 118, 110, .35); }
+/* ชิปทางลัดสาขาย่อย (Case Study) */
+.docs-subs { display: flex; gap: 6px; flex-wrap: wrap; flex: 1 1 100%; }
+.docs-subs[hidden] { display: none; }
+.docs-subs .chip { border-radius: 999px; border-bottom: 1px solid var(--border);
+  padding: 5px 11px; font-size: 0.74rem; margin-bottom: 0; box-shadow: none; background: #eef2f7; }
+.docs-subs .chip.active { background: var(--docs); color: #fff; border: 1px solid var(--docs);
+  border-top: 1px solid var(--docs); box-shadow: none; margin-bottom: 0; }
+.doc-num { flex: none; display: inline-flex; align-items: center; justify-content: center;
+  min-width: 26px; height: 22px; padding: 0 7px; border-radius: 6px; background: var(--docs-light);
+  color: var(--docs); font-size: 0.76rem; font-weight: 800; font-variant-numeric: tabular-nums; }
 .docs-search { flex: 1 1 160px; min-width: 140px; padding: 9px 12px; border: 1px solid var(--border);
   border-radius: 10px; font-family: inherit; font-size: 0.85rem; background: var(--card); color: var(--text); }
 .docs-count { font-size: 0.78rem; color: var(--muted); width: 100%; }
@@ -1648,7 +1658,50 @@ DOCS_JS = """
   var chips = Array.prototype.slice.call(document.querySelectorAll('.docs-chips .chip'));
   if (!listEl || !docsMain || !scheduleMain || typeof DOCS === 'undefined') return;
 
-  var state = { exam: 'all', q: '' };
+  var subsEl = document.getElementById('docsSubs');
+  var state = { exam: 'all', sub: 'all', q: '' };
+  var SUB_ORDER = ['General surgery', 'Orthopaedic surgery', 'Ear-Nose and Throat surgery',
+    'Eye surgery', 'Urology surgery', 'Cardiothoracic surgery', 'Neurology surgery', 'Obstetrics surgery'];
+  var SUB_SHORT = {
+    'General surgery': 'General', 'Orthopaedic surgery': 'Orthopaedic',
+    'Ear-Nose and Throat surgery': 'E.N.T', 'Eye surgery': 'Eye',
+    'Urology surgery': 'Urology', 'Cardiothoracic surgery': 'Cardiothoracic',
+    'Neurology surgery': 'Neurology', 'Obstetrics surgery': 'Obstetrics'
+  };
+
+  function subsOf() {
+    var out = [], seen = {};
+    DOCS.exams.forEach(function (e) {
+      if (e.id !== 'case') return;
+      e.subjects.forEach(function (s) {
+        if (!s.sub || seen[s.sub]) return;
+        seen[s.sub] = 1; out.push(s.sub);
+      });
+    });
+    return out.sort(function (a, b) {
+      var ia = SUB_ORDER.indexOf(a), ib = SUB_ORDER.indexOf(b);
+      if (ia < 0) ia = 99;
+      if (ib < 0) ib = 99;
+      return ia - ib;
+    });
+  }
+
+  function renderSubs() {
+    if (!subsEl) return;
+    if (state.exam !== 'case') {
+      subsEl.hidden = true;
+      subsEl.innerHTML = '';
+      return;
+    }
+    var html = '<button type="button" class="chip' + (state.sub === 'all' ? ' active' : '') +
+      '" data-sub="all">ทุกสาขา</button>';
+    html += subsOf().map(function (s) {
+      return '<button type="button" class="chip' + (state.sub === s ? ' active' : '') +
+        '" data-sub="' + esc(s) + '">' + esc(SUB_SHORT[s] || s) + '</button>';
+    }).join('');
+    subsEl.innerHTML = html;
+    subsEl.hidden = false;
+  }
   function gcTrack(path) {
     try {
       if (window.goatcounter && typeof window.goatcounter.count === 'function') {
@@ -1676,6 +1729,7 @@ DOCS_JS = """
 
   function match(item) {
     if (state.exam !== 'all' && item.exam.id !== state.exam) return false;
+    if (state.sub !== 'all' && (item.subj.sub || '') !== state.sub) return false;
     var q = state.q.trim().toLowerCase();
     if (!q) return true;
     var hay = (item.subj.name + ' ' + item.subj.lecturer + ' ' + (item.subj.day || '') + ' ' + (item.subj.qrange || '')).toLowerCase();
@@ -1690,6 +1744,9 @@ DOCS_JS = """
     var group = groupMatch ? groupMatch[1] : '';
     if (groupMatch) displayName = subj.name.slice(0, groupMatch.index).trim();
     var isCqi = exam.id === 'cqi';
+    var isCase = exam.id === 'case';
+    var numHtml = (isCase && subj.num) ? '<span class="doc-num">' + esc(subj.num) + '</span>' : '';
+    var subHtml = (isCase && subj.sub) ? '<span class="doc-group">' + esc(subj.sub) + '</span>' : '';
     var metaSrc = isCqi ? [subj.day] : [subj.day, subj.lecturer, subj.qrange, exam.id === 'exam2' ? subj.qcount : ''];
     var meta = metaSrc.filter(Boolean).join(' · ');
     var extraBits = '';
@@ -1708,18 +1765,23 @@ DOCS_JS = """
     }).join('');
     if (!actions) actions = '<span class="doc-meta">ยังไม่มีไฟล์เอกสาร</span>';
     var isSlot = /^\\d+$/.test(displayName) && !(subj.docs && subj.docs.length);
-    var nameHtml = isSlot
-      ? '<span class="doc-slot">' + esc(displayName) + '</span>'
-      : '<span class="doc-name">' + esc(displayName) + '</span>';
+    var hasDocs = !!(subj.docs && subj.docs.length);
+    if (isCase) isSlot = !hasDocs;
+    var nameHtml = numHtml + (displayName
+      ? (isSlot
+        ? '<span class="doc-slot">' + esc(displayName) + '</span>'
+        : '<span class="doc-name">' + esc(displayName) + '</span>')
+      : '');
     var caret = isCqi ? '<span class="doc-caret" aria-hidden="true">▾</span>' : '';
     return '<div class="doc-row' + (subj.status === 'ok' ? '' : ' pending') + (isSlot ? ' slot-row' : '') + (isCqi ? ' expandable' : '') + '" id="doc-' + esc(exam.id + '-' + subj.id) + '">' +
-      '<div class="doc-main"><div class="doc-line">' + nameHtml +
+      '<div class="doc-main"><div class="doc-line">' + nameHtml + subHtml +
       (group ? '<span class="doc-group">' + esc(group) + '</span>' : '') + badge + caret + '</div>' +
       (meta ? '<div class="doc-meta">' + esc(meta) + '</div>' : '') + extra + '</div>' +
       '<div class="doc-actions">' + actions + '</div></div>';
   }
 
   function render() {
+    renderSubs();
     var items = allSubjects().filter(match);
     var withDocs = items.filter(function (i) { return i.subj.status === 'ok'; }).length;
     var unit = (state.exam === 'seminar' || state.exam === 'cqi' || state.exam === 'case' || state.exam === 'all') ? 'รายการ' : 'วิชา';
@@ -1767,6 +1829,7 @@ DOCS_JS = """
     var parts = h.split('/');
     var ex = parts[1] || 'all';
     state.exam = (ex === 'exam1' || ex === 'exam2' || ex === 'other' || ex === 'seminar' || ex === 'cqi' || ex === 'case') ? ex : 'all';
+    state.sub = 'all';
     chips.forEach(function (c) { c.classList.toggle('active', c.getAttribute('data-exam') === state.exam); });
     render();
     showMain('docs', false);
@@ -1789,10 +1852,20 @@ DOCS_JS = """
       chips.forEach(function (x) { x.classList.remove('active'); });
       c.classList.add('active');
       state.exam = c.getAttribute('data-exam');
+      state.sub = 'all';
       render();
       showMain('docs', true);
     });
   });
+
+  if (subsEl) {
+    subsEl.addEventListener('click', function (ev) {
+      var b = ev.target.closest('.chip');
+      if (!b) return;
+      state.sub = b.getAttribute('data-sub') || 'all';
+      render();
+    });
+  }
 
   listEl.addEventListener('click', function (e) {
     var opened = e.target.closest('a.doc-btn[data-file]');
@@ -1901,6 +1974,7 @@ def build_html(course, sessions, homework, notes):
           <button type="button" class="chip" data-exam="cqi">CQI</button>
           <button type="button" class="chip" data-exam="case">Case Study</button>
         </div>
+        <div class="docs-subs" id="docsSubs" hidden></div>
         <input id="docsSearch" class="docs-search" type="search" placeholder="ค้นหาวิชา / วิทยากร…">
         <div class="docs-count" id="docsCount"></div>
       </div>
