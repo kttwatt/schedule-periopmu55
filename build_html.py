@@ -1241,6 +1241,13 @@ body.docs-mode #fabToday { display: none; }
 .doc-num { flex: none; display: inline-flex; align-items: center; justify-content: center;
   min-width: 26px; height: 22px; padding: 0 7px; border-radius: 6px; background: var(--docs-light);
   color: var(--docs); font-size: 0.76rem; font-weight: 800; font-variant-numeric: tabular-nums; }
+/* Case Study — ชื่อเต็มบรรทัด ปุ่มไฟล์อยู่บรรทัดล่าง */
+.doc-row.case-row { flex-direction: column; align-items: stretch; gap: 7px; }
+.doc-row.case-row .doc-main { width: 100%; }
+.doc-row.case-row .doc-line { display: block; }
+.doc-row.case-row .doc-line > * { display: inline-block; vertical-align: middle; margin-right: 6px; }
+.doc-row.case-row .doc-name { display: block; font-size: 0.92rem; line-height: 1.4; margin: 4px 0 6px; }
+.doc-row.case-row .doc-actions { flex-wrap: wrap; justify-content: flex-start; }
 .docs-search { flex: 1 1 160px; min-width: 140px; padding: 9px 12px; border: 1px solid var(--border);
   border-radius: 10px; font-family: inherit; font-size: 0.85rem; background: var(--card); color: var(--text); }
 .docs-count { font-size: 0.78rem; color: var(--muted); width: 100%; }
@@ -1300,6 +1307,11 @@ body.docs-mode #fabToday { display: none; }
   .doc-meta { margin-top: 3px; font-size: 0.77rem; }
   .doc-actions { flex: 0 0 auto; flex-wrap: wrap; justify-content: flex-start; gap: 6px; }
   .doc-btn { padding: 8px 10px; font-size: 0.75rem; }
+  /* Case Study บนจอแคบ: ชื่อเต็มบรรทัด ปุ่มไฟล์ลงบรรทัดล่าง */
+  .doc-row.case-row, .doc-row.case-row.pending { display: flex; flex-direction: column; align-items: stretch; gap: 6px; }
+  .doc-row.case-row .doc-main { width: 100%; }
+  .doc-row.case-row .doc-name { width: auto; flex: none; }
+  .doc-row.case-row .doc-actions { justify-content: flex-start; }
 }
 .doc-btn:hover { filter: brightness(0.94); }
 """
@@ -1665,7 +1677,7 @@ DOCS_JS = """
     'Eye surgery', 'Urology surgery', 'Cardiothoracic surgery', 'Neurology surgery', 'Obstetrics surgery'];
   var SUB_SHORT = {
     'General surgery': 'General', 'Orthopaedic surgery': 'Orthopaedic',
-    'Ear-Nose and Throat surgery': 'E.N.T', 'Eye surgery': 'Eye',
+    'Ear-Nose and Throat surgery': 'ENT', 'Eye surgery': 'Eye',
     'Urology surgery': 'Urology', 'Cardiothoracic surgery': 'Cardiothoracic',
     'Neurology surgery': 'Neurology', 'Obstetrics surgery': 'Obstetrics'
   };
@@ -1750,7 +1762,7 @@ DOCS_JS = """
     var isCqi = exam.id === 'cqi';
     var isCase = exam.id === 'case';
     var numHtml = (isCase && subj.num) ? '<span class="doc-num">' + esc(subj.num) + '</span>' : '';
-    var subHtml = (isCase && subj.sub) ? '<span class="doc-group">' + esc(subj.sub) + '</span>' : '';
+    var subHtml = (isCase && subj.sub) ? '<span class="doc-group">' + esc(SUB_SHORT[subj.sub] || subj.sub) + '</span>' : '';
     var metaSrc = isCqi ? [subj.day] : [subj.day, subj.lecturer, subj.qrange, exam.id === 'exam2' ? subj.qcount : ''];
     var meta = metaSrc.filter(Boolean).join(' · ');
     var extraBits = '';
@@ -1777,7 +1789,7 @@ DOCS_JS = """
         : '<span class="doc-name">' + esc(displayName) + '</span>')
       : '');
     var caret = isCqi ? '<span class="doc-caret" aria-hidden="true">▾</span>' : '';
-    return '<div class="doc-row' + (subj.status === 'ok' ? '' : ' pending') + (isSlot ? ' slot-row' : '') + (isCqi ? ' expandable' : '') + '" id="doc-' + esc(exam.id + '-' + subj.id) + '">' +
+    return '<div class="doc-row' + (subj.status === 'ok' ? '' : ' pending') + (isSlot ? ' slot-row' : '') + (isCase ? ' case-row' : '') + (isCqi ? ' expandable' : '') + '" id="doc-' + esc(exam.id + '-' + subj.id) + '">' +
       '<div class="doc-main"><div class="doc-line">' + nameHtml + subHtml +
       (group ? '<span class="doc-group">' + esc(group) + '</span>' : '') + badge + caret + '</div>' +
       (meta ? '<div class="doc-meta">' + esc(meta) + '</div>' : '') + extra + '</div>' +
