@@ -44,7 +44,9 @@ ADDITIONAL_CQI_DOCS = [
          desc="อุปกรณ์ดักเก็บเศษนิ่วจากระบบ suction (RIRS)"),
     _cqi("cqi-group-2-redose-reminder", 2, "Re-dose reminder · กลุ่ม 2",
          "12 พ.ย. 2569", "พว.เบญจมาภรณ์ ศรีแจ่ม, พว.สุนันทา ดิษฐประเสริฐ",
-         [_cqi_pdf(2, "redose-reminder")],
+         [_cqi_pdf(2, "redose-reminder"),
+          {"label": "รายงาน", "tracking": "02b-redose-reminder-report.pdf",
+           "url": f"{BASE}/slides/cqi/02b-redose-reminder-report.pdf"}],
          desc="ป้ายเตือนให้ยาปฏิชีวนะซ้ำระหว่างผ่าตัด"),
     _cqi("cqi-group-3-scrub-easy", 3, "Scrub Easy · กลุ่ม 3",
          "12 พ.ย. 2569", "พว.ลักษมี ประสิทธิสุวรรณ, พว.อุชุดา เรืองวิญญูเวช",
@@ -79,10 +81,44 @@ ADDITIONAL_CQI_DOCS = [
          desc="ป้องกัน DVT/PE ในผ่าตัดระบบประสาท"),
 ]
 
-# Case Study — 48 ช่อง เรียงตามเลขที่ ยังไม่มีเอกสาร/ชื่อ (Kit สั่ง 14 พ.ย. 2569)
+# Case Study — 48 ช่อง เรียงตามเลขที่ (เลขที่ = รหัสนักศึกษา - 6911800, ตามรายชื่อรุ่น 55)
+CASE_DOCS = {
+    3: {"topic": "Posterior spinal fusion + O-arm (osteoporotic fracture)",
+        "student": "นายกิตติวัฒน์ ผัดอาจ", "sid": "6911803",
+        "files": [("03-6911803_spinal-fusion-oarm-report.pdf", "รายงาน"),
+                  ("03-6911803_spinal-fusion-oarm-slides.pdf", "Slides")]},
+    6: {"topic": "BipoLEP (ต่อมลูกหมากผ่านท่อปัสสาวะ)",
+        "student": "นางสาวชุติมณฑน์ ชาญวานิชบริการ", "sid": "6911806",
+        "files": [("06-6911806_bipolep-prostate.pdf", "รายงาน")]},
+    9: {"topic": "Right NSM + SLNB + IBR",
+        "student": "นางสาวณัฐพร ชัยทรัพย์", "sid": "6911809",
+        "files": [("09-6911809_right-nsm-slnb-ibr.pdf", "รายงาน")]},
+    26: {"topic": "Total mastectomy + SLNB",
+         "student": "นางสาววัชราพรรณ สุทธิสมบัติ", "sid": "6911826",
+         "files": [("26-6911826_mastectomy-slnb.pdf", "รายงาน")]},
+    29: {"topic": "Tympanoplasty (ปะเยื่อแก้วหู)",
+         "student": "นางสาวศิรินทรา พุทธา", "sid": "6911829",
+         "files": [("29-6911829_tympanoplasty.pdf", "รายงาน")]},
+    35: {"topic": "Laparoscopic LAR + colostomy",
+         "student": "นางสาวสุตนันท์ ไตรทศมนตรี", "sid": "6911835",
+         "files": [("35-6911835_lap-lar-colostomy.pdf", "รายงาน")]},
+    42: {"topic": "Scoliosis spinal fusion + O-arm",
+         "student": "นายอดิศักดิ์ ศักดิ์มาก", "sid": "6911842",
+         "files": [("42-6911842_scoliosis-spinal-fusion-oarm.pdf", "รายงาน")]},
+}
+
 ADDITIONAL_CASE_DOCS = [
-    {"id": f"case-{i:02d}", "num": i, "name": str(i), "lecturer": "", "day": "",
-     "qrange": "", "qcount": "", "exam": "case", "docs": [], "status": "pending"}
+    {
+        "id": f"case-{i:02d}",
+        "num": i,
+        "name": f'{CASE_DOCS[i]["topic"]} · เลขที่ {i}' if i in CASE_DOCS else str(i),
+        "desc": f'{CASE_DOCS[i]["student"]} ({CASE_DOCS[i]["sid"]})' if i in CASE_DOCS else "",
+        "lecturer": CASE_DOCS[i]["student"] if i in CASE_DOCS else "",
+        "day": "", "qrange": "", "qcount": "", "exam": "case",
+        "docs": [{"label": lbl, "tracking": fn, "url": f"{BASE}/slides/case/{fn}"}
+                 for fn, lbl in CASE_DOCS[i]["files"]] if i in CASE_DOCS else [],
+        "status": "ok" if i in CASE_DOCS else "pending",
+    }
     for i in range(1, 49)
 ]
 
@@ -231,6 +267,10 @@ ADDITIONAL_SEMINAR_DOCS = [{
         "label": "Slides",
         "tracking": "group-7_surgical-smoke-safety-protocols.pdf",
         "url": f"{BASE}/slides/seminar/group-7_surgical-smoke-safety-protocols.pdf",
+    }, {
+        "label": "รายงาน",
+        "tracking": "2026-10-08_surgical-smoke-safety-report.pdf",
+        "url": f"{BASE}/slides/seminar/2026-10-08_surgical-smoke-safety-report.pdf",
     }],
     "status": "ok",
 }, {
@@ -246,6 +286,21 @@ ADDITIONAL_SEMINAR_DOCS = [{
         "label": "Slides",
         "tracking": "group-8_rsi.pdf",
         "url": f"{BASE}/slides/seminar/group-8_rsi.pdf",
+    }],
+    "status": "ok",
+}, {
+    "id": "seminar-single-use-device-reuse",
+    "num": None,
+    "name": "Safe Management of Reuse Single-use Medical Devices · ไม่ระบุกลุ่ม",
+    "lecturer": "ศ.ดร.อุษาวดี อัศดรวิเศษ, อ.นลินทิพย์ นิรันดร์ทวีชัย, พว.นัทฐา โพธิโยธิน",
+    "day": "",
+    "qrange": "",
+    "qcount": "",
+    "exam": "seminar",
+    "docs": [{
+        "label": "รายงาน",
+        "tracking": "single-use-device-reuse-safety-report.pdf",
+        "url": f"{BASE}/slides/seminar/single-use-device-reuse-safety-report.pdf",
     }],
     "status": "ok",
 }]
@@ -363,7 +418,8 @@ def main():
         "urlbase": f"{BASE}/slides/cqi/", "subjects": ADDITIONAL_CQI_DOCS,
     })
     out["exams"].append({
-        "id": "case", "label": "Case Study", "date_label": "เรียงตามเลขที่ 1–48 · รอเอกสาร",
+        "id": "case", "label": "Case Study",
+        "date_label": f'เรียงตามเลขที่ 1–48 · มีเอกสาร {sum(1 for s in ADDITIONAL_CASE_DOCS if s["status"] == "ok")} ราย',
         "urlbase": f"{BASE}/slides/case/", "subjects": ADDITIONAL_CASE_DOCS,
     })
     with open(OUT, "w", encoding="utf-8") as f:

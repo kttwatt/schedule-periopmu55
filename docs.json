@@ -1,5 +1,5 @@
 {
-  "generated": "2026-11-16",
+  "generated": "2026-11-28",
   "exams": [
     {
       "id": "exam1",
@@ -1033,6 +1033,11 @@
               "label": "Slides",
               "tracking": "group-7_surgical-smoke-safety-protocols.pdf",
               "url": "https://kttwatt.github.io/periop-mu55/slides/seminar/group-7_surgical-smoke-safety-protocols.pdf"
+            },
+            {
+              "label": "รายงาน",
+              "tracking": "2026-10-08_surgical-smoke-safety-report.pdf",
+              "url": "https://kttwatt.github.io/periop-mu55/slides/seminar/2026-10-08_surgical-smoke-safety-report.pdf"
             }
           ],
           "status": "ok"
@@ -1051,6 +1056,24 @@
               "label": "Slides",
               "tracking": "group-8_rsi.pdf",
               "url": "https://kttwatt.github.io/periop-mu55/slides/seminar/group-8_rsi.pdf"
+            }
+          ],
+          "status": "ok"
+        },
+        {
+          "id": "seminar-single-use-device-reuse",
+          "num": null,
+          "name": "Safe Management of Reuse Single-use Medical Devices · ไม่ระบุกลุ่ม",
+          "lecturer": "ศ.ดร.อุษาวดี อัศดรวิเศษ, อ.นลินทิพย์ นิรันดร์ทวีชัย, พว.นัทฐา โพธิโยธิน",
+          "day": "",
+          "qrange": "",
+          "qcount": "",
+          "exam": "seminar",
+          "docs": [
+            {
+              "label": "รายงาน",
+              "tracking": "single-use-device-reuse-safety-report.pdf",
+              "url": "https://kttwatt.github.io/periop-mu55/slides/seminar/single-use-device-reuse-safety-report.pdf"
             }
           ],
           "status": "ok"
@@ -1097,6 +1120,11 @@
               "label": "Slides",
               "tracking": "02-redose-reminder.pdf",
               "url": "https://kttwatt.github.io/periop-mu55/slides/cqi/02-redose-reminder.pdf"
+            },
+            {
+              "label": "รายงาน",
+              "tracking": "02b-redose-reminder-report.pdf",
+              "url": "https://kttwatt.github.io/periop-mu55/slides/cqi/02b-redose-reminder-report.pdf"
             }
           ],
           "status": "ok"
@@ -1244,13 +1272,14 @@
     {
       "id": "case",
       "label": "Case Study",
-      "date_label": "เรียงตามเลขที่ 1–48 · รอเอกสาร",
+      "date_label": "เรียงตามเลขที่ 1–48 · มีเอกสาร 7 ราย",
       "urlbase": "https://kttwatt.github.io/periop-mu55/slides/case/",
       "subjects": [
         {
           "id": "case-01",
           "num": 1,
           "name": "1",
+          "desc": "",
           "lecturer": "",
           "day": "",
           "qrange": "",
@@ -1263,6 +1292,7 @@
           "id": "case-02",
           "num": 2,
           "name": "2",
+          "desc": "",
           "lecturer": "",
           "day": "",
           "qrange": "",
@@ -1274,19 +1304,32 @@
         {
           "id": "case-03",
           "num": 3,
-          "name": "3",
-          "lecturer": "",
+          "name": "Posterior spinal fusion + O-arm (osteoporotic fracture) · เลขที่ 3",
+          "desc": "นายกิตติวัฒน์ ผัดอาจ (6911803)",
+          "lecturer": "นายกิตติวัฒน์ ผัดอาจ",
           "day": "",
           "qrange": "",
           "qcount": "",
           "exam": "case",
-          "docs": [],
-          "status": "pending"
+          "docs": [
+            {
+              "label": "รายงาน",
+              "tracking": "03-6911803_spinal-fusion-oarm-report.pdf",
+              "url": "https://kttwatt.github.io/periop-mu55/slides/case/03-6911803_spinal-fusion-oarm-report.pdf"
+            },
+            {
+              "label": "Slides",
+              "tracking": "03-6911803_spinal-fusion-oarm-slides.pdf",
+              "url": "https://kttwatt.github.io/periop-mu55/slides/case/03-6911803_spinal-fusion-oarm-slides.pdf"
+            }
+          ],
+          "status": "ok"
         },
         {
           "id": "case-04",
           "num": 4,
           "name": "4",
+          "desc": "",
           "lecturer": "",
           "day": "",
           "qrange": "",
@@ -1299,6 +1342,7 @@
           "id": "case-05",
           "num": 5,
           "name": "5",
+          "desc": "",
           "lecturer": "",
           "day": "",
           "qrange": "",
@@ -1310,19 +1354,27 @@
         {
           "id": "case-06",
           "num": 6,
-          "name": "6",
-          "lecturer": "",
+          "name": "BipoLEP (ต่อมลูกหมากผ่านท่อปัสสาวะ) · เลขที่ 6",
+          "desc": "นางสาวชุติมณฑน์ ชาญวานิชบริการ (6911806)",
+          "lecturer": "นางสาวชุติมณฑน์ ชาญวานิชบริการ",
           "day": "",
           "qrange": "",
           "qcount": "",
           "exam": "case",
-          "docs": [],
-          "status": "pending"
+          "docs": [
+            {
+              "label": "รายงาน",
+              "tracking": "06-6911806_bipolep-prostate.pdf",
+              "url": "https://kttwatt.github.io/periop-mu55/slides/case/06-6911806_bipolep-prostate.pdf"
+            }
+          ],
+          "status": "ok"
         },
         {
           "id": "case-07",
           "num": 7,
           "name": "7",
+          "desc": "",
           "lecturer": "",
           "day": "",
           "qrange": "",
@@ -1335,6 +1387,7 @@
           "id": "case-08",
           "num": 8,
           "name": "8",
+          "desc": "",
           "lecturer": "",
           "day": "",
           "qrange": "",
@@ -1346,19 +1399,27 @@
         {
           "id": "case-09",
           "num": 9,
-          "name": "9",
-          "lecturer": "",
+          "name": "Right NSM + SLNB + IBR · เลขที่ 9",
+          "desc": "นางสาวณัฐพร ชัยทรัพย์ (6911809)",
+          "lecturer": "นางสาวณัฐพร ชัยทรัพย์",
           "day": "",
           "qrange": "",
           "qcount": "",
           "exam": "case",
-          "docs": [],
-          "status": "pending"
+          "docs": [
+            {
+              "label": "รายงาน",
+              "tracking": "09-6911809_right-nsm-slnb-ibr.pdf",
+              "url": "https://kttwatt.github.io/periop-mu55/slides/case/09-6911809_right-nsm-slnb-ibr.pdf"
+            }
+          ],
+          "status": "ok"
         },
         {
           "id": "case-10",
           "num": 10,
           "name": "10",
+          "desc": "",
           "lecturer": "",
           "day": "",
           "qrange": "",
@@ -1371,6 +1432,7 @@
           "id": "case-11",
           "num": 11,
           "name": "11",
+          "desc": "",
           "lecturer": "",
           "day": "",
           "qrange": "",
@@ -1383,6 +1445,7 @@
           "id": "case-12",
           "num": 12,
           "name": "12",
+          "desc": "",
           "lecturer": "",
           "day": "",
           "qrange": "",
@@ -1395,6 +1458,7 @@
           "id": "case-13",
           "num": 13,
           "name": "13",
+          "desc": "",
           "lecturer": "",
           "day": "",
           "qrange": "",
@@ -1407,6 +1471,7 @@
           "id": "case-14",
           "num": 14,
           "name": "14",
+          "desc": "",
           "lecturer": "",
           "day": "",
           "qrange": "",
@@ -1419,6 +1484,7 @@
           "id": "case-15",
           "num": 15,
           "name": "15",
+          "desc": "",
           "lecturer": "",
           "day": "",
           "qrange": "",
@@ -1431,6 +1497,7 @@
           "id": "case-16",
           "num": 16,
           "name": "16",
+          "desc": "",
           "lecturer": "",
           "day": "",
           "qrange": "",
@@ -1443,6 +1510,7 @@
           "id": "case-17",
           "num": 17,
           "name": "17",
+          "desc": "",
           "lecturer": "",
           "day": "",
           "qrange": "",
@@ -1455,6 +1523,7 @@
           "id": "case-18",
           "num": 18,
           "name": "18",
+          "desc": "",
           "lecturer": "",
           "day": "",
           "qrange": "",
@@ -1467,6 +1536,7 @@
           "id": "case-19",
           "num": 19,
           "name": "19",
+          "desc": "",
           "lecturer": "",
           "day": "",
           "qrange": "",
@@ -1479,6 +1549,7 @@
           "id": "case-20",
           "num": 20,
           "name": "20",
+          "desc": "",
           "lecturer": "",
           "day": "",
           "qrange": "",
@@ -1491,6 +1562,7 @@
           "id": "case-21",
           "num": 21,
           "name": "21",
+          "desc": "",
           "lecturer": "",
           "day": "",
           "qrange": "",
@@ -1503,6 +1575,7 @@
           "id": "case-22",
           "num": 22,
           "name": "22",
+          "desc": "",
           "lecturer": "",
           "day": "",
           "qrange": "",
@@ -1515,6 +1588,7 @@
           "id": "case-23",
           "num": 23,
           "name": "23",
+          "desc": "",
           "lecturer": "",
           "day": "",
           "qrange": "",
@@ -1527,6 +1601,7 @@
           "id": "case-24",
           "num": 24,
           "name": "24",
+          "desc": "",
           "lecturer": "",
           "day": "",
           "qrange": "",
@@ -1539,6 +1614,7 @@
           "id": "case-25",
           "num": 25,
           "name": "25",
+          "desc": "",
           "lecturer": "",
           "day": "",
           "qrange": "",
@@ -1550,19 +1626,27 @@
         {
           "id": "case-26",
           "num": 26,
-          "name": "26",
-          "lecturer": "",
+          "name": "Total mastectomy + SLNB · เลขที่ 26",
+          "desc": "นางสาววัชราพรรณ สุทธิสมบัติ (6911826)",
+          "lecturer": "นางสาววัชราพรรณ สุทธิสมบัติ",
           "day": "",
           "qrange": "",
           "qcount": "",
           "exam": "case",
-          "docs": [],
-          "status": "pending"
+          "docs": [
+            {
+              "label": "รายงาน",
+              "tracking": "26-6911826_mastectomy-slnb.pdf",
+              "url": "https://kttwatt.github.io/periop-mu55/slides/case/26-6911826_mastectomy-slnb.pdf"
+            }
+          ],
+          "status": "ok"
         },
         {
           "id": "case-27",
           "num": 27,
           "name": "27",
+          "desc": "",
           "lecturer": "",
           "day": "",
           "qrange": "",
@@ -1575,6 +1659,7 @@
           "id": "case-28",
           "num": 28,
           "name": "28",
+          "desc": "",
           "lecturer": "",
           "day": "",
           "qrange": "",
@@ -1586,19 +1671,27 @@
         {
           "id": "case-29",
           "num": 29,
-          "name": "29",
-          "lecturer": "",
+          "name": "Tympanoplasty (ปะเยื่อแก้วหู) · เลขที่ 29",
+          "desc": "นางสาวศิรินทรา พุทธา (6911829)",
+          "lecturer": "นางสาวศิรินทรา พุทธา",
           "day": "",
           "qrange": "",
           "qcount": "",
           "exam": "case",
-          "docs": [],
-          "status": "pending"
+          "docs": [
+            {
+              "label": "รายงาน",
+              "tracking": "29-6911829_tympanoplasty.pdf",
+              "url": "https://kttwatt.github.io/periop-mu55/slides/case/29-6911829_tympanoplasty.pdf"
+            }
+          ],
+          "status": "ok"
         },
         {
           "id": "case-30",
           "num": 30,
           "name": "30",
+          "desc": "",
           "lecturer": "",
           "day": "",
           "qrange": "",
@@ -1611,6 +1704,7 @@
           "id": "case-31",
           "num": 31,
           "name": "31",
+          "desc": "",
           "lecturer": "",
           "day": "",
           "qrange": "",
@@ -1623,6 +1717,7 @@
           "id": "case-32",
           "num": 32,
           "name": "32",
+          "desc": "",
           "lecturer": "",
           "day": "",
           "qrange": "",
@@ -1635,6 +1730,7 @@
           "id": "case-33",
           "num": 33,
           "name": "33",
+          "desc": "",
           "lecturer": "",
           "day": "",
           "qrange": "",
@@ -1647,6 +1743,7 @@
           "id": "case-34",
           "num": 34,
           "name": "34",
+          "desc": "",
           "lecturer": "",
           "day": "",
           "qrange": "",
@@ -1658,19 +1755,27 @@
         {
           "id": "case-35",
           "num": 35,
-          "name": "35",
-          "lecturer": "",
+          "name": "Laparoscopic LAR + colostomy · เลขที่ 35",
+          "desc": "นางสาวสุตนันท์ ไตรทศมนตรี (6911835)",
+          "lecturer": "นางสาวสุตนันท์ ไตรทศมนตรี",
           "day": "",
           "qrange": "",
           "qcount": "",
           "exam": "case",
-          "docs": [],
-          "status": "pending"
+          "docs": [
+            {
+              "label": "รายงาน",
+              "tracking": "35-6911835_lap-lar-colostomy.pdf",
+              "url": "https://kttwatt.github.io/periop-mu55/slides/case/35-6911835_lap-lar-colostomy.pdf"
+            }
+          ],
+          "status": "ok"
         },
         {
           "id": "case-36",
           "num": 36,
           "name": "36",
+          "desc": "",
           "lecturer": "",
           "day": "",
           "qrange": "",
@@ -1683,6 +1788,7 @@
           "id": "case-37",
           "num": 37,
           "name": "37",
+          "desc": "",
           "lecturer": "",
           "day": "",
           "qrange": "",
@@ -1695,6 +1801,7 @@
           "id": "case-38",
           "num": 38,
           "name": "38",
+          "desc": "",
           "lecturer": "",
           "day": "",
           "qrange": "",
@@ -1707,6 +1814,7 @@
           "id": "case-39",
           "num": 39,
           "name": "39",
+          "desc": "",
           "lecturer": "",
           "day": "",
           "qrange": "",
@@ -1719,6 +1827,7 @@
           "id": "case-40",
           "num": 40,
           "name": "40",
+          "desc": "",
           "lecturer": "",
           "day": "",
           "qrange": "",
@@ -1731,6 +1840,7 @@
           "id": "case-41",
           "num": 41,
           "name": "41",
+          "desc": "",
           "lecturer": "",
           "day": "",
           "qrange": "",
@@ -1742,19 +1852,27 @@
         {
           "id": "case-42",
           "num": 42,
-          "name": "42",
-          "lecturer": "",
+          "name": "Scoliosis spinal fusion + O-arm · เลขที่ 42",
+          "desc": "นายอดิศักดิ์ ศักดิ์มาก (6911842)",
+          "lecturer": "นายอดิศักดิ์ ศักดิ์มาก",
           "day": "",
           "qrange": "",
           "qcount": "",
           "exam": "case",
-          "docs": [],
-          "status": "pending"
+          "docs": [
+            {
+              "label": "รายงาน",
+              "tracking": "42-6911842_scoliosis-spinal-fusion-oarm.pdf",
+              "url": "https://kttwatt.github.io/periop-mu55/slides/case/42-6911842_scoliosis-spinal-fusion-oarm.pdf"
+            }
+          ],
+          "status": "ok"
         },
         {
           "id": "case-43",
           "num": 43,
           "name": "43",
+          "desc": "",
           "lecturer": "",
           "day": "",
           "qrange": "",
@@ -1767,6 +1885,7 @@
           "id": "case-44",
           "num": 44,
           "name": "44",
+          "desc": "",
           "lecturer": "",
           "day": "",
           "qrange": "",
@@ -1779,6 +1898,7 @@
           "id": "case-45",
           "num": 45,
           "name": "45",
+          "desc": "",
           "lecturer": "",
           "day": "",
           "qrange": "",
@@ -1791,6 +1911,7 @@
           "id": "case-46",
           "num": 46,
           "name": "46",
+          "desc": "",
           "lecturer": "",
           "day": "",
           "qrange": "",
@@ -1803,6 +1924,7 @@
           "id": "case-47",
           "num": 47,
           "name": "47",
+          "desc": "",
           "lecturer": "",
           "day": "",
           "qrange": "",
@@ -1815,6 +1937,7 @@
           "id": "case-48",
           "num": 48,
           "name": "48",
+          "desc": "",
           "lecturer": "",
           "day": "",
           "qrange": "",
