@@ -1230,13 +1230,14 @@ body.docs-mode #fabToday { display: none; }
 .chip.active { background: var(--card); color: var(--docs); border-top: 3px solid var(--docs);
   border-bottom: 1px solid var(--card); margin-bottom: -1px;
   box-shadow: 0 -2px 6px -3px rgba(15, 118, 110, .35); }
-/* ชิปทางลัดสาขาย่อย (Case Study) */
-.docs-subs { display: flex; gap: 6px; flex-wrap: wrap; flex: 1 1 100%; }
-.docs-subs[hidden] { display: none; }
-.docs-subs .chip { border-radius: 999px; border-bottom: 1px solid var(--border);
-  padding: 5px 11px; font-size: 0.74rem; margin-bottom: 0; box-shadow: none; background: #eef2f7; }
-.docs-subs .chip.active { background: var(--docs); color: #fff; border: 1px solid var(--docs);
-  border-top: 1px solid var(--docs); box-shadow: none; margin-bottom: 0; }
+/* ทางลัดสาขาย่อย (Case Study) — dropdown */
+.docs-sub-select { flex: 0 1 auto; padding: 8px 12px; border: 1px solid var(--border);
+  border-radius: 10px; background: var(--card); color: var(--text); font-family: inherit;
+  font-size: 0.85rem; font-weight: 700; -webkit-appearance: none; appearance: none;
+  background-image: linear-gradient(45deg, transparent 50%, var(--docs) 50%), linear-gradient(135deg, var(--docs) 50%, transparent 50%);
+  background-position: calc(100% - 16px) 50%, calc(100% - 11px) 50%;
+  background-size: 5px 5px, 5px 5px; background-repeat: no-repeat; padding-right: 30px; }
+.docs-sub-select[hidden] { display: none; }
 .doc-num { flex: none; display: inline-flex; align-items: center; justify-content: center;
   min-width: 26px; height: 22px; padding: 0 7px; border-radius: 6px; background: var(--docs-light);
   color: var(--docs); font-size: 0.76rem; font-weight: 800; font-variant-numeric: tabular-nums; }
@@ -1693,13 +1694,16 @@ DOCS_JS = """
       subsEl.innerHTML = '';
       return;
     }
-    var html = '<button type="button" class="chip' + (state.sub === 'all' ? ' active' : '') +
-      '" data-sub="all">ทุกสาขา</button>';
-    html += subsOf().map(function (s) {
-      return '<button type="button" class="chip' + (state.sub === s ? ' active' : '') +
-        '" data-sub="' + esc(s) + '">' + esc(SUB_SHORT[s] || s) + '</button>';
-    }).join('');
-    subsEl.innerHTML = html;
+    var caseExam = null;
+    DOCS.exams.forEach(function (e) { if (e.id === 'case') caseExam = e; });
+    var subjects = caseExam ? caseExam.subjects : [];
+    var opts = ['<option value="all">ทุกสาขา (' + subjects.length + ')</option>'];
+    subsOf().forEach(function (s) {
+      var n = subjects.filter(function (x) { return x.sub === s; }).length;
+      opts.push('<option value="' + esc(s) + '">' + esc((SUB_SHORT[s] || s) + ' (' + n + ')') + '</option>');
+    });
+    subsEl.innerHTML = opts.join('');
+    subsEl.value = state.sub;
     subsEl.hidden = false;
   }
   function gcTrack(path) {
@@ -1859,10 +1863,8 @@ DOCS_JS = """
   });
 
   if (subsEl) {
-    subsEl.addEventListener('click', function (ev) {
-      var b = ev.target.closest('.chip');
-      if (!b) return;
-      state.sub = b.getAttribute('data-sub') || 'all';
+    subsEl.addEventListener('change', function () {
+      state.sub = subsEl.value || 'all';
       render();
     });
   }
@@ -1974,7 +1976,7 @@ def build_html(course, sessions, homework, notes):
           <button type="button" class="chip" data-exam="cqi">CQI</button>
           <button type="button" class="chip" data-exam="case">Case Study</button>
         </div>
-        <div class="docs-subs" id="docsSubs" hidden></div>
+        <select id="docsSubs" class="docs-sub-select" aria-label="เลือกสาขาย่อย" hidden></select>
         <input id="docsSearch" class="docs-search" type="search" placeholder="ค้นหาวิชา / วิทยากร…">
         <div class="docs-count" id="docsCount"></div>
       </div>
