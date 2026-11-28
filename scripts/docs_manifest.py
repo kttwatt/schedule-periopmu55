@@ -111,9 +111,9 @@ ADDITIONAL_CASE_DOCS = [
     {
         "id": f"case-{i:02d}",
         "num": i,
-        "name": f'{CASE_DOCS[i]["topic"]} · เลขที่ {i}' if i in CASE_DOCS else str(i),
-        "desc": f'{CASE_DOCS[i]["student"]} ({CASE_DOCS[i]["sid"]})' if i in CASE_DOCS else "",
-        "lecturer": CASE_DOCS[i]["student"] if i in CASE_DOCS else "",
+        "name": CASE_DOCS[i]["topic"] if i in CASE_DOCS else "",
+        "desc": "",
+        "lecturer": "",
         "day": "", "qrange": "", "qcount": "", "exam": "case",
         "docs": [{"label": lbl, "tracking": fn, "url": f"{BASE}/slides/case/{fn}"}
                  for fn, lbl in CASE_DOCS[i]["files"]] if i in CASE_DOCS else [],

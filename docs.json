@@ -1278,7 +1278,7 @@
         {
           "id": "case-01",
           "num": 1,
-          "name": "1",
+          "name": "",
           "desc": "",
           "lecturer": "",
           "day": "",
@@ -1291,7 +1291,7 @@
         {
           "id": "case-02",
           "num": 2,
-          "name": "2",
+          "name": "",
           "desc": "",
           "lecturer": "",
           "day": "",
@@ -1304,9 +1304,9 @@
         {
           "id": "case-03",
           "num": 3,
-          "name": "Posterior spinal fusion + O-arm (osteoporotic fracture) · เลขที่ 3",
-          "desc": "นายกิตติวัฒน์ ผัดอาจ (6911803)",
-          "lecturer": "นายกิตติวัฒน์ ผัดอาจ",
+          "name": "Posterior spinal fusion + O-arm (osteoporotic fracture)",
+          "desc": "",
+          "lecturer": "",
           "day": "",
           "qrange": "",
           "qcount": "",
@@ -1328,7 +1328,7 @@
         {
           "id": "case-04",
           "num": 4,
-          "name": "4",
+          "name": "",
           "desc": "",
           "lecturer": "",
           "day": "",
@@ -1341,7 +1341,7 @@
         {
           "id": "case-05",
           "num": 5,
-          "name": "5",
+          "name": "",
           "desc": "",
           "lecturer": "",
           "day": "",
@@ -1354,9 +1354,9 @@
         {
           "id": "case-06",
           "num": 6,
-          "name": "BipoLEP (ต่อมลูกหมากผ่านท่อปัสสาวะ) · เลขที่ 6",
-          "desc": "นางสาวชุติมณฑน์ ชาญวานิชบริการ (6911806)",
-          "lecturer": "นางสาวชุติมณฑน์ ชาญวานิชบริการ",
+          "name": "BipoLEP (ต่อมลูกหมากผ่านท่อปัสสาวะ)",
+          "desc": "",
+          "lecturer": "",
           "day": "",
           "qrange": "",
           "qcount": "",
@@ -1373,7 +1373,7 @@
         {
           "id": "case-07",
           "num": 7,
-          "name": "7",
+          "name": "",
           "desc": "",
           "lecturer": "",
           "day": "",
@@ -1386,7 +1386,7 @@
         {
           "id": "case-08",
           "num": 8,
-          "name": "8",
+          "name": "",
           "desc": "",
           "lecturer": "",
           "day": "",
@@ -1399,9 +1399,9 @@
         {
           "id": "case-09",
           "num": 9,
-          "name": "Right NSM + SLNB + IBR · เลขที่ 9",
-          "desc": "นางสาวณัฐพร ชัยทรัพย์ (6911809)",
-          "lecturer": "นางสาวณัฐพร ชัยทรัพย์",
+          "name": "Right NSM + SLNB + IBR",
+          "desc": "",
+          "lecturer": "",
           "day": "",
           "qrange": "",
           "qcount": "",
@@ -1418,7 +1418,7 @@
         {
           "id": "case-10",
           "num": 10,
-          "name": "10",
+          "name": "",
           "desc": "",
           "lecturer": "",
           "day": "",
@@ -1431,7 +1431,7 @@
         {
           "id": "case-11",
           "num": 11,
-          "name": "11",
+          "name": "",
           "desc": "",
           "lecturer": "",
           "day": "",
@@ -1444,7 +1444,7 @@
         {
           "id": "case-12",
           "num": 12,
-          "name": "12",
+          "name": "",
           "desc": "",
           "lecturer": "",
           "day": "",
@@ -1457,7 +1457,7 @@
         {
           "id": "case-13",
           "num": 13,
-          "name": "13",
+          "name": "",
           "desc": "",
           "lecturer": "",
           "day": "",
@@ -1470,7 +1470,7 @@
         {
           "id": "case-14",
           "num": 14,
-          "name": "14",
+          "name": "",
           "desc": "",
           "lecturer": "",
           "day": "",
@@ -1483,7 +1483,7 @@
         {
           "id": "case-15",
           "num": 15,
-          "name": "15",
+          "name": "",
           "desc": "",
           "lecturer": "",
           "day": "",
@@ -1496,7 +1496,7 @@
         {
           "id": "case-16",
           "num": 16,
-          "name": "16",
+          "name": "",
           "desc": "",
           "lecturer": "",
           "day": "",
@@ -1509,7 +1509,7 @@
         {
           "id": "case-17",
           "num": 17,
-          "name": "17",
+          "name": "",
           "desc": "",
           "lecturer": "",
           "day": "",
@@ -1522,7 +1522,7 @@
         {
           "id": "case-18",
           "num": 18,
-          "name": "18",
+          "name": "",
           "desc": "",
           "lecturer": "",
           "day": "",
@@ -1535,7 +1535,7 @@
         {
           "id": "case-19",
           "num": 19,
-          "name": "19",
+          "name": "",
           "desc": "",
           "lecturer": "",
           "day": "",
@@ -1548,7 +1548,7 @@
         {
           "id": "case-20",
           "num": 20,
-          "name": "20",
+          "name": "",
           "desc": "",
           "lecturer": "",
           "day": "",
@@ -1561,7 +1561,7 @@
         {
           "id": "case-21",
           "num": 21,
-          "name": "21",
+          "name": "",
           "desc": "",
           "lecturer": "",
           "day": "",
@@ -1574,7 +1574,7 @@
         {
           "id": "case-22",
           "num": 22,
-          "name": "22",
+          "name": "",
           "desc": "",
           "lecturer": "",
           "day": "",
@@ -1587,7 +1587,7 @@
         {
           "id": "case-23",
           "num": 23,
-          "name": "23",
+          "name": "",
           "desc": "",
           "lecturer": "",
           "day": "",
@@ -1600,7 +1600,7 @@
         {
           "id": "case-24",
           "num": 24,
-          "name": "24",
+          "name": "",
           "desc": "",
           "lecturer": "",
           "day": "",
@@ -1613,7 +1613,7 @@
         {
           "id": "case-25",
           "num": 25,
-          "name": "25",
+          "name": "",
           "desc": "",
           "lecturer": "",
           "day": "",
@@ -1626,9 +1626,9 @@
         {
           "id": "case-26",
           "num": 26,
-          "name": "Total mastectomy + SLNB · เลขที่ 26",
-          "desc": "นางสาววัชราพรรณ สุทธิสมบัติ (6911826)",
-          "lecturer": "นางสาววัชราพรรณ สุทธิสมบัติ",
+          "name": "Total mastectomy + SLNB",
+          "desc": "",
+          "lecturer": "",
           "day": "",
           "qrange": "",
           "qcount": "",
@@ -1645,7 +1645,7 @@
         {
           "id": "case-27",
           "num": 27,
-          "name": "27",
+          "name": "",
           "desc": "",
           "lecturer": "",
           "day": "",
@@ -1658,7 +1658,7 @@
         {
           "id": "case-28",
           "num": 28,
-          "name": "28",
+          "name": "",
           "desc": "",
           "lecturer": "",
           "day": "",
@@ -1671,9 +1671,9 @@
         {
           "id": "case-29",
           "num": 29,
-          "name": "Tympanoplasty (ปะเยื่อแก้วหู) · เลขที่ 29",
-          "desc": "นางสาวศิรินทรา พุทธา (6911829)",
-          "lecturer": "นางสาวศิรินทรา พุทธา",
+          "name": "Tympanoplasty (ปะเยื่อแก้วหู)",
+          "desc": "",
+          "lecturer": "",
           "day": "",
           "qrange": "",
           "qcount": "",
@@ -1690,7 +1690,7 @@
         {
           "id": "case-30",
           "num": 30,
-          "name": "30",
+          "name": "",
           "desc": "",
           "lecturer": "",
           "day": "",
@@ -1703,7 +1703,7 @@
         {
           "id": "case-31",
           "num": 31,
-          "name": "31",
+          "name": "",
           "desc": "",
           "lecturer": "",
           "day": "",
@@ -1716,7 +1716,7 @@
         {
           "id": "case-32",
           "num": 32,
-          "name": "32",
+          "name": "",
           "desc": "",
           "lecturer": "",
           "day": "",
@@ -1729,7 +1729,7 @@
         {
           "id": "case-33",
           "num": 33,
-          "name": "33",
+          "name": "",
           "desc": "",
           "lecturer": "",
           "day": "",
@@ -1742,7 +1742,7 @@
         {
           "id": "case-34",
           "num": 34,
-          "name": "34",
+          "name": "",
           "desc": "",
           "lecturer": "",
           "day": "",
@@ -1755,9 +1755,9 @@
         {
           "id": "case-35",
           "num": 35,
-          "name": "Laparoscopic LAR + colostomy · เลขที่ 35",
-          "desc": "นางสาวสุตนันท์ ไตรทศมนตรี (6911835)",
-          "lecturer": "นางสาวสุตนันท์ ไตรทศมนตรี",
+          "name": "Laparoscopic LAR + colostomy",
+          "desc": "",
+          "lecturer": "",
           "day": "",
           "qrange": "",
           "qcount": "",
@@ -1774,7 +1774,7 @@
         {
           "id": "case-36",
           "num": 36,
-          "name": "36",
+          "name": "",
           "desc": "",
           "lecturer": "",
           "day": "",
@@ -1787,7 +1787,7 @@
         {
           "id": "case-37",
           "num": 37,
-          "name": "37",
+          "name": "",
           "desc": "",
           "lecturer": "",
           "day": "",
@@ -1800,7 +1800,7 @@
         {
           "id": "case-38",
           "num": 38,
-          "name": "38",
+          "name": "",
           "desc": "",
           "lecturer": "",
           "day": "",
@@ -1813,7 +1813,7 @@
         {
           "id": "case-39",
           "num": 39,
-          "name": "39",
+          "name": "",
           "desc": "",
           "lecturer": "",
           "day": "",
@@ -1826,7 +1826,7 @@
         {
           "id": "case-40",
           "num": 40,
-          "name": "40",
+          "name": "",
           "desc": "",
           "lecturer": "",
           "day": "",
@@ -1839,7 +1839,7 @@
         {
           "id": "case-41",
           "num": 41,
-          "name": "41",
+          "name": "",
           "desc": "",
           "lecturer": "",
           "day": "",
@@ -1852,9 +1852,9 @@
         {
           "id": "case-42",
           "num": 42,
-          "name": "Scoliosis spinal fusion + O-arm · เลขที่ 42",
-          "desc": "นายอดิศักดิ์ ศักดิ์มาก (6911842)",
-          "lecturer": "นายอดิศักดิ์ ศักดิ์มาก",
+          "name": "Scoliosis spinal fusion + O-arm",
+          "desc": "",
+          "lecturer": "",
           "day": "",
           "qrange": "",
           "qcount": "",
@@ -1871,7 +1871,7 @@
         {
           "id": "case-43",
           "num": 43,
-          "name": "43",
+          "name": "",
           "desc": "",
           "lecturer": "",
           "day": "",
@@ -1884,7 +1884,7 @@
         {
           "id": "case-44",
           "num": 44,
-          "name": "44",
+          "name": "",
           "desc": "",
           "lecturer": "",
           "day": "",
@@ -1897,7 +1897,7 @@
         {
           "id": "case-45",
           "num": 45,
-          "name": "45",
+          "name": "",
           "desc": "",
           "lecturer": "",
           "day": "",
@@ -1910,7 +1910,7 @@
         {
           "id": "case-46",
           "num": 46,
-          "name": "46",
+          "name": "",
           "desc": "",
           "lecturer": "",
           "day": "",
@@ -1923,7 +1923,7 @@
         {
           "id": "case-47",
           "num": 47,
-          "name": "47",
+          "name": "",
           "desc": "",
           "lecturer": "",
           "day": "",
@@ -1936,7 +1936,7 @@
         {
           "id": "case-48",
           "num": 48,
-          "name": "48",
+          "name": "",
           "desc": "",
           "lecturer": "",
           "day": "",
