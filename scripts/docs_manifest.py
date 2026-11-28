@@ -40,7 +40,9 @@ def _cqi_pdf(num, slug, label="Slides"):
 ADDITIONAL_CQI_DOCS = [
     _cqi("cqi-group-1-uro-stone-trap", 1, "URO stone trap · กลุ่ม 1",
          "12 พ.ย. 2569", "พว.ญาณนันท์ รัตนธีรวิเชียร, พว.ชนกานต์ กำจรกิตติคุณ",
-         [_cqi_pdf(1, "uro-stone-trap")],
+         [_cqi_pdf(1, "uro-stone-trap"),
+          {"label": "รายงาน", "tracking": "01b-uro-stone-trap-report.pdf",
+           "url": f"{BASE}/slides/cqi/01b-uro-stone-trap-report.pdf"}],
          desc="อุปกรณ์ดักเก็บเศษนิ่วจากระบบ suction (RIRS)"),
     _cqi("cqi-group-2-redose-reminder", 2, "Re-dose reminder · กลุ่ม 2",
          "12 พ.ย. 2569", "พว.เบญจมาภรณ์ ศรีแจ่ม, พว.สุนันทา ดิษฐประเสริฐ",
