@@ -1168,6 +1168,11 @@
               "label": "Slides",
               "tracking": "04-safety-oto-packing.pdf",
               "url": "https://kttwatt.github.io/periop-mu55/slides/cqi/04-safety-oto-packing.pdf"
+            },
+            {
+              "label": "รายงาน",
+              "tracking": "04b-safety-oto-packing-report.pdf",
+              "url": "https://kttwatt.github.io/periop-mu55/slides/cqi/04b-safety-oto-packing-report.pdf"
             }
           ],
           "status": "ok"
