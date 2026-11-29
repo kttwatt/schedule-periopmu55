@@ -2037,10 +2037,10 @@ def build_html(course, sessions, homework, notes):
       <section class="friends-card">
         <div class="friends-emoji" aria-hidden="true">💌</div>
         <h2 class="friends-title">Friendship</h2>
-        <p class="friends-lead">เพื่อน 48 คน เลือกเลขของเพื่อนแล้วเขียนความทรงจำ คำอวยพร หรือคำขอบคุณถึงกันได้เลย ทุกคนเห็นข้อความของกันและกัน</p>
+        <p class="friends-lead">เพื่อน 48 คน เลือกเลขที่ของเพื่อนแล้วเขียนความทรงจำ คำอวยพร หรือคำขอบคุณถึงกันได้เลย ทุกคนเห็นข้อความของกันและกัน</p>
         <a class="friends-btn" href="http://100.121.173.92:8020/" target="_blank" rel="noopener">เปิดสมุดความทรงจำ →</a>
         <ul class="friends-points">
-          <li>ไม่ต้องสมัคร ไม่ต้องล็อกอิน — ใส่ชื่อเล่นของตัวเองแล้วเขียนได้เลย</li>
+          <li>ใส่ชื่อเล่นของตัวเอง (ไม่ระบุก็ได้) แล้วเขียนได้เลย</li>
           <li>ลบได้เฉพาะข้อความที่ตัวเองเขียน</li>
           <li>เปิดได้จากอุปกรณ์ที่อยู่ในเครือข่ายของกลุ่ม (Tailscale) เท่านั้น</li>
         </ul>
