@@ -1213,6 +1213,22 @@ DOCS_CSS = """
   position: relative; z-index: 1;
 }
 .main-panel-hidden { display: none !important; }
+/* ===== แท็บสมุดเพื่อน (Friendship) ===== */
+.main-tab[data-main="friends"].active {
+  background: var(--card); color: #e11d48;
+  border-top: 3px solid #e11d48;
+  box-shadow: 0 -2px 6px -3px rgba(225, 29, 72, .35);
+}
+.friends-card { max-width: 720px; margin: 10px auto; padding: 10px 6px 6px; text-align: center; }
+.friends-emoji { font-size: 2.4rem; line-height: 1; }
+.friends-title { font-size: 1.3rem; margin: 10px 0 8px; color: var(--text); }
+.friends-lead { color: var(--muted); font-size: .95rem; margin: 0 auto 18px; max-width: 54ch; }
+.friends-btn { display: inline-block; background: #ff5c7a; color: #fff; font-weight: 700;
+  text-decoration: none; padding: 14px 22px; border-radius: 14px; font-size: 1rem; }
+.friends-btn:hover { background: #f43f5e; }
+.friends-points { text-align: left; margin: 20px auto 0; padding-left: 1.2em;
+  color: var(--muted); font-size: .9rem; max-width: 54ch; }
+.friends-points li { margin: 6px 0; }
 body.docs-mode #fabToday { display: none; }
 .docs-toolbar { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; margin: 0 0 14px; }
 .docs-chips {
@@ -1669,6 +1685,7 @@ DOCS_JS = """
   var searchEl = document.getElementById('docsSearch');
   var scheduleMain = document.getElementById('scheduleMain');
   var docsMain = document.getElementById('docsMain');
+  var friendsMain = document.getElementById('friendsMain');
   var mainTabs = Array.prototype.slice.call(document.querySelectorAll('.main-tab'));
   var chips = Array.prototype.slice.call(document.querySelectorAll('.docs-chips .chip'));
   if (!listEl || !docsMain || !scheduleMain || typeof DOCS === 'undefined') return;
@@ -1831,14 +1848,17 @@ DOCS_JS = """
 
   function showMain(which, pushHash) {
     var isDocs = which === 'docs';
-    docsMain.classList.toggle('main-panel-hidden', !isDocs);
-    scheduleMain.classList.toggle('main-panel-hidden', isDocs);
+    ['schedule', 'docs', 'friends'].forEach(function (name) {
+      var panel = name === 'schedule' ? scheduleMain : (name === 'docs' ? docsMain : friendsMain);
+      if (panel) panel.classList.toggle('main-panel-hidden', name !== which);
+    });
     document.body.classList.toggle('docs-mode', isDocs);
     mainTabs.forEach(function (b) {
-      b.classList.toggle('active', b.getAttribute('data-main') === (isDocs ? 'docs' : 'schedule'));
+      b.classList.toggle('active', b.getAttribute('data-main') === which);
     });
     if (pushHash) {
-      var h = isDocs ? ('#docs' + (state.exam === 'all' ? '' : '/' + state.exam)) : '#schedule';
+      var h = which === 'docs' ? ('#docs' + (state.exam === 'all' ? '' : '/' + state.exam))
+            : which === 'friends' ? '#friends' : '#schedule';
       if (location.hash !== h) {
         try { history.replaceState(null, '', h); } catch (err) { location.hash = h; }
       }
@@ -1849,6 +1869,7 @@ DOCS_JS = """
     var h = (location.hash || '').replace(/^#/, '');
     if (h.indexOf('docs') !== 0) {
       if (h === 'schedule') showMain('schedule', false);
+      else if (h === 'friends') showMain('friends', false);
       return;
     }
     var parts = h.split('/');
@@ -1966,6 +1987,7 @@ def build_html(course, sessions, homework, notes):
     <div class="main-tabs">
       <button type="button" class="main-tab active" data-main="schedule"><span class="cal-ico" aria-hidden="true"><span class="cal-ico-head" id="calIcoHead">—</span><span class="cal-ico-day" id="calIcoDay">–</span></span> ตารางเรียน</button>
       <button type="button" class="main-tab" data-main="docs">📚 เอกสารรายวิชา</button>
+      <button type="button" class="main-tab" data-main="friends">💌 สมุดเพื่อน</button>
     </div>
 
     <div id="scheduleMain" class="main-panel">
@@ -2002,6 +2024,20 @@ def build_html(course, sessions, homework, notes):
         <div class="docs-count" id="docsCount"></div>
       </div>
       <div id="docsList"></div>
+    </div>
+
+    <div id="friendsMain" class="main-panel main-panel-hidden">
+      <section class="friends-card">
+        <div class="friends-emoji" aria-hidden="true">💌</div>
+        <h2 class="friends-title">สมุดความทรงจำ · Friendship</h2>
+        <p class="friends-lead">เพื่อน 48 คน เลือกเลขของเพื่อนแล้วเขียนความทรงจำ คำอวยพร หรือคำขอบคุณถึงกันได้เลย ทุกคนเห็นข้อความของกันและกัน</p>
+        <a class="friends-btn" href="http://100.121.173.92:8020/" target="_blank" rel="noopener">เปิดสมุดความทรงจำ →</a>
+        <ul class="friends-points">
+          <li>ไม่ต้องสมัคร ไม่ต้องล็อกอิน — ใส่ชื่อเล่นของตัวเองแล้วเขียนได้เลย</li>
+          <li>ลบได้เฉพาะข้อความที่ตัวเองเขียน</li>
+          <li>เปิดได้จากอุปกรณ์ที่อยู่ในเครือข่ายของกลุ่ม (Tailscale) เท่านั้น</li>
+        </ul>
+      </section>
     </div>
       </div>
     </div>
