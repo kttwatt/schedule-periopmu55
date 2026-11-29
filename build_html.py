@@ -1214,6 +1214,7 @@ DOCS_CSS = """
 }
 .main-panel-hidden { display: none !important; }
 /* ===== แท็บสมุดเพื่อน (Friendship) ===== */
+.main-tabs { align-items: stretch; }
 .main-tab[data-main="friends"].active {
   background: var(--card); color: #e11d48;
   border-top: 3px solid #e11d48;
