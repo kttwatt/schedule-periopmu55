@@ -1987,7 +1987,7 @@ def build_html(course, sessions, homework, notes):
     <div class="main-tabs">
       <button type="button" class="main-tab active" data-main="schedule"><span class="cal-ico" aria-hidden="true"><span class="cal-ico-head" id="calIcoHead">—</span><span class="cal-ico-day" id="calIcoDay">–</span></span> ตารางเรียน</button>
       <button type="button" class="main-tab" data-main="docs">📚 เอกสารรายวิชา</button>
-      <button type="button" class="main-tab" data-main="friends">💌 สมุดเพื่อน</button>
+      <button type="button" class="main-tab" data-main="friends">Friendship</button>
     </div>
 
     <div id="scheduleMain" class="main-panel">
@@ -2029,7 +2029,7 @@ def build_html(course, sessions, homework, notes):
     <div id="friendsMain" class="main-panel main-panel-hidden">
       <section class="friends-card">
         <div class="friends-emoji" aria-hidden="true">💌</div>
-        <h2 class="friends-title">สมุดความทรงจำ · Friendship</h2>
+        <h2 class="friends-title">Friendship</h2>
         <p class="friends-lead">เพื่อน 48 คน เลือกเลขของเพื่อนแล้วเขียนความทรงจำ คำอวยพร หรือคำขอบคุณถึงกันได้เลย ทุกคนเห็นข้อความของกันและกัน</p>
         <a class="friends-btn" href="http://100.121.173.92:8020/" target="_blank" rel="noopener">เปิดสมุดความทรงจำ →</a>
         <ul class="friends-points">
