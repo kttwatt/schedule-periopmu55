@@ -578,6 +578,9 @@ body.docs-mode .fab-top { bottom: calc(16px + env(safe-area-inset-bottom, 0px));
 .friends-open:hover { text-decoration: underline; }
 .friends-frame iframe { display: block; width: 100%; height: min(78vh, 880px); min-height: 540px;
   border: 1px solid var(--border); border-radius: 14px; background: #fff; }
+.friends-frame.fs { position: fixed; inset: 0; z-index: 9999; background: #060c1a; padding: 0; }
+.friends-frame.fs iframe { height: 100vh; min-height: 0; border: 0; border-radius: 0; }
+body.friends-fs { overflow: hidden; }
 @media (max-width: 620px) { .friends-frame iframe { height: 72vh; min-height: 460px; } }
 .friends-emoji { font-size: 2.4rem; line-height: 1; }
 .friends-title { font-size: 1.3rem; margin: 10px 0 8px; color: var(--text); }
@@ -2012,6 +2015,17 @@ const DOCS = {"generated": "2026-11-29", "exams": [{"id": "exam1", "label": "ส
 
   mainTabs.forEach(function (b) {
     b.addEventListener('click', function () { showMain(b.getAttribute('data-main'), true); });
+  });
+
+  // the friendship book asks for a real full-screen view when its cover lightbox opens
+  window.addEventListener('message', function (e) {
+    var frame = document.getElementById('friendsIframe');
+    var wrap = frame && frame.parentNode;
+    if (!frame || !wrap || e.source !== frame.contentWindow) return;
+    var msg = e.data && e.data.friendshipLightbox;
+    if (!msg) return;
+    wrap.classList.toggle('fs', msg === 'open');
+    document.body.classList.toggle('friends-fs', msg === 'open');
   });
 
   chips.forEach(function (c) {
