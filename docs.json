@@ -1282,7 +1282,7 @@
     {
       "id": "case",
       "label": "Case Study",
-      "date_label": "เรียงตามเลขที่ 1–48 · มีเอกสาร 8 ราย",
+      "date_label": "เรียงตามเลขที่ 1–48 · มีเอกสาร 10 ราย",
       "urlbase": "https://kttwatt.github.io/periop-mu55/slides/case/",
       "subjects": [
         {
@@ -1563,7 +1563,7 @@
         {
           "id": "case-19",
           "num": 19,
-          "name": "",
+          "name": "Superficial parotidectomy with NIMS (เนื้องอกต่อมน้ำลาย)",
           "sub": "Ear-Nose and Throat surgery",
           "desc": "",
           "lecturer": "",
@@ -1571,13 +1571,19 @@
           "qrange": "",
           "qcount": "",
           "exam": "case",
-          "docs": [],
-          "status": "pending"
+          "docs": [
+            {
+              "label": "รายงาน",
+              "tracking": "19-6911819_parotidectomy-nims.pdf",
+              "url": "https://kttwatt.github.io/periop-mu55/slides/case/19-6911819_parotidectomy-nims.pdf"
+            }
+          ],
+          "status": "ok"
         },
         {
           "id": "case-20",
           "num": 20,
-          "name": "",
+          "name": "TUR-P (ตัดต่อมลูกหมากผ่านท่อปัสสาวะ)",
           "sub": "Urology surgery",
           "desc": "",
           "lecturer": "",
@@ -1585,8 +1591,14 @@
           "qrange": "",
           "qcount": "",
           "exam": "case",
-          "docs": [],
-          "status": "pending"
+          "docs": [
+            {
+              "label": "รายงาน",
+              "tracking": "20-6911820_turp-prostate.pdf",
+              "url": "https://kttwatt.github.io/periop-mu55/slides/case/20-6911820_turp-prostate.pdf"
+            }
+          ],
+          "status": "ok"
         },
         {
           "id": "case-21",
