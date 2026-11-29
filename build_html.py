@@ -1247,6 +1247,10 @@ DOCS_CSS = """
 .friends-frame.fs { position: fixed; inset: 0; z-index: 9999; background: #060c1a; padding: 0; }
 .friends-frame.fs iframe { height: 100vh; min-height: 0; border: 0; border-radius: 0; }
 body.friends-fs { overflow: hidden; }
+/* .main-panel creates a stacking context (z-index:1), so the expanded frame must
+   lift the panel itself above the tabs, and the tabs are hidden while it is open. */
+body.friends-fs #friendsMain { z-index: 9999; }
+body.friends-fs .main-tabs { display: none; }
 @media (max-width: 620px) { .friends-frame iframe { height: 72vh; min-height: 460px; } }
 .friends-emoji { font-size: 2.4rem; line-height: 1; }
 .friends-title { font-size: 1.3rem; margin: 10px 0 8px; color: var(--text); }
