@@ -6,6 +6,7 @@ schedule.md is the hand-reconciled source of truth: it already reflects cancella
 for course header metadata (code/name/program/period).
 """
 import json
+import os
 import re
 import html
 from datetime import datetime, timedelta
@@ -15,6 +16,21 @@ from urllib.parse import quote
 # Parked for now, but parsing/mapping logic stays intact — flip to True to
 # bring back doc-chip rendering + its CSS without touching anything else.
 DOC_CHIPS = False
+
+# Public link for the Friendship memory book. The URL comes from a tunnel that can
+# rotate, so it lives in friends_url.txt (updated by scripts/update_friends_url.sh)
+# and is baked into index.html at build time.
+_FRIENDS_URL_FILE = os.path.join(os.path.dirname(os.path.abspath(__file__)), "friends_url.txt")
+FRIENDS_URL_DEFAULT = "https://d97a6d6ea2f90a.app.lhr.life/"
+
+
+def friends_url():
+    try:
+        with open(_FRIENDS_URL_FILE, encoding="utf-8") as f:
+            url = f.read().strip()
+        return url or FRIENDS_URL_DEFAULT
+    except OSError:
+        return FRIENDS_URL_DEFAULT
 
 THAI_MONTHS = [
     "", "ม.ค.", "ก.พ.", "มี.ค.", "เม.ย.", "พ.ค.", "มิ.ย.",
@@ -2038,11 +2054,11 @@ def build_html(course, sessions, homework, notes):
         <div class="friends-emoji" aria-hidden="true">💌</div>
         <h2 class="friends-title">Friendship</h2>
         <p class="friends-lead">เพื่อน 48 คน เลือกเลขที่ของเพื่อนแล้วเขียนความทรงจำ คำอวยพร หรือคำขอบคุณถึงกันได้เลย ทุกคนเห็นข้อความของกันและกัน</p>
-        <a class="friends-btn" href="http://100.121.173.92:8020/" target="_blank" rel="noopener">เปิดสมุดความทรงจำ →</a>
+        <a class="friends-btn" href="{friends_url()}" target="_blank" rel="noopener">เปิดสมุดความทรงจำ →</a>
         <ul class="friends-points">
           <li>ใส่ชื่อเล่นของตัวเอง (ไม่ระบุก็ได้) แล้วเขียนได้เลย</li>
           <li>ลบได้เฉพาะข้อความที่ตัวเองเขียน</li>
-          <li>เปิดได้จากอุปกรณ์ที่อยู่ในเครือข่ายของกลุ่ม (Tailscale) เท่านั้น</li>
+          <li>เปิดได้จากลิงก์นี้ทุกเครื่อง ทุกเครือข่าย ไม่ต้องติดตั้งอะไร</li>
         </ul>
       </section>
     </div>
