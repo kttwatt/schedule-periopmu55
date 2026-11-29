@@ -64,7 +64,9 @@ ADDITIONAL_CQI_DOCS = [
          desc="มั่นใจทุกเลนส์ ปลอดภัยทุกดวงตา"),
     _cqi("cqi-group-6-pneumo-safe", 6, "Pneumo Safe · กลุ่ม 6",
          "12 พ.ย. 2569", "พว.สุภกฤตา ทองธานี, พว.ฐิติยา วายุภักตร์",
-         [_cqi_pdf(6, "pneumo-safe")],
+         [_cqi_pdf(6, "pneumo-safe"),
+          {"label": "รายงาน", "tracking": "06b-pneumo-safe-report.pdf",
+           "url": f"{BASE}/slides/cqi/06b-pneumo-safe-report.pdf"}],
          desc="สายรัดจัดระเบียบสายอุปกรณ์ IPC"),
     _cqi("cqi-group-7-hip-block", 7, "Hip B(Lock) Ultra Smooth · กลุ่ม 7",
          "13 พ.ย. 2569", "พว.อัณชลี ศรีสุข", [

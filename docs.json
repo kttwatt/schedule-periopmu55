@@ -1206,6 +1206,11 @@
               "label": "Slides",
               "tracking": "06-pneumo-safe.pdf",
               "url": "https://kttwatt.github.io/periop-mu55/slides/cqi/06-pneumo-safe.pdf"
+            },
+            {
+              "label": "รายงาน",
+              "tracking": "06b-pneumo-safe-report.pdf",
+              "url": "https://kttwatt.github.io/periop-mu55/slides/cqi/06b-pneumo-safe-report.pdf"
             }
           ],
           "status": "ok"
