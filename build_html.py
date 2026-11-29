@@ -1230,6 +1230,12 @@ DOCS_CSS = """
 .friends-points { text-align: left; margin: 20px auto 0; padding-left: 1.2em;
   color: var(--muted); font-size: .9rem; max-width: 54ch; }
 .friends-points li { margin: 6px 0; }
+@media (max-width: 620px) {
+  /* แท็บแคบ: ไอคอนอยู่บน ข้อความอยู่ใต้ ไอคอน+ข้อความกึ่งกลางแท็บทั้งคู่ */
+  .main-tab { flex-direction: column; gap: 3px; padding: 9px 6px 11px; line-height: 1.25; text-align: center; }
+  .main-tab > .cal-ico { width: 1.5em; height: 1.5em; }
+  .main-tab > .tab-ico { font-size: 1.15em; line-height: 1; }
+}
 body.docs-mode #fabToday { display: none; }
 .docs-toolbar { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; margin: 0 0 14px; }
 .docs-chips {
@@ -1987,7 +1993,7 @@ def build_html(course, sessions, homework, notes):
 
     <div class="main-tabs">
       <button type="button" class="main-tab active" data-main="schedule"><span class="cal-ico" aria-hidden="true"><span class="cal-ico-head" id="calIcoHead">—</span><span class="cal-ico-day" id="calIcoDay">–</span></span> ตารางเรียน</button>
-      <button type="button" class="main-tab" data-main="docs">📚 เอกสารรายวิชา</button>
+      <button type="button" class="main-tab" data-main="docs"><span class="tab-ico" aria-hidden="true">📚</span> เอกสารรายวิชา</button>
       <button type="button" class="main-tab" data-main="friends">Friendship</button>
     </div>
 
