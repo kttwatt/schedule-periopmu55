@@ -2064,7 +2064,6 @@ def build_html(course, sessions, homework, notes):
     <div id="friendsMain" class="main-panel main-panel-hidden">
       <div class="friends-bar">
         <span class="friends-bar-title">💌 Friendship · สมุดความทรงจำ — เลือกเลขเพื่อนแล้วเขียนถึงกันได้เลย</span>
-        <a class="friends-open" href="{friends_url()}" target="_blank" rel="noopener">เปิดเต็มจอ ↗</a>
       </div>
       <div class="friends-frame">
         <iframe id="friendsIframe" data-src="{friends_url()}" title="Friendship สมุดความทรงจำ" loading="lazy" referrerpolicy="no-referrer"></iframe>
