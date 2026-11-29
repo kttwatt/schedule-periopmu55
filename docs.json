@@ -1,5 +1,5 @@
 {
-  "generated": "2026-11-28",
+  "generated": "2026-11-29",
   "exams": [
     {
       "id": "exam1",
@@ -1277,7 +1277,7 @@
     {
       "id": "case",
       "label": "Case Study",
-      "date_label": "เรียงตามเลขที่ 1–48 · มีเอกสาร 7 ราย",
+      "date_label": "เรียงตามเลขที่ 1–48 · มีเอกสาร 8 ราย",
       "urlbase": "https://kttwatt.github.io/periop-mu55/slides/case/",
       "subjects": [
         {
@@ -1842,7 +1842,7 @@
         {
           "id": "case-38",
           "num": 38,
-          "name": "",
+          "name": "Total abdominal hysterectomy + BSO (มะเร็งรังไข่)",
           "sub": "Obstetrics surgery",
           "desc": "",
           "lecturer": "",
@@ -1850,8 +1850,14 @@
           "qrange": "",
           "qcount": "",
           "exam": "case",
-          "docs": [],
-          "status": "pending"
+          "docs": [
+            {
+              "label": "รายงาน",
+              "tracking": "38-6911838_tah-bso-ovarian-cancer.pdf",
+              "url": "https://kttwatt.github.io/periop-mu55/slides/case/38-6911838_tah-bso-ovarian-cancer.pdf"
+            }
+          ],
+          "status": "ok"
         },
         {
           "id": "case-39",
