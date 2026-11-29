@@ -1237,6 +1237,14 @@ DOCS_CSS = """
   box-shadow: 0 -2px 6px -3px rgba(225, 29, 72, .35);
 }
 .friends-card { max-width: 720px; margin: 10px auto; padding: 10px 6px 6px; text-align: center; }
+.friends-bar { display: flex; align-items: center; justify-content: space-between; gap: 10px;
+  padding: 2px 2px 10px; font-size: .9rem; color: var(--muted); flex-wrap: wrap; }
+.friends-bar-title { font-weight: 600; }
+.friends-open { color: var(--primary); font-weight: 700; text-decoration: none; white-space: nowrap; }
+.friends-open:hover { text-decoration: underline; }
+.friends-frame iframe { display: block; width: 100%; height: min(78vh, 880px); min-height: 540px;
+  border: 1px solid var(--border); border-radius: 14px; background: #fff; }
+@media (max-width: 620px) { .friends-frame iframe { height: 72vh; min-height: 460px; } }
 .friends-emoji { font-size: 2.4rem; line-height: 1; }
 .friends-title { font-size: 1.3rem; margin: 10px 0 8px; color: var(--text); }
 .friends-lead { color: var(--muted); font-size: .95rem; margin: 0 auto 18px; max-width: 54ch; }
@@ -1879,6 +1887,10 @@ DOCS_JS = """
     mainTabs.forEach(function (b) {
       b.classList.toggle('active', b.getAttribute('data-main') === which);
     });
+    var fr = document.getElementById('friendsIframe');
+    if (fr && !fr.getAttribute('src') && fr.getAttribute('data-src')) {
+      fr.setAttribute('src', fr.getAttribute('data-src'));
+    }
     if (pushHash) {
       var h = which === 'docs' ? ('#docs' + (state.exam === 'all' ? '' : '/' + state.exam))
             : which === 'friends' ? '#friends' : '#schedule';
@@ -2050,16 +2062,13 @@ def build_html(course, sessions, homework, notes):
     </div>
 
     <div id="friendsMain" class="main-panel main-panel-hidden">
-      <section class="friends-card">
-        <div class="friends-emoji" aria-hidden="true">💌</div>
-        <h2 class="friends-title">Friendship</h2>
-        <p class="friends-lead">เพื่อน 48 คน เลือกเลขที่ของเพื่อนแล้วเขียนความทรงจำ คำอวยพร หรือคำขอบคุณถึงกันได้เลย ทุกคนเห็นข้อความของกันและกัน</p>
-        <a class="friends-btn" href="{friends_url()}" target="_blank" rel="noopener">เปิดสมุดความทรงจำ →</a>
-        <ul class="friends-points">
-          <li>ใส่ชื่อเล่นของตัวเอง (ไม่ระบุก็ได้) แล้วเขียนได้เลย</li>
-          <li>ลบได้เฉพาะข้อความที่ตัวเองเขียน</li>
-        </ul>
-      </section>
+      <div class="friends-bar">
+        <span class="friends-bar-title">💌 Friendship · สมุดความทรงจำ — เลือกเลขเพื่อนแล้วเขียนถึงกันได้เลย</span>
+        <a class="friends-open" href="{friends_url()}" target="_blank" rel="noopener">เปิดเต็มจอ ↗</a>
+      </div>
+      <div class="friends-frame">
+        <iframe id="friendsIframe" data-src="{friends_url()}" title="Friendship สมุดความทรงจำ" loading="lazy" referrerpolicy="no-referrer"></iframe>
+      </div>
     </div>
       </div>
     </div>
