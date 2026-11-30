@@ -181,6 +181,20 @@ ADDITIONAL_OTHER_DOCS = [{
     }],
     "status": "ok",
 }, {
+    "id": "acute-limb-ischemia",
+    "num": 55,
+    "name": "Evolution of Treatment in Acute Limb Ischemia",
+    "lecturer": "พว.อาณดา แก้วนาคุณมณี",
+    "day": "30 พ.ย.",
+    "qrange": "",
+    "qcount": "",
+    "exam": "other",
+    "docs": [{
+        "label": "สไลด์",
+        "url": f"{BASE}/slides/other/2026-11-30-acute-limb-ischemia.pdf",
+    }],
+    "status": "ok",
+}, {
     "id": "clinical-practice-orientation",
     "num": 53,
     "name": "Orientation การฝึกภาคปฏิบัติ",
