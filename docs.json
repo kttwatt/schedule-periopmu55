@@ -1,5 +1,5 @@
 {
-  "generated": "2026-11-29",
+  "generated": "2026-11-30",
   "exams": [
     {
       "id": "exam1",
@@ -1287,7 +1287,7 @@
     {
       "id": "case",
       "label": "Case Study",
-      "date_label": "เรียงตามเลขที่ 1–48 · มีเอกสาร 10 ราย",
+      "date_label": "เรียงตามเลขที่ 1–48 · มีเอกสาร 11 ราย",
       "urlbase": "https://kttwatt.github.io/periop-mu55/slides/case/",
       "subjects": [
         {
@@ -1360,7 +1360,7 @@
         {
           "id": "case-05",
           "num": 5,
-          "name": "",
+          "name": "Total thyroidectomy with NIMs (เนื้องอกต่อมไทรอยด์)",
           "sub": "Ear-Nose and Throat surgery",
           "desc": "",
           "lecturer": "",
@@ -1368,8 +1368,14 @@
           "qrange": "",
           "qcount": "",
           "exam": "case",
-          "docs": [],
-          "status": "pending"
+          "docs": [
+            {
+              "label": "รายงาน",
+              "tracking": "05-6911805_thyroidectomy-nims.pdf",
+              "url": "https://kttwatt.github.io/periop-mu55/slides/case/05-6911805_thyroidectomy-nims.pdf"
+            }
+          ],
+          "status": "ok"
         },
         {
           "id": "case-06",

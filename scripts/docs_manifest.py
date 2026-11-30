@@ -98,6 +98,8 @@ CASE_DOCS = {
     3: {"topic": "Posterior spinal fusion + O-arm (osteoporotic fracture)", "sid": "6911803",
         "files": [("03-6911803_spinal-fusion-oarm-report.pdf", "รายงาน"),
                   ("03-6911803_spinal-fusion-oarm-slides.pdf", "Slides")]},
+    5: {"topic": "Total thyroidectomy with NIMs (เนื้องอกต่อมไทรอยด์)", "sid": "6911805",
+        "files": [("05-6911805_thyroidectomy-nims.pdf", "รายงาน")]},
     6: {"topic": "BipoLEP (ต่อมลูกหมากผ่านท่อปัสสาวะ)", "sid": "6911806",
         "files": [("06-6911806_bipolep-prostate.pdf", "รายงาน")]},
     9: {"topic": "Right NSM + SLNB + IBR", "sid": "6911809",
