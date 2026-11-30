@@ -83,7 +83,9 @@ ADDITIONAL_CQI_DOCS = [
          desc="ถุงรองรับกระบอกน้ำอุ่นสำหรับล้างหน้าเลนส์กล้องผ่าตัด"),
     _cqi("cqi-group-9-ipc-check-and-go", 9, "IPC Check & Go · กลุ่ม 9",
          "13 พ.ย. 2569", "พว.ธนพรรณ กุณาละสิริ",
-         [_cqi_pdf(9, "ipc-check-and-go")],
+         [_cqi_pdf(9, "ipc-check-and-go"),
+          {"label": "รายงาน", "tracking": "09b-ipc-check-and-go-report.pdf",
+           "url": f"{BASE}/slides/cqi/09b-ipc-check-and-go-report.pdf"}],
          desc="ป้องกัน DVT/PE ในผ่าตัดระบบประสาท"),
 ]
 
@@ -112,6 +114,8 @@ CASE_DOCS = {
          "files": [("19-6911819_parotidectomy-nims.pdf", "รายงาน")]},
     20: {"topic": "TUR-P (ตัดต่อมลูกหมากผ่านท่อปัสสาวะ)", "sid": "6911820",
          "files": [("20-6911820_turp-prostate.pdf", "รายงาน")]},
+    23: {"topic": "STA-MCA bypass with EDAMs (Moya moya disease)", "sid": "6911823",
+         "files": [("23-6911823_sta-mca-bypass-moya-moya.pdf", "รายงาน")]},
     26: {"topic": "Total mastectomy + SLNB", "sid": "6911826",
          "files": [("26-6911826_mastectomy-slnb.pdf", "รายงาน")]},
     27: {"topic": "Insulinoma — ผ่าตัดตับอ่อนแบบ robot-assisted",
