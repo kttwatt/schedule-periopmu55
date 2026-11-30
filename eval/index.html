@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="robots" content="noindex, nofollow, noarchive">
+<meta name="referrer" content="no-referrer">
+<title>ความคิดเห็น / ความรู้สึกต่อหลักสูตร</title>
+<style>
+:root{
+  --bg:#fdf6fa; --card:#fff; --text:#1f2530; --muted:#8a7a84;
+  --border:#f7d4e4; --pink:#db2777; --pink-deep:#9d174d; --pink-soft:#fce7f3;
+}
+*{box-sizing:border-box}
+html{font-size:18px;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--text);
+  font-family:"Noto Sans Thai","Sarabun","TH Sarabun New",-apple-system,BlinkMacSystemFont,"Segoe UI",system-ui,sans-serif;
+  line-height:1.45}
+.container{max-width:760px;margin:0 auto;padding:14px 12px 40px}
+header.course-header{padding:14px 2px 12px;border-bottom:2px solid var(--pink);margin-bottom:14px}
+.header-brand{font-size:1.05rem;font-weight:800;color:var(--pink);letter-spacing:.02em;text-transform:uppercase;margin-bottom:6px}
+.header-program{font-size:1.55rem;font-weight:800;line-height:1.35}
+.backlink{display:inline-block;font-size:.85rem;color:var(--pink);text-decoration:none;margin:2px 0 14px}
+.section{background:var(--card);border:1.5px solid var(--border);border-radius:14px;padding:14px;margin-bottom:14px}
+.sec-head{display:flex;align-items:center;gap:8px;margin-bottom:8px}
+.sec-badge{background:var(--pink);color:#fff;font-size:.8rem;font-weight:800;border-radius:999px;padding:3px 11px}
+.sec-badge.prac{background:var(--pink-deep)}
+.sec-help{font-size:.92rem;color:#5b4a53;margin:0 0 10px;font-weight:600}
+textarea{width:100%;min-height:170px;border:1.5px solid var(--border);border-radius:12px;padding:12px;
+  font-family:inherit;font-size:.95rem;line-height:1.5;color:var(--text);background:#fffafc;resize:vertical}
+textarea::placeholder{color:#c0a9b6}
+textarea:focus{outline:2px solid var(--pink);outline-offset:1px;border-color:var(--pink)}
+.counter{font-size:.76rem;color:var(--muted);text-align:right;margin-top:4px}
+.counter.over{color:#b91c1c;font-weight:800}
+.submit{width:100%;height:54px;border:none;border-radius:14px;background:var(--pink);color:#fff;
+  font-family:inherit;font-size:1.05rem;font-weight:800;box-shadow:0 4px 14px rgba(219,39,119,.30);cursor:pointer}
+.submit:active{transform:scale(.985)}
+.submit[disabled]{opacity:.55;box-shadow:none;cursor:default}
+.status{font-size:.88rem;text-align:center;margin-top:12px;min-height:1.3em;font-weight:700}
+.status.err{color:#b91c1c}
+.status.ok{color:#15803d}
+.done{background:#fff;border:1.5px solid var(--border);border-radius:14px;padding:26px 18px;text-align:center}
+.done .big{font-size:1.4rem;font-weight:800;color:var(--pink);margin-bottom:8px}
+.done .sub{font-size:.9rem;color:var(--muted);margin-bottom:16px}
+.done a{display:inline-block;background:var(--pink);color:#fff;text-decoration:none;font-weight:800;
+  padding:12px 22px;border-radius:12px;font-size:.95rem}
+.hp{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}
+</style>
+</head>
+<body>
+<div class="container">
+  <header class="course-header">
+    <div class="header-brand">Periop-mu55 · แบบสอบถาม</div>
+    <div class="header-program">ความคิดเห็น / ความรู้สึกต่อหลักสูตร</div>
+  </header>
+
+  <a class="backlink" href="../">← กลับตารางเรียน</a>
+
+  <form id="f" novalidate>
+    <div class="section">
+      <div class="sec-head"><span class="sec-badge">ภาคทฤษฎี</span></div>
+      <p class="sec-help">พิมพ์ความคิดเห็น / ความรู้สึกต่อภาคทฤษฎี</p>
+      <textarea id="theory" maxlength="1000" placeholder="พิมพ์ได้เลย…"></textarea>
+      <div class="counter" id="cTheory">0 / 1000</div>
+    </div>
+
+    <div class="section">
+      <div class="sec-head"><span class="sec-badge prac">ภาคปฏิบัติ</span></div>
+      <p class="sec-help">พิมพ์ความคิดเห็น / ความรู้สึกต่อภาคปฏิบัติ</p>
+      <textarea id="prac" maxlength="1000" placeholder="พิมพ์ได้เลย…"></textarea>
+      <div class="counter" id="cPrac">0 / 1000</div>
+    </div>
+
+    <input class="hp" id="website" tabindex="-1" autocomplete="off" aria-hidden="true">
+
+    <button class="submit" id="btn" type="submit" disabled>ส่งความคิดเห็น</button>
+    <div class="status" id="st" role="status" aria-live="polite"></div>
+  </form>
+
+  <div class="done" id="done" hidden>
+    <div class="big">ได้รับความคิดเห็นแล้ว 🌸</div>
+    <div class="sub">ขอบคุณที่ช่วยสะท้อนความคิดเห็นครับ</div>
+    <a href="../">กลับตารางเรียน</a>
+  </div>
+</div>
+
+<script>
+(function () {
+  var HOOK = "https://discord.com/api/webhooks/1576918536079548446/zOUNyl1NJmE6rgBtFVTrHBJOZqQ2-3LQY1jwXBMCWJSQcV4AsDorVD0ZJ_5maTPf6Jiz?thread_id=1576918531734376590";
+  var FALLBACK = "https://discord.com/api/webhooks/1576918536079548446/zOUNyl1NJmE6rgBtFVTrHBJOZqQ2-3LQY1jwXBMCWJSQcV4AsDorVD0ZJ_5maTPf6Jiz";
+
+  var f = document.getElementById('f');
+  var th = document.getElementById('theory');
+  var pr = document.getElementById('prac');
+  var btn = document.getElementById('btn');
+  var st = document.getElementById('st');
+  var hp = document.getElementById('website');
+  var done = document.getElementById('done');
+
+  function counter(el, out, max) {
+    el.addEventListener('input', function () {
+      out.textContent = el.value.length + ' / ' + max;
+      out.classList.toggle('over', el.value.length > max);
+      btn.disabled = !(th.value.trim() || pr.value.trim()) || th.value.length > 1000 || pr.value.length > 1000;
+    });
+  }
+  counter(th, document.getElementById('cTheory'), 1000);
+  counter(pr, document.getElementById('cPrac'), 1000);
+
+  function build() {
+    var t = th.value.trim(), p = pr.value.trim();
+    var parts = ['📥 **ความคิดเห็นใหม่**'];
+    parts.push('🌸 **ภาคทฤษฎี**\n' + (t || '—'));
+    parts.push('🩺 **ภาคปฏิบัติ**\n' + (p || '—'));
+    return parts.join('\n\n');
+  }
+
+  function post(url, body) {
+    return fetch(url + '&wait=false', {
+      method: 'POST',
+      headers: {'Content-Type': 'application/json'},
+      body: JSON.stringify(body)
+    });
+  }
+
+  f.addEventListener('submit', function (e) {
+    e.preventDefault();
+    if (hp.value) { return; }
+    var text = build();
+    if (text.length > 1950) { st.className = 'status err'; st.textContent = 'ข้อความยาวเกินไป'; return; }
+    btn.disabled = true;
+    st.className = 'status'; st.textContent = 'กำลังส่ง…';
+    post(HOOK, {content: text, allowed_mentions: {parse: []}})
+      .then(function (r) {
+        if (r.ok || r.status === 204) { finish(); return; }
+        if (r.status === 404) { return post(FALLBACK, {content: text, allowed_mentions: {parse: []}}).then(function (r2) {
+          if (r2.ok || r2.status === 204) { finish(); return; }
+          throw new Error('HTTP ' + r2.status);
+        }); }
+        throw new Error('HTTP ' + r.status);
+      })
+      .catch(function (err) {
+        btn.disabled = false;
+        st.className = 'status err';
+        st.textContent = 'ส่งไม่สำเร็จ (' + err.message + ') — ลองอีกครั้ง';
+      });
+  });
+
+  function finish() {
+    f.hidden = true;
+    done.hidden = false;
+    window.scrollTo(0, 0);
+  }
+})();
+</script>
+</body>
+</html>

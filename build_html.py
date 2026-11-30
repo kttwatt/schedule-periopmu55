@@ -642,6 +642,7 @@ CSS = """
   --today: #166534;
   --today-light: #dcfce7;
   --today-text: #14532d;
+  --eval: #f97316;
   --grid-mon: #fff3b0;
   --grid-mon-text: #7a5b00;
   --grid-tue: #ffd6ea;
@@ -950,6 +951,30 @@ footer.page-footer {
 }
 .fab-top:active { transform: scale(.92); }
 body.docs-mode .fab-top { bottom: calc(16px + env(safe-area-inset-bottom, 0px)); }
+
+.fab-eval {
+  position: fixed;
+  right: 16px;
+  bottom: calc(16px + env(safe-area-inset-bottom, 0px) + 128px);
+  z-index: 42;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  height: 46px;
+  padding: 0 16px;
+  border: none;
+  border-radius: 999px;
+  background: var(--eval);
+  color: #fff;
+  font-family: inherit;
+  font-size: .9rem;
+  font-weight: 700;
+  text-decoration: none;
+  box-shadow: 0 4px 14px rgba(249, 115, 22, .40);
+  cursor: pointer;
+}
+.fab-eval:active { transform: scale(.94); }
+body.docs-mode #fabEval { display: none; }
 """
 
 # Doc-chip CSS lives inside the CSS block above (kept intact for easy
@@ -2097,6 +2122,7 @@ def build_html(course, sessions, homework, notes):
   <button id="fabToday" class="fab-today" type="button" aria-label="วันนี้">
     <span class="fab-icon" aria-hidden="true">👉</span><span id="fabLabel">วันนี้</span>
   </button>
+  <a id="fabEval" class="fab-eval" href="eval/" aria-label="ประเมินหลักสูตร"><span aria-hidden="true">✍️</span><span>ประเมินหลักสูตร</span></a>
   <button id="fabTop" class="fab-top" type="button" aria-label="กลับขึ้นด้านบน" title="กลับขึ้นด้านบน">
     <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false">
       <path d="M12 4.6l7.2 7.2-1.8 1.8-4.2-4.2V20h-2.4V9.4l-4.2 4.2-1.8-1.8z" fill="currentColor"/>
