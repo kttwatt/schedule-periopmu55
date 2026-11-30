@@ -106,6 +106,8 @@ CASE_DOCS = {
         "files": [("09-6911809_right-nsm-slnb-ibr.pdf", "รายงาน")]},
     11: {"topic": "Alveolar bone graft (ปากแหว่งเพดานโหว่)",
          "files": [("11-abg-alveolar-bone-graft.pdf", "รายงาน")]},
+    18: {"topic": "RIRS (ส่องกล้องสลายนิ่วในไตผ่านท่อไต)", "sid": "6911818",
+         "files": [("18-6911818_rirs-kidney-stone.pdf", "รายงาน")]},
     19: {"topic": "Superficial parotidectomy with NIMS (เนื้องอกต่อมน้ำลาย)", "sid": "6911819",
          "files": [("19-6911819_parotidectomy-nims.pdf", "รายงาน")]},
     20: {"topic": "TUR-P (ตัดต่อมลูกหมากผ่านท่อปัสสาวะ)", "sid": "6911820",
