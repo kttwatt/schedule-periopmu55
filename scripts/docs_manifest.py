@@ -321,6 +321,21 @@ ADDITIONAL_SEMINAR_DOCS = [{
     }],
     "status": "ok",
 }, {
+    "id": "seminar-patient-positioning",
+    "num": None,
+    "name": "การจัดท่าผู้ป่วยในการผ่าตัดอย่างปลอดภัย · ไม่ระบุกลุ่ม",
+    "lecturer": "ศ.ดร.อุษาวดี อัศดรวิเศษ, ผศ.ดร.รัตติมา ศิริโหราชัย",
+    "day": "",
+    "qrange": "",
+    "qcount": "",
+    "exam": "seminar",
+    "docs": [{
+        "label": "รายงาน",
+        "tracking": "patient-positioning-safety-report.pdf",
+        "url": f"{BASE}/slides/seminar/patient-positioning-safety-report.pdf",
+    }],
+    "status": "ok",
+}, {
     "id": "seminar-single-use-device-reuse",
     "num": None,
     "name": "Safe Management of Reuse Single-use Medical Devices · ไม่ระบุกลุ่ม",
