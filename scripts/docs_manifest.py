@@ -124,6 +124,8 @@ CASE_DOCS = {
          "files": [("29-6911829_tympanoplasty.pdf", "รายงาน")]},
     35: {"topic": "Laparoscopic LAR + colostomy", "sid": "6911835",
          "files": [("35-6911835_lap-lar-colostomy.pdf", "รายงาน")]},
+    36: {"topic": "Bilateral total knee arthroplasty", "sid": "6911836",
+         "files": [("36-6911836_btka-bilateral-knee.pdf", "รายงาน")]},
     38: {"topic": "Total abdominal hysterectomy + BSO (มะเร็งรังไข่)", "sid": "6911838",
          "files": [("38-6911838_tah-bso-ovarian-cancer.pdf", "รายงาน")]},
     42: {"topic": "Scoliosis spinal fusion + O-arm", "sid": "6911842",

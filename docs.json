@@ -1332,7 +1332,7 @@
     {
       "id": "case",
       "label": "Case Study",
-      "date_label": "เรียงตามเลขที่ 1–48 · มีเอกสาร 17 ราย",
+      "date_label": "เรียงตามเลขที่ 1–48 · มีเอกสาร 18 ราย",
       "urlbase": "https://kttwatt.github.io/periop-mu55/slides/case/",
       "subjects": [
         {
@@ -1911,7 +1911,7 @@
         {
           "id": "case-36",
           "num": 36,
-          "name": "",
+          "name": "Bilateral total knee arthroplasty",
           "sub": "Orthopaedic surgery",
           "desc": "",
           "lecturer": "",
@@ -1919,8 +1919,14 @@
           "qrange": "",
           "qcount": "",
           "exam": "case",
-          "docs": [],
-          "status": "pending"
+          "docs": [
+            {
+              "label": "รายงาน",
+              "tracking": "36-6911836_btka-bilateral-knee.pdf",
+              "url": "https://kttwatt.github.io/periop-mu55/slides/case/36-6911836_btka-bilateral-knee.pdf"
+            }
+          ],
+          "status": "ok"
         },
         {
           "id": "case-37",
