@@ -951,6 +951,11 @@
               "label": "เพิ่มเติม",
               "tracking": "group-3_anti-fatigue-floor-mat-study.pdf",
               "url": "https://kttwatt.github.io/periop-mu55/slides/seminar/group-3_anti-fatigue-floor-mat-study.pdf"
+            },
+            {
+              "label": "รายงาน",
+              "tracking": "group-3_msd-prevention-report.pdf",
+              "url": "https://kttwatt.github.io/periop-mu55/slides/seminar/group-3_msd-prevention-report.pdf"
             }
           ],
           "status": "ok"
@@ -1287,7 +1292,7 @@
     {
       "id": "case",
       "label": "Case Study",
-      "date_label": "เรียงตามเลขที่ 1–48 · มีเอกสาร 11 ราย",
+      "date_label": "เรียงตามเลขที่ 1–48 · มีเอกสาร 13 ราย",
       "urlbase": "https://kttwatt.github.io/periop-mu55/slides/case/",
       "subjects": [
         {
@@ -1462,7 +1467,7 @@
         {
           "id": "case-11",
           "num": 11,
-          "name": "",
+          "name": "Alveolar bone graft (ปากแหว่งเพดานโหว่)",
           "sub": "General surgery",
           "desc": "",
           "lecturer": "",
@@ -1470,8 +1475,14 @@
           "qrange": "",
           "qcount": "",
           "exam": "case",
-          "docs": [],
-          "status": "pending"
+          "docs": [
+            {
+              "label": "รายงาน",
+              "tracking": "11-abg-alveolar-bone-graft.pdf",
+              "url": "https://kttwatt.github.io/periop-mu55/slides/case/11-abg-alveolar-bone-graft.pdf"
+            }
+          ],
+          "status": "ok"
         },
         {
           "id": "case-12",
@@ -1704,7 +1715,7 @@
         {
           "id": "case-27",
           "num": 27,
-          "name": "",
+          "name": "Insulinoma — ผ่าตัดตับอ่อนแบบ robot-assisted",
           "sub": "General surgery",
           "desc": "",
           "lecturer": "",
@@ -1712,8 +1723,14 @@
           "qrange": "",
           "qcount": "",
           "exam": "case",
-          "docs": [],
-          "status": "pending"
+          "docs": [
+            {
+              "label": "รายงาน",
+              "tracking": "27-insulinoma-robot-assisted.pdf",
+              "url": "https://kttwatt.github.io/periop-mu55/slides/case/27-insulinoma-robot-assisted.pdf"
+            }
+          ],
+          "status": "ok"
         },
         {
           "id": "case-28",
