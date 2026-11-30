@@ -1292,7 +1292,7 @@
     {
       "id": "case",
       "label": "Case Study",
-      "date_label": "เรียงตามเลขที่ 1–48 · มีเอกสาร 14 ราย",
+      "date_label": "เรียงตามเลขที่ 1–48 · มีเอกสาร 16 ราย",
       "urlbase": "https://kttwatt.github.io/periop-mu55/slides/case/",
       "subjects": [
         {
@@ -1989,7 +1989,7 @@
         {
           "id": "case-44",
           "num": 44,
-          "name": "",
+          "name": "CRIF with cephalomedullary nail (กระดูกต้นขาหัก)",
           "sub": "Orthopaedic surgery",
           "desc": "",
           "lecturer": "",
@@ -1997,13 +1997,19 @@
           "qrange": "",
           "qcount": "",
           "exam": "case",
-          "docs": [],
-          "status": "pending"
+          "docs": [
+            {
+              "label": "รายงาน",
+              "tracking": "44-6911844_crif-cephalomedullary-nail.pdf",
+              "url": "https://kttwatt.github.io/periop-mu55/slides/case/44-6911844_crif-cephalomedullary-nail.pdf"
+            }
+          ],
+          "status": "ok"
         },
         {
           "id": "case-45",
           "num": 45,
-          "name": "",
+          "name": "Laparoscopic bilateral ovarian cystectomy",
           "sub": "Obstetrics surgery",
           "desc": "",
           "lecturer": "",
@@ -2011,8 +2017,14 @@
           "qrange": "",
           "qcount": "",
           "exam": "case",
-          "docs": [],
-          "status": "pending"
+          "docs": [
+            {
+              "label": "รายงาน",
+              "tracking": "45-6911845_lap-bilateral-ovarian-cystectomy.pdf",
+              "url": "https://kttwatt.github.io/periop-mu55/slides/case/45-6911845_lap-bilateral-ovarian-cystectomy.pdf"
+            }
+          ],
+          "status": "ok"
         },
         {
           "id": "case-46",

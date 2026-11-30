@@ -124,6 +124,10 @@ CASE_DOCS = {
          "files": [("38-6911838_tah-bso-ovarian-cancer.pdf", "รายงาน")]},
     42: {"topic": "Scoliosis spinal fusion + O-arm", "sid": "6911842",
          "files": [("42-6911842_scoliosis-spinal-fusion-oarm.pdf", "รายงาน")]},
+    44: {"topic": "CRIF with cephalomedullary nail (กระดูกต้นขาหัก)", "sid": "6911844",
+         "files": [("44-6911844_crif-cephalomedullary-nail.pdf", "รายงาน")]},
+    45: {"topic": "Laparoscopic bilateral ovarian cystectomy", "sid": "6911845",
+         "files": [("45-6911845_lap-bilateral-ovarian-cystectomy.pdf", "รายงาน")]},
 }
 
 ADDITIONAL_CASE_DOCS = [
