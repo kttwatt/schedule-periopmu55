@@ -1269,6 +1269,10 @@ DOCS_CSS = """
   padding: 14px 12px 18px;
   position: relative; z-index: 1;
 }
+/* the friendship book brings its own surface: the iframe touches the card edges */
+#friendsMain { padding: 0; overflow: hidden; border-radius: 0 14px 14px 14px; }
+#friendsMain .friends-frame { overflow: hidden; border-radius: 0 14px 14px 14px; }
+#friendsMain .friends-frame iframe { display: block; }
 .main-panel-hidden { display: none !important; }
 /* ===== แท็บสมุดเพื่อน (Friendship) ===== */
 .main-tabs { align-items: stretch; }
