@@ -1277,14 +1277,14 @@ DOCS_CSS = """
   border-top: 3px solid #e11d48;
   box-shadow: 0 -2px 6px -3px rgba(225, 29, 72, .35);
 }
-.friends-card { max-width: 720px; margin: 10px auto; padding: 10px 6px 6px; text-align: center; }
+.friends-card { max-width: 720px; margin: 10px auto; padding: 0; text-align: center; }
 .friends-bar { display: flex; align-items: center; justify-content: space-between; gap: 10px;
   padding: 2px 2px 10px; font-size: .9rem; color: var(--muted); flex-wrap: wrap; }
 .friends-bar-title { font-weight: 600; }
 .friends-open { color: var(--primary); font-weight: 700; text-decoration: none; white-space: nowrap; }
 .friends-open:hover { text-decoration: underline; }
 .friends-frame iframe { display: block; width: 100%; height: min(78vh, 880px); min-height: 540px;
-  border: 1px solid var(--border); border-radius: 14px; background: #fff; }
+  border: 0; border-radius: 0; background: #fff; }
 .friends-frame.fs { position: fixed; inset: 0; z-index: 9999; background: #060c1a; padding: 0; }
 .friends-frame.fs iframe { height: 100vh; min-height: 0; border: 0; border-radius: 0; }
 body.friends-fs { overflow: hidden; }
@@ -2154,9 +2154,6 @@ def build_html(course, sessions, homework, notes):
     </div>
 
     <div id="friendsMain" class="main-panel main-panel-hidden">
-      <div class="friends-bar">
-        <span class="friends-bar-title">💌 Friendship · สมุดความทรงจำ — เลือกเลขเพื่อนแล้วเขียนถึงกันได้เลย</span>
-      </div>
       <div class="friends-frame">
         <iframe id="friendsIframe" data-src="{friends_url()}" title="Friendship สมุดความทรงจำ" loading="lazy" referrerpolicy="no-referrer"></iframe>
       </div>
