@@ -325,16 +325,17 @@ body.docs-mode .fab-top { bottom: calc(16px + env(safe-area-inset-bottom, 0px));
 .eval-modal[hidden] { display: none; }
 .eval-card { position: relative; width: min(420px, 100%); background: var(--card); border-radius: 18px;
   padding: 26px 22px 18px; box-shadow: 0 20px 50px rgba(15, 23, 42, .35); text-align: center; }
-.eval-card h2 { margin: 0 0 8px; font-size: 1.25rem; color: var(--text); }
+.eval-card h2 { margin: 0 0 8px; padding: 0 34px; font-size: 1.25rem; color: var(--text); }
 .eval-card p { margin: 0 0 18px; color: var(--muted); font-size: .92rem; line-height: 1.6; }
-.eval-x { position: absolute; top: 10px; right: 10px; width: 34px; height: 34px; border: 0; border-radius: 10px;
-  background: #f1f4f9; color: var(--muted); font-size: 15px; line-height: 1; cursor: pointer; }
-.eval-x:hover { background: #e6ebf3; }
-.eval-actions { display: flex; gap: 10px; justify-content: center; flex-wrap: wrap; }
-.eval-go { display: inline-flex; align-items: center; justify-content: center; min-height: 46px; padding: 0 22px;
+.eval-x { position: absolute; top: 12px; right: 12px; width: 40px; height: 40px; border: 1.5px solid #d7dee9;
+  border-radius: 50%; background: #fff; color: #33415c; font-size: 19px; font-weight: 700; line-height: 1;
+  display: inline-flex; align-items: center; justify-content: center; cursor: pointer;
+  box-shadow: 0 2px 8px rgba(15, 23, 42, .14); transition: background .15s, transform .15s, box-shadow .15s; }
+.eval-x:hover { background: #eef2f8; box-shadow: 0 4px 12px rgba(15, 23, 42, .2); }
+.eval-x:active { transform: scale(.94); }
+.eval-actions { display: flex; justify-content: center; }
+.eval-go { display: inline-flex; align-items: center; justify-content: center; min-height: 46px; padding: 0 28px;
   border-radius: 12px; background: var(--eval); color: #fff; font-weight: 700; text-decoration: none; }
-.eval-later { min-height: 46px; padding: 0 18px; border-radius: 12px; border: 1.5px solid var(--border);
-  background: var(--card); color: var(--muted); font: inherit; font-weight: 600; cursor: pointer; }
 .eval-noshow { display: inline-flex; align-items: center; gap: 6px; margin-top: 14px; color: var(--muted); font-size: .82rem; }
 .fab-eval {
   position: fixed;
@@ -1518,7 +1519,6 @@ body.docs-mode #fabToday { display: none; }
       <p>ช่วยประเมินการเรียนการสอนรุ่นที่ 55 ใช้เวลาประมาณ 2 นาที ความเห็นของทุกคนมีผลกับการปรับปรุงรายวิชา</p>
       <div class="eval-actions">
         <a class="eval-go" href="eval/">ไปประเมิน</a>
-        <button type="button" class="eval-later" id="evalLater">ไว้ก่อน</button>
       </div>
       <label class="eval-noshow"><input type="checkbox" id="evalNoShow"> ไม่ต้องถามอีกในเครื่องนี้</label>
     </div>
@@ -2098,10 +2098,8 @@ const DOCS = {"generated": "2026-12-01", "exams": [{"id": "exam1", "label": "ส
     modal.hidden = false;
     document.body.classList.add('eval-open');
     var x = document.getElementById('evalClose');
-    var later = document.getElementById('evalLater');
     var noshow = document.getElementById('evalNoShow');
     if (x) x.addEventListener('click', function () { close(noshow && noshow.checked); });
-    if (later) later.addEventListener('click', function () { close(noshow && noshow.checked); });
     modal.addEventListener('click', function (e) { if (e.target === modal) close(noshow && noshow.checked); });
     document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && !modal.hidden) close(noshow && noshow.checked); });
     var go = modal.querySelector('.eval-go');
