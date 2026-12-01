@@ -1366,7 +1366,7 @@
     {
       "id": "case",
       "label": "Case Study",
-      "date_label": "เรียงตามเลขที่ 1–48 · มีเอกสาร 20 ราย",
+      "date_label": "เรียงตามเลขที่ 1–48 · มีเอกสาร 22 ราย",
       "urlbase": "https://kttwatt.github.io/periop-mu55/slides/case/",
       "subjects": [
         {
@@ -1773,7 +1773,7 @@
         {
           "id": "case-25",
           "num": 25,
-          "name": "",
+          "name": "Laminectomy L3-S1 + PSF under O-arm (Spinal canal stenosis)",
           "sub": "Neurology surgery",
           "desc": "",
           "lecturer": "",
@@ -1781,8 +1781,14 @@
           "qrange": "",
           "qcount": "",
           "exam": "case",
-          "docs": [],
-          "status": "pending"
+          "docs": [
+            {
+              "label": "รายงาน",
+              "tracking": "25-6911825_laminectomy-l3s1-oarm.pdf",
+              "url": "https://kttwatt.github.io/periop-mu55/slides/case/25-6911825_laminectomy-l3s1-oarm.pdf"
+            }
+          ],
+          "status": "ok"
         },
         {
           "id": "case-26",
@@ -1971,7 +1977,7 @@
         {
           "id": "case-37",
           "num": 37,
-          "name": "",
+          "name": "Penetrating keratoplasty (เปลี่ยนกระจกตาทั้งชั้น)",
           "sub": "Eye surgery",
           "desc": "",
           "lecturer": "",
@@ -1979,8 +1985,14 @@
           "qrange": "",
           "qcount": "",
           "exam": "case",
-          "docs": [],
-          "status": "pending"
+          "docs": [
+            {
+              "label": "รายงาน",
+              "tracking": "37-6911837_pkp-corneal-transplant.pdf",
+              "url": "https://kttwatt.github.io/periop-mu55/slides/case/37-6911837_pkp-corneal-transplant.pdf"
+            }
+          ],
+          "status": "ok"
         },
         {
           "id": "case-38",
