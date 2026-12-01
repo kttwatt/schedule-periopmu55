@@ -908,6 +908,40 @@
           "status": "ok"
         },
         {
+          "id": "corneal-transplant-nursing",
+          "num": 56,
+          "name": "บทบาทพยาบาลห้องผ่าตัดกับการผ่าตัดเปลี่ยนกระจกตา",
+          "lecturer": "พว.อัจฉราวดี สุบรรณเสณี",
+          "day": "1 ธ.ค.",
+          "qrange": "",
+          "qcount": "",
+          "exam": "other",
+          "docs": [
+            {
+              "label": "สไลด์",
+              "url": "https://kttwatt.github.io/periop-mu55/slides/other/2026-12-01-corneal-transplant-nursing.pdf"
+            }
+          ],
+          "status": "ok"
+        },
+        {
+          "id": "lymphedema-surgery-nursing",
+          "num": 57,
+          "name": "บทบาทการพยาบาลในการผ่าตัด Lymphedema",
+          "lecturer": "พว.พีรดา คุณานันทกิจ",
+          "day": "1 ธ.ค.",
+          "qrange": "",
+          "qcount": "",
+          "exam": "other",
+          "docs": [
+            {
+              "label": "สไลด์",
+              "url": "https://kttwatt.github.io/periop-mu55/slides/other/2026-12-01-lymphedema.pdf"
+            }
+          ],
+          "status": "ok"
+        },
+        {
           "id": "clinical-practice-orientation",
           "num": 53,
           "name": "Orientation การฝึกภาคปฏิบัติ",
