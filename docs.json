@@ -1,5 +1,5 @@
 {
-  "generated": "2026-11-30",
+  "generated": "2026-12-01",
   "exams": [
     {
       "id": "exam1",
@@ -940,23 +940,6 @@
             }
           ],
           "status": "ok"
-        },
-        {
-          "id": "hemorrhagic-stroke",
-          "num": 55,
-          "name": "บทบาทการพยาบาลในการผ่าตัดผู้ป่วย Hemorrhagic Stroke",
-          "lecturer": "พว.ธนัชพร ผลทวีชัย",
-          "day": "1 ธ.ค.",
-          "qrange": "",
-          "qcount": "",
-          "exam": "other",
-          "docs": [
-            {
-              "label": "สไลด์",
-              "url": "https://kttwatt.github.io/periop-mu55/slides/other/2026-12-01-hemorrhagic-stroke.pdf"
-            }
-          ],
-          "status": "ok"
         }
       ]
     },
@@ -1349,7 +1332,7 @@
     {
       "id": "case",
       "label": "Case Study",
-      "date_label": "เรียงตามเลขที่ 1–48 · มีเอกสาร 18 ราย",
+      "date_label": "เรียงตามเลขที่ 1–48 · มีเอกสาร 19 ราย",
       "urlbase": "https://kttwatt.github.io/periop-mu55/slides/case/",
       "subjects": [
         {
@@ -1369,7 +1352,7 @@
         {
           "id": "case-02",
           "num": 2,
-          "name": "",
+          "name": "Orchidopexy (อัณฑะไม่ลงถุง)",
           "sub": "General surgery",
           "desc": "",
           "lecturer": "",
@@ -1377,8 +1360,14 @@
           "qrange": "",
           "qcount": "",
           "exam": "case",
-          "docs": [],
-          "status": "pending"
+          "docs": [
+            {
+              "label": "รายงาน",
+              "tracking": "02-6911802_orchidopexy.pdf",
+              "url": "https://kttwatt.github.io/periop-mu55/slides/case/02-6911802_orchidopexy.pdf"
+            }
+          ],
+          "status": "ok"
         },
         {
           "id": "case-03",

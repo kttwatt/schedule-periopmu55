@@ -97,6 +97,8 @@ CASE_ROSTER = {
 }
 
 CASE_DOCS = {
+    2: {"topic": "Orchidopexy (อัณฑะไม่ลงถุง)", "sid": "6911802",
+        "files": [("02-6911802_orchidopexy.pdf", "รายงาน")]},
     3: {"topic": "Posterior spinal fusion + O-arm (osteoporotic fracture)", "sid": "6911803",
         "files": [("03-6911803_spinal-fusion-oarm-report.pdf", "รายงาน"),
                   ("03-6911803_spinal-fusion-oarm-slides.pdf", "Slides")]},
