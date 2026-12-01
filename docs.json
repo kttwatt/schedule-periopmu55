@@ -940,6 +940,23 @@
             }
           ],
           "status": "ok"
+        },
+        {
+          "id": "hemorrhagic-stroke",
+          "num": 55,
+          "name": "บทบาทการพยาบาลในการผ่าตัดผู้ป่วย Hemorrhagic Stroke",
+          "lecturer": "พว.ธนัชพร ผลทวีชัย",
+          "day": "1 ธ.ค.",
+          "qrange": "",
+          "qcount": "",
+          "exam": "other",
+          "docs": [
+            {
+              "label": "สไลด์",
+              "url": "https://kttwatt.github.io/periop-mu55/slides/other/2026-12-01-hemorrhagic-stroke.pdf"
+            }
+          ],
+          "status": "ok"
         }
       ]
     },
