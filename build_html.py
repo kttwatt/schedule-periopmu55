@@ -1310,6 +1310,11 @@ body.friends-fs .main-tabs { display: none; }
   .main-tab { flex-direction: column; gap: 3px; padding: 9px 6px 11px; line-height: 1.25; text-align: center; }
   .main-tab > .cal-ico { width: 1.5em; height: 1.5em; }
   .main-tab > .tab-ico { font-size: 1.15em; line-height: 1; }
+  .h8 { position: relative; display: inline-flex; align-items: center; justify-content: center; width: 20px; height: 18px; color: #e11d48; vertical-align: -2px; }
+  .h8 svg { width: 20px; height: 18px; display: block; }
+  .h8 b { position: absolute; top: 3px; left: 0; right: 0; text-align: center; font: 700 9px/1 "Pixelify Sans", ui-monospace, monospace;
+    color: #fff; letter-spacing: .2px; }
+  .h8 b:empty { display: none; }
 }
 body.docs-mode #fabToday { display: none; }
 .docs-toolbar { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; margin: 0 0 14px; }
@@ -1939,6 +1944,14 @@ DOCS_JS = """
     mainTabs.forEach(function (b) {
       b.classList.toggle('active', b.getAttribute('data-main') === which);
     });
+    // the book inside the iframe reports its heart total -> tab badge
+    window.addEventListener('message', function (e) {
+      var d = e.data || {};
+      if (typeof d.friendshipHearts !== 'number') return;
+      var el = document.getElementById('friendsHeartNum');
+      if (!el) return;
+      el.textContent = d.friendshipHearts > 99 ? '99+' : String(d.friendshipHearts);
+    });
     var fr = document.getElementById('friendsIframe');
     if (fr && !fr.getAttribute('src') && fr.getAttribute('data-src')) {
       fr.setAttribute('src', fr.getAttribute('data-src'));
@@ -2114,7 +2127,7 @@ def build_html(course, sessions, homework, notes):
     <div class="main-tabs">
       <button type="button" class="main-tab active" data-main="schedule"><span class="cal-ico" aria-hidden="true"><span class="cal-ico-head" id="calIcoHead">—</span><span class="cal-ico-day" id="calIcoDay">–</span></span> ตารางเรียน</button>
       <button type="button" class="main-tab" data-main="docs"><span class="tab-ico" aria-hidden="true">📚</span> เอกสารรายวิชา</button>
-      <button type="button" class="main-tab" data-main="friends">Friendship</button>
+      <button type="button" class="main-tab" data-main="friends"><span class="tab-ico" aria-hidden="true"><span class="h8"><svg viewBox="0 0 9 8" shape-rendering="crispEdges"><g fill="currentColor"><rect x="1" y="0" width="2" height="1"/><rect x="4" y="0" width="2" height="1"/><rect x="0" y="1" width="9" height="2"/><rect x="1" y="3" width="7" height="1"/><rect x="2" y="4" width="5" height="1"/><rect x="3" y="5" width="3" height="1"/><rect x="4" y="6" width="1" height="1"/></g></svg><b id="friendsHeartNum">0</b></span></span> Friendship</button>
     </div>
 
     <div id="scheduleMain" class="main-panel">
