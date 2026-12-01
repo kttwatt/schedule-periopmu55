@@ -2178,9 +2178,6 @@ def build_html(course, sessions, homework, notes):
       </div>
     </div>
 
-    <footer class="page-footer">
-      สร้างจากไฟล์ schedule.md (ฉบับตรวจทานล่าสุด) — ใช้เพื่ออ้างอิงเท่านั้น กรุณาตรวจสอบประกาศทางการอีกครั้ง
-    </footer>
   </div>
   <button id="fabToday" class="fab-today" type="button" aria-label="วันนี้">
     <span class="fab-icon" aria-hidden="true">👉</span><span id="fabLabel">วันนี้</span>
