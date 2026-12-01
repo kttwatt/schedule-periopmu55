@@ -952,6 +952,22 @@ footer.page-footer {
 .fab-top:active { transform: scale(.92); }
 body.docs-mode .fab-top { bottom: calc(16px + env(safe-area-inset-bottom, 0px)); }
 
+.eval-modal { position: fixed; inset: 0; z-index: 60; display: flex; align-items: center; justify-content: center;
+  padding: 18px; background: rgba(12, 20, 38, .55); backdrop-filter: blur(2px); }
+.eval-modal[hidden] { display: none; }
+.eval-card { position: relative; width: min(420px, 100%); background: var(--card); border-radius: 18px;
+  padding: 26px 22px 18px; box-shadow: 0 20px 50px rgba(15, 23, 42, .35); text-align: center; }
+.eval-card h2 { margin: 0 0 8px; font-size: 1.25rem; color: var(--text); }
+.eval-card p { margin: 0 0 18px; color: var(--muted); font-size: .92rem; line-height: 1.6; }
+.eval-x { position: absolute; top: 10px; right: 10px; width: 34px; height: 34px; border: 0; border-radius: 10px;
+  background: #f1f4f9; color: var(--muted); font-size: 15px; line-height: 1; cursor: pointer; }
+.eval-x:hover { background: #e6ebf3; }
+.eval-actions { display: flex; gap: 10px; justify-content: center; flex-wrap: wrap; }
+.eval-go { display: inline-flex; align-items: center; justify-content: center; min-height: 46px; padding: 0 22px;
+  border-radius: 12px; background: var(--eval); color: #fff; font-weight: 700; text-decoration: none; }
+.eval-later { min-height: 46px; padding: 0 18px; border-radius: 12px; border: 1.5px solid var(--border);
+  background: var(--card); color: var(--muted); font: inherit; font-weight: 600; cursor: pointer; }
+.eval-noshow { display: inline-flex; align-items: center; gap: 6px; margin-top: 14px; color: var(--muted); font-size: .82rem; }
 .fab-eval {
   position: fixed;
   right: 16px;
@@ -974,7 +990,6 @@ body.docs-mode .fab-top { bottom: calc(16px + env(safe-area-inset-bottom, 0px));
   cursor: pointer;
 }
 .fab-eval:active { transform: scale(.94); }
-body.docs-mode #fabEval { display: none; }
 """
 
 # Doc-chip CSS lives inside the CSS block above (kept intact for easy
@@ -1272,6 +1287,7 @@ DOCS_CSS = """
 .friends-frame.fs { position: fixed; inset: 0; z-index: 9999; background: #060c1a; padding: 0; }
 .friends-frame.fs iframe { height: 100vh; min-height: 0; border: 0; border-radius: 0; }
 body.friends-fs { overflow: hidden; }
+body.eval-open { overflow: hidden; }
 /* the floating "ประเมินหลักสูตร" button used to sit on top of the friendship book */
 body.friends-mode .fab-eval { display: none; }
 /* .main-panel creates a stacking context (z-index:1), so the expanded frame must
@@ -1963,6 +1979,37 @@ DOCS_JS = """
     b.addEventListener('click', function () { showMain(b.getAttribute('data-main'), true); });
   });
 
+  // ---- course-evaluation popup ----
+  (function () {
+    var modal = document.getElementById('evalModal');
+    if (!modal) return;
+    var KEY = 'eval-popup';
+    var STORE = 'eval-popup-off';
+    var day = new Date().toISOString().slice(0, 10);
+    var seen = null, off = null;
+    try { seen = localStorage.getItem(KEY); off = localStorage.getItem(STORE); } catch (e) {}
+    if (off === '1' || seen === day) return;
+    var close = function (remember) {
+      modal.hidden = true;
+      document.body.classList.remove('eval-open');
+      try {
+        localStorage.setItem(KEY, day);
+        if (remember) localStorage.setItem(STORE, '1');
+      } catch (e) {}
+    };
+    modal.hidden = false;
+    document.body.classList.add('eval-open');
+    var x = document.getElementById('evalClose');
+    var later = document.getElementById('evalLater');
+    var noshow = document.getElementById('evalNoShow');
+    if (x) x.addEventListener('click', function () { close(noshow && noshow.checked); });
+    if (later) later.addEventListener('click', function () { close(noshow && noshow.checked); });
+    modal.addEventListener('click', function (e) { if (e.target === modal) close(noshow && noshow.checked); });
+    document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && !modal.hidden) close(noshow && noshow.checked); });
+    var go = modal.querySelector('.eval-go');
+    if (go) go.addEventListener('click', function () { try { localStorage.setItem(STORE, '1'); } catch (e) {} });
+  })();
+
   // the friendship book asks for a real full-screen view when its cover lightbox opens
   window.addEventListener('message', function (e) {
     var frame = document.getElementById('friendsIframe');
@@ -2125,7 +2172,18 @@ def build_html(course, sessions, homework, notes):
   <button id="fabToday" class="fab-today" type="button" aria-label="วันนี้">
     <span class="fab-icon" aria-hidden="true">👉</span><span id="fabLabel">วันนี้</span>
   </button>
-  <a id="fabEval" class="fab-eval" href="eval/" aria-label="ประเมินหลักสูตร"><span>ประเมินหลักสูตร</span></a>
+  <div id="evalModal" class="eval-modal" role="dialog" aria-modal="true" aria-labelledby="evalTitle" hidden>
+    <div class="eval-card">
+      <button type="button" class="eval-x" id="evalClose" aria-label="ปิด">✕</button>
+      <h2 id="evalTitle">ประเมินหลักสูตร</h2>
+      <p>ช่วยประเมินการเรียนการสอนรุ่นที่ 55 ใช้เวลาประมาณ 2 นาที ความเห็นของทุกคนมีผลกับการปรับปรุงรายวิชา</p>
+      <div class="eval-actions">
+        <a class="eval-go" href="eval/">ไปประเมิน</a>
+        <button type="button" class="eval-later" id="evalLater">ไว้ก่อน</button>
+      </div>
+      <label class="eval-noshow"><input type="checkbox" id="evalNoShow"> ไม่ต้องถามอีกในเครื่องนี้</label>
+    </div>
+  </div>
   <button id="fabTop" class="fab-top" type="button" aria-label="กลับขึ้นด้านบน" title="กลับขึ้นด้านบน">
     <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false">
       <path d="M12 4.6l7.2 7.2-1.8 1.8-4.2-4.2V20h-2.4V9.4l-4.2 4.2-1.8-1.8z" fill="currentColor"/>
