@@ -136,6 +136,8 @@ CASE_DOCS = {
          "files": [("44-6911844_crif-cephalomedullary-nail.pdf", "รายงาน")]},
     45: {"topic": "Laparoscopic bilateral ovarian cystectomy", "sid": "6911845",
          "files": [("45-6911845_lap-bilateral-ovarian-cystectomy.pdf", "รายงาน")]},
+    48: {"topic": "VATS lobectomy + lymph node dissection", "sid": "6911848",
+         "files": [("48-6911848_vats-lobectomy.pdf", "รายงาน")]},
 }
 
 ADDITIONAL_CASE_DOCS = [

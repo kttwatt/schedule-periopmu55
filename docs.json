@@ -1366,7 +1366,7 @@
     {
       "id": "case",
       "label": "Case Study",
-      "date_label": "เรียงตามเลขที่ 1–48 · มีเอกสาร 19 ราย",
+      "date_label": "เรียงตามเลขที่ 1–48 · มีเอกสาร 20 ราย",
       "urlbase": "https://kttwatt.github.io/periop-mu55/slides/case/",
       "subjects": [
         {
@@ -2149,7 +2149,7 @@
         {
           "id": "case-48",
           "num": 48,
-          "name": "",
+          "name": "VATS lobectomy + lymph node dissection",
           "sub": "Cardiothoracic surgery",
           "desc": "",
           "lecturer": "",
@@ -2157,8 +2157,14 @@
           "qrange": "",
           "qcount": "",
           "exam": "case",
-          "docs": [],
-          "status": "pending"
+          "docs": [
+            {
+              "label": "รายงาน",
+              "tracking": "48-6911848_vats-lobectomy.pdf",
+              "url": "https://kttwatt.github.io/periop-mu55/slides/case/48-6911848_vats-lobectomy.pdf"
+            }
+          ],
+          "status": "ok"
         }
       ]
     }
