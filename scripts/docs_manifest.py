@@ -126,6 +126,8 @@ CASE_DOCS = {
          "files": [("27-insulinoma-robot-assisted.pdf", "รายงาน")]},
     29: {"topic": "Tympanoplasty (ปะเยื่อแก้วหู)", "sid": "6911829",
          "files": [("29-6911829_tympanoplasty.pdf", "รายงาน")]},
+    30: {"topic": "CLTI — bypass + angioplasty ขาซ้าย", "sid": "6911830",
+         "files": [("30-6911830_clti-bypass-angioplasty.pdf", "รายงาน")]},
     35: {"topic": "Laparoscopic LAR + colostomy", "sid": "6911835",
          "files": [("35-6911835_lap-lar-colostomy.pdf", "รายงาน")]},
     36: {"topic": "Bilateral total knee arthroplasty", "sid": "6911836",

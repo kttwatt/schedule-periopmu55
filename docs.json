@@ -1366,7 +1366,7 @@
     {
       "id": "case",
       "label": "Case Study",
-      "date_label": "เรียงตามเลขที่ 1–48 · มีเอกสาร 22 ราย",
+      "date_label": "เรียงตามเลขที่ 1–48 · มีเอกสาร 23 ราย",
       "urlbase": "https://kttwatt.github.io/periop-mu55/slides/case/",
       "subjects": [
         {
@@ -1867,7 +1867,7 @@
         {
           "id": "case-30",
           "num": 30,
-          "name": "",
+          "name": "CLTI — bypass + angioplasty ขาซ้าย",
           "sub": "General surgery",
           "desc": "",
           "lecturer": "",
@@ -1875,8 +1875,14 @@
           "qrange": "",
           "qcount": "",
           "exam": "case",
-          "docs": [],
-          "status": "pending"
+          "docs": [
+            {
+              "label": "รายงาน",
+              "tracking": "30-6911830_clti-bypass-angioplasty.pdf",
+              "url": "https://kttwatt.github.io/periop-mu55/slides/case/30-6911830_clti-bypass-angioplasty.pdf"
+            }
+          ],
+          "status": "ok"
         },
         {
           "id": "case-31",
