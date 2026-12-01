@@ -1272,6 +1272,8 @@ DOCS_CSS = """
 .friends-frame.fs { position: fixed; inset: 0; z-index: 9999; background: #060c1a; padding: 0; }
 .friends-frame.fs iframe { height: 100vh; min-height: 0; border: 0; border-radius: 0; }
 body.friends-fs { overflow: hidden; }
+/* the floating "ประเมินหลักสูตร" button used to sit on top of the friendship book */
+body.friends-mode .fab-eval { display: none; }
 /* .main-panel creates a stacking context (z-index:1), so the expanded frame must
    lift the panel itself above the tabs, and the tabs are hidden while it is open. */
 body.friends-fs #friendsMain { z-index: 9999; }
@@ -1916,6 +1918,7 @@ DOCS_JS = """
       if (panel) panel.classList.toggle('main-panel-hidden', name !== which);
     });
     document.body.classList.toggle('docs-mode', isDocs);
+    document.body.classList.toggle('friends-mode', which === 'friends');
     mainTabs.forEach(function (b) {
       b.classList.toggle('active', b.getAttribute('data-main') === which);
     });
@@ -2122,7 +2125,7 @@ def build_html(course, sessions, homework, notes):
   <button id="fabToday" class="fab-today" type="button" aria-label="วันนี้">
     <span class="fab-icon" aria-hidden="true">👉</span><span id="fabLabel">วันนี้</span>
   </button>
-  <a id="fabEval" class="fab-eval" href="eval/" aria-label="ประเมินหลักสูตร"><span aria-hidden="true">✍️</span><span>ประเมินหลักสูตร</span></a>
+  <a id="fabEval" class="fab-eval" href="eval/" aria-label="ประเมินหลักสูตร"><span>ประเมินหลักสูตร</span></a>
   <button id="fabTop" class="fab-top" type="button" aria-label="กลับขึ้นด้านบน" title="กลับขึ้นด้านบน">
     <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false">
       <path d="M12 4.6l7.2 7.2-1.8 1.8-4.2-4.2V20h-2.4V9.4l-4.2 4.2-1.8-1.8z" fill="currentColor"/>
