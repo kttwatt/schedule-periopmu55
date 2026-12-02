@@ -263,6 +263,20 @@ ADDITIONAL_OTHER_DOCS = [{
     }],
     "status": "ok",
 }, {
+    "id": "ca-endometrium-nursing",
+    "num": 60,
+    "name": "บทบาทการพยาบาลผู้ป่วย CA Endometrium",
+    "lecturer": "พว.ธิติยา ศาลไพล",
+    "day": "2 ธ.ค.",
+    "qrange": "",
+    "qcount": "",
+    "exam": "other",
+    "docs": [{
+        "label": "สไลด์",
+        "url": f"{BASE}/slides/other/2026-12-02-ca-endometrium.pdf",
+    }],
+    "status": "ok",
+}, {
     "id": "clinical-practice-orientation",
     "num": 53,
     "name": "Orientation การฝึกภาคปฏิบัติ",
