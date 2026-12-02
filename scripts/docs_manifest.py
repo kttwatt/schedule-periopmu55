@@ -249,6 +249,20 @@ ADDITIONAL_OTHER_DOCS = [{
     }],
     "status": "ok",
 }, {
+    "id": "gi-endoscopy-new-technology",
+    "num": 59,
+    "name": "New Technology in GI Scope: What Endoscopy Nurses Should Know?",
+    "lecturer": "พว.ภัคภร เกตุสีสังข์",
+    "day": "2 ธ.ค.",
+    "qrange": "",
+    "qcount": "",
+    "exam": "other",
+    "docs": [{
+        "label": "สไลด์",
+        "url": f"{BASE}/slides/other/2026-12-02-gi-endoscopy-new-technology.pdf",
+    }],
+    "status": "ok",
+}, {
     "id": "clinical-practice-orientation",
     "num": 53,
     "name": "Orientation การฝึกภาคปฏิบัติ",
