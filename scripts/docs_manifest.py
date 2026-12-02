@@ -235,6 +235,20 @@ ADDITIONAL_OTHER_DOCS = [{
     }],
     "status": "ok",
 }, {
+    "id": "full-endoscopic-discectomy",
+    "num": 58,
+    "name": "บทบาทพยาบาลในการดูแลผู้ป่วยผ่าตัด Full Endoscopic Discectomy",
+    "lecturer": "พว.กฤษณี ก้อนพิงค์",
+    "day": "2 ธ.ค.",
+    "qrange": "",
+    "qcount": "",
+    "exam": "other",
+    "docs": [{
+        "label": "สไลด์",
+        "url": f"{BASE}/slides/other/2026-12-02-full-endoscopic-discectomy.pdf",
+    }],
+    "status": "ok",
+}, {
     "id": "clinical-practice-orientation",
     "num": 53,
     "name": "Orientation การฝึกภาคปฏิบัติ",
