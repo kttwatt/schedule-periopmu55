@@ -132,6 +132,8 @@ CASE_DOCS = {
          "files": [("19_parotidectomy-nims.pdf", "รายงาน")]},
     20: {"topic": "TUR-P (ตัดต่อมลูกหมากผ่านท่อปัสสาวะ)", "sid": "6911820",
          "files": [("20_turp.pdf", "รายงาน")]},
+    21: {"topic": "Acute Type A aortic dissection — Hemiarch replacement", "sid": "6911821",
+         "files": [("21_hemiarch-type-a-dissection.pdf", "รายงาน")]},
     23: {"topic": "STA-MCA bypass with EDAMs (Moya moya disease)", "sid": "6911823",
          "files": [("23_sta-mca-bypass.pdf", "รายงาน")]},
     25: {"topic": "Laminectomy L3-S1 + PSF under O-arm (Spinal canal stenosis)", "sid": "6911825",

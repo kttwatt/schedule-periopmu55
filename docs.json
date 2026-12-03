@@ -1422,7 +1422,7 @@
     {
       "id": "case",
       "label": "Case Study",
-      "date_label": "เรียงตามเลขที่ 1–48 · มีเอกสาร 31 ราย",
+      "date_label": "เรียงตามเลขที่ 1–48 · มีเอกสาร 32 ราย",
       "urlbase": "https://kttwatt.github.io/periop-mu55/slides/case/",
       "subjects": [
         {
@@ -1797,7 +1797,7 @@
         {
           "id": "case-21",
           "num": 21,
-          "name": "",
+          "name": "Acute Type A aortic dissection — Hemiarch replacement",
           "sub": "Cardiothoracic surgery",
           "desc": "",
           "lecturer": "",
@@ -1805,8 +1805,14 @@
           "qrange": "",
           "qcount": "",
           "exam": "case",
-          "docs": [],
-          "status": "pending"
+          "docs": [
+            {
+              "label": "รายงาน",
+              "tracking": "21_hemiarch-type-a-dissection.pdf",
+              "url": "https://kttwatt.github.io/periop-mu55/slides/case/21_hemiarch-type-a-dissection.pdf"
+            }
+          ],
+          "status": "ok"
         },
         {
           "id": "case-22",
