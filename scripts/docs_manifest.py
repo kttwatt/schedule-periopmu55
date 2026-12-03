@@ -115,6 +115,8 @@ CASE_DOCS = {
         "files": [("28_ess-chronic-sinusitis.pdf", "รายงาน")]},
     31: {"topic": "DORV with subaortic VSD (แก้ไขความพิการหัวใจ)", "sid": "6911831",
         "files": [("31_dorv-subaortic-vsd.pdf", "รายงาน")]},
+    33: {"topic": "Arthroscopic rotator cuff repair (ซ่อมเอ็นไหล่)", "sid": "6911833",
+         "files": [("33_arthroscopic-rotator-cuff-repair.pdf", "รายงาน")]},
     2: {"topic": "Orchidopexy (อัณฑะไม่ลงถุง)", "sid": "6911802",
         "files": [("02_orchidopexy.pdf", "รายงาน")]},
     3: {"topic": "Posterior spinal fusion + O-arm (osteoporotic fracture)", "sid": "6911803",

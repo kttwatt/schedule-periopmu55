@@ -1422,7 +1422,7 @@
     {
       "id": "case",
       "label": "Case Study",
-      "date_label": "เรียงตามเลขที่ 1–48 · มีเอกสาร 39 ราย",
+      "date_label": "เรียงตามเลขที่ 1–48 · มีเอกสาร 40 ราย",
       "urlbase": "https://kttwatt.github.io/periop-mu55/slides/case/",
       "subjects": [
         {
@@ -2049,7 +2049,7 @@
         {
           "id": "case-33",
           "num": 33,
-          "name": "",
+          "name": "Arthroscopic rotator cuff repair (ซ่อมเอ็นไหล่)",
           "sub": "Orthopaedic surgery",
           "desc": "",
           "lecturer": "",
@@ -2057,8 +2057,14 @@
           "qrange": "",
           "qcount": "",
           "exam": "case",
-          "docs": [],
-          "status": "pending"
+          "docs": [
+            {
+              "label": "รายงาน",
+              "tracking": "33_arthroscopic-rotator-cuff-repair.pdf",
+              "url": "https://kttwatt.github.io/periop-mu55/slides/case/33_arthroscopic-rotator-cuff-repair.pdf"
+            }
+          ],
+          "status": "ok"
         },
         {
           "id": "case-34",
