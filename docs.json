@@ -1422,7 +1422,7 @@
     {
       "id": "case",
       "label": "Case Study",
-      "date_label": "เรียงตามเลขที่ 1–48 · มีเอกสาร 36 ราย",
+      "date_label": "เรียงตามเลขที่ 1–48 · มีเอกสาร 37 ราย",
       "urlbase": "https://kttwatt.github.io/periop-mu55/slides/case/",
       "subjects": [
         {
@@ -1681,7 +1681,7 @@
         {
           "id": "case-14",
           "num": 14,
-          "name": "",
+          "name": "Partial glossectomy + MRND (มะเร็งลิ้น)",
           "sub": "Ear-Nose and Throat surgery",
           "desc": "",
           "lecturer": "",
@@ -1689,8 +1689,14 @@
           "qrange": "",
           "qcount": "",
           "exam": "case",
-          "docs": [],
-          "status": "pending"
+          "docs": [
+            {
+              "label": "รายงาน",
+              "tracking": "14_partial-glossectomy-mrnd.pdf",
+              "url": "https://kttwatt.github.io/periop-mu55/slides/case/14_partial-glossectomy-mrnd.pdf"
+            }
+          ],
+          "status": "ok"
         },
         {
           "id": "case-15",

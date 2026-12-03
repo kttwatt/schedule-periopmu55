@@ -107,6 +107,8 @@ CASE_DOCS = {
         "files": [("12_planum-meningioma.pdf", "รายงาน")]},
     13: {"topic": "Endometriosis — RSO + LSO (เยื่อบุโพรงมดลูกเจริญผิดที่)", "sid": "6911813",
         "files": [("13_endometriosis-rso-lso.pdf", "รายงาน")]},
+    14: {"topic": "Partial glossectomy + MRND (มะเร็งลิ้น)", "sid": "6911814",
+         "files": [("14_partial-glossectomy-mrnd.pdf", "รายงาน")]},
     22: {"topic": "Phacoemulsification (ผ่าตัดต้อกระจก)", "sid": "6911822",
         "files": [("22_phacoemulsification.pdf", "รายงาน")]},
     28: {"topic": "ESS — ผ่าตัดโพรงไซนัสอักเสบเรื้อรัง", "sid": "6911828",
