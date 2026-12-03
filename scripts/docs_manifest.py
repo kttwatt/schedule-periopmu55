@@ -184,6 +184,8 @@ CASE_DOCS = {
          "files": [("44_crif-cephalomedullary-nail.pdf", "รายงาน")]},
     45: {"topic": "Laparoscopic bilateral ovarian cystectomy", "sid": "6911845",
          "files": [("45_lap-bilateral-ovarian-cystectomy.pdf", "รายงาน")]},
+    46: {"topic": "TAH + BS — Deep infiltrating endometriosis", "sid": "6911846",
+         "files": [("46_tah-die-endometriosis.pdf", "รายงาน")]},
     48: {"topic": "VATS lobectomy + lymph node dissection", "sid": "6911848",
          "files": [("48_vats-lobectomy.pdf", "รายงาน")]},
 }

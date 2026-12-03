@@ -1422,7 +1422,7 @@
     {
       "id": "case",
       "label": "Case Study",
-      "date_label": "เรียงตามเลขที่ 1–48 · มีเอกสาร 44 ราย",
+      "date_label": "เรียงตามเลขที่ 1–48 · มีเอกสาร 45 ราย",
       "urlbase": "https://kttwatt.github.io/periop-mu55/slides/case/",
       "subjects": [
         {
@@ -2321,7 +2321,7 @@
         {
           "id": "case-46",
           "num": 46,
-          "name": "",
+          "name": "TAH + BS — Deep infiltrating endometriosis",
           "sub": "Obstetrics surgery",
           "desc": "",
           "lecturer": "",
@@ -2329,8 +2329,14 @@
           "qrange": "",
           "qcount": "",
           "exam": "case",
-          "docs": [],
-          "status": "pending"
+          "docs": [
+            {
+              "label": "รายงาน",
+              "tracking": "46_tah-die-endometriosis.pdf",
+              "url": "https://kttwatt.github.io/periop-mu55/slides/case/46_tah-die-endometriosis.pdf"
+            }
+          ],
+          "status": "ok"
         },
         {
           "id": "case-47",
