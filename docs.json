@@ -1422,7 +1422,7 @@
     {
       "id": "case",
       "label": "Case Study",
-      "date_label": "เรียงตามเลขที่ 1–48 · มีเอกสาร 37 ราย",
+      "date_label": "เรียงตามเลขที่ 1–48 · มีเอกสาร 38 ราย",
       "urlbase": "https://kttwatt.github.io/periop-mu55/slides/case/",
       "subjects": [
         {
@@ -1721,7 +1721,7 @@
         {
           "id": "case-16",
           "num": 16,
-          "name": "",
+          "name": "TLH + BS + left ovarian cystectomy + adhesiolysis",
           "sub": "Obstetrics surgery",
           "desc": "",
           "lecturer": "",
@@ -1729,8 +1729,14 @@
           "qrange": "",
           "qcount": "",
           "exam": "case",
-          "docs": [],
-          "status": "pending"
+          "docs": [
+            {
+              "label": "รายงาน",
+              "tracking": "16_tlh-bs-cystectomy-adhesiolysis.pdf",
+              "url": "https://kttwatt.github.io/periop-mu55/slides/case/16_tlh-bs-cystectomy-adhesiolysis.pdf"
+            }
+          ],
+          "status": "ok"
         },
         {
           "id": "case-17",
