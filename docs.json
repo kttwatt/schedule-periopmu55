@@ -1422,7 +1422,7 @@
     {
       "id": "case",
       "label": "Case Study",
-      "date_label": "เรียงตามเลขที่ 1–48 · มีเอกสาร 40 ราย",
+      "date_label": "เรียงตามเลขที่ 1–48 · มีเอกสาร 41 ราย",
       "urlbase": "https://kttwatt.github.io/periop-mu55/slides/case/",
       "subjects": [
         {
@@ -1881,7 +1881,7 @@
         {
           "id": "case-24",
           "num": 24,
-          "name": "",
+          "name": "Suboccipital craniotomy + tumor removal (เนื้องอกสมองน้อย)",
           "sub": "Neurology surgery",
           "desc": "",
           "lecturer": "",
@@ -1889,8 +1889,14 @@
           "qrange": "",
           "qcount": "",
           "exam": "case",
-          "docs": [],
-          "status": "pending"
+          "docs": [
+            {
+              "label": "รายงาน",
+              "tracking": "24_suboccipital-craniotomy-tumor.pdf",
+              "url": "https://kttwatt.github.io/periop-mu55/slides/case/24_suboccipital-craniotomy-tumor.pdf"
+            }
+          ],
+          "status": "ok"
         },
         {
           "id": "case-25",
