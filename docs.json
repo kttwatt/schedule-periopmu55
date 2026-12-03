@@ -1422,7 +1422,7 @@
     {
       "id": "case",
       "label": "Case Study",
-      "date_label": "เรียงตามเลขที่ 1–48 · มีเอกสาร 32 ราย",
+      "date_label": "เรียงตามเลขที่ 1–48 · มีเอกสาร 33 ราย",
       "urlbase": "https://kttwatt.github.io/periop-mu55/slides/case/",
       "subjects": [
         {
@@ -1723,7 +1723,7 @@
         {
           "id": "case-17",
           "num": 17,
-          "name": "",
+          "name": "Open segment 8 segmentectomy (ผ่าตัดตับบางส่วน)",
           "sub": "General surgery",
           "desc": "",
           "lecturer": "",
@@ -1731,8 +1731,14 @@
           "qrange": "",
           "qcount": "",
           "exam": "case",
-          "docs": [],
-          "status": "pending"
+          "docs": [
+            {
+              "label": "รายงาน",
+              "tracking": "17_segment-8-segmentectomy.pdf",
+              "url": "https://kttwatt.github.io/periop-mu55/slides/case/17_segment-8-segmentectomy.pdf"
+            }
+          ],
+          "status": "ok"
         },
         {
           "id": "case-18",
