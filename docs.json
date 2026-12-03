@@ -1224,13 +1224,13 @@
           "docs": [
             {
               "label": "Slides",
-              "tracking": "01-uro-stone-trap.pdf",
-              "url": "https://kttwatt.github.io/periop-mu55/slides/cqi/01-uro-stone-trap.pdf"
+              "tracking": "01_uro-stone-trap_slides.pdf",
+              "url": "https://kttwatt.github.io/periop-mu55/slides/cqi/01_uro-stone-trap_slides.pdf"
             },
             {
               "label": "รายงาน",
-              "tracking": "01b-uro-stone-trap-report.pdf",
-              "url": "https://kttwatt.github.io/periop-mu55/slides/cqi/01b-uro-stone-trap-report.pdf"
+              "tracking": "01_uro-stone-trap_report.pdf",
+              "url": "https://kttwatt.github.io/periop-mu55/slides/cqi/01_uro-stone-trap_report.pdf"
             }
           ],
           "status": "ok"
@@ -1248,13 +1248,13 @@
           "docs": [
             {
               "label": "Slides",
-              "tracking": "02-redose-reminder.pdf",
-              "url": "https://kttwatt.github.io/periop-mu55/slides/cqi/02-redose-reminder.pdf"
+              "tracking": "02_redose-reminder_slides.pdf",
+              "url": "https://kttwatt.github.io/periop-mu55/slides/cqi/02_redose-reminder_slides.pdf"
             },
             {
               "label": "รายงาน",
-              "tracking": "02b-redose-reminder-report.pdf",
-              "url": "https://kttwatt.github.io/periop-mu55/slides/cqi/02b-redose-reminder-report.pdf"
+              "tracking": "02_redose-reminder_report.pdf",
+              "url": "https://kttwatt.github.io/periop-mu55/slides/cqi/02_redose-reminder_report.pdf"
             }
           ],
           "status": "ok"
@@ -1272,8 +1272,8 @@
           "docs": [
             {
               "label": "Slides",
-              "tracking": "03-scrub-easy.pdf",
-              "url": "https://kttwatt.github.io/periop-mu55/slides/cqi/03-scrub-easy.pdf"
+              "tracking": "03_scrub-easy_slides.pdf",
+              "url": "https://kttwatt.github.io/periop-mu55/slides/cqi/03_scrub-easy_slides.pdf"
             }
           ],
           "status": "ok"
@@ -1291,13 +1291,13 @@
           "docs": [
             {
               "label": "Slides",
-              "tracking": "04-safety-oto-packing.pdf",
-              "url": "https://kttwatt.github.io/periop-mu55/slides/cqi/04-safety-oto-packing.pdf"
+              "tracking": "04_safety-oto-packing_slides.pdf",
+              "url": "https://kttwatt.github.io/periop-mu55/slides/cqi/04_safety-oto-packing_slides.pdf"
             },
             {
               "label": "รายงาน",
-              "tracking": "04b-safety-oto-packing-report.pdf",
-              "url": "https://kttwatt.github.io/periop-mu55/slides/cqi/04b-safety-oto-packing-report.pdf"
+              "tracking": "04_safety-oto-packing_report.pdf",
+              "url": "https://kttwatt.github.io/periop-mu55/slides/cqi/04_safety-oto-packing_report.pdf"
             }
           ],
           "status": "ok"
@@ -1315,8 +1315,8 @@
           "docs": [
             {
               "label": "Slides",
-              "tracking": "05-iol-safety-check.pdf",
-              "url": "https://kttwatt.github.io/periop-mu55/slides/cqi/05-iol-safety-check.pdf"
+              "tracking": "05_iol-safety-check_slides.pdf",
+              "url": "https://kttwatt.github.io/periop-mu55/slides/cqi/05_iol-safety-check_slides.pdf"
             }
           ],
           "status": "ok"
@@ -1334,13 +1334,13 @@
           "docs": [
             {
               "label": "Slides",
-              "tracking": "06-pneumo-safe.pdf",
-              "url": "https://kttwatt.github.io/periop-mu55/slides/cqi/06-pneumo-safe.pdf"
+              "tracking": "06_pneumo-safe_slides.pdf",
+              "url": "https://kttwatt.github.io/periop-mu55/slides/cqi/06_pneumo-safe_slides.pdf"
             },
             {
               "label": "รายงาน",
-              "tracking": "06b-pneumo-safe-report.pdf",
-              "url": "https://kttwatt.github.io/periop-mu55/slides/cqi/06b-pneumo-safe-report.pdf"
+              "tracking": "06_pneumo-safe_report.pdf",
+              "url": "https://kttwatt.github.io/periop-mu55/slides/cqi/06_pneumo-safe_report.pdf"
             }
           ],
           "status": "ok"
@@ -1358,8 +1358,8 @@
           "docs": [
             {
               "label": "Slides",
-              "tracking": "07-hip-block-ultra-smooth.pdf",
-              "url": "https://kttwatt.github.io/periop-mu55/slides/cqi/07-hip-block-ultra-smooth.pdf"
+              "tracking": "07_hip-block-ultra-smooth_slides.pdf",
+              "url": "https://kttwatt.github.io/periop-mu55/slides/cqi/07_hip-block-ultra-smooth_slides.pdf"
             },
             {
               "label": "Link",
@@ -1382,8 +1382,8 @@
           "docs": [
             {
               "label": "Slides",
-              "tracking": "08-easy-bag.pdf",
-              "url": "https://kttwatt.github.io/periop-mu55/slides/cqi/08-easy-bag.pdf"
+              "tracking": "08_easy-bag_slides.pdf",
+              "url": "https://kttwatt.github.io/periop-mu55/slides/cqi/08_easy-bag_slides.pdf"
             }
           ],
           "status": "ok"
@@ -1401,13 +1401,13 @@
           "docs": [
             {
               "label": "Slides",
-              "tracking": "09-ipc-check-and-go.pdf",
-              "url": "https://kttwatt.github.io/periop-mu55/slides/cqi/09-ipc-check-and-go.pdf"
+              "tracking": "09_ipc-check-and-go_slides.pdf",
+              "url": "https://kttwatt.github.io/periop-mu55/slides/cqi/09_ipc-check-and-go_slides.pdf"
             },
             {
               "label": "รายงาน",
-              "tracking": "09b-ipc-check-and-go-report.pdf",
-              "url": "https://kttwatt.github.io/periop-mu55/slides/cqi/09b-ipc-check-and-go-report.pdf"
+              "tracking": "09_ipc-check-and-go_report.pdf",
+              "url": "https://kttwatt.github.io/periop-mu55/slides/cqi/09_ipc-check-and-go_report.pdf"
             }
           ],
           "status": "ok"
@@ -1448,8 +1448,8 @@
           "docs": [
             {
               "label": "รายงาน",
-              "tracking": "02-6911802_orchidopexy.pdf",
-              "url": "https://kttwatt.github.io/periop-mu55/slides/case/02-6911802_orchidopexy.pdf"
+              "tracking": "02_orchidopexy.pdf",
+              "url": "https://kttwatt.github.io/periop-mu55/slides/case/02_orchidopexy.pdf"
             }
           ],
           "status": "ok"
@@ -1468,13 +1468,13 @@
           "docs": [
             {
               "label": "รายงาน",
-              "tracking": "03-6911803_spinal-fusion-oarm-report.pdf",
-              "url": "https://kttwatt.github.io/periop-mu55/slides/case/03-6911803_spinal-fusion-oarm-report.pdf"
+              "tracking": "03_spinal-fusion-oarm_report.pdf",
+              "url": "https://kttwatt.github.io/periop-mu55/slides/case/03_spinal-fusion-oarm_report.pdf"
             },
             {
               "label": "Slides",
-              "tracking": "03-6911803_spinal-fusion-oarm-slides.pdf",
-              "url": "https://kttwatt.github.io/periop-mu55/slides/case/03-6911803_spinal-fusion-oarm-slides.pdf"
+              "tracking": "03_spinal-fusion-oarm_slides.pdf",
+              "url": "https://kttwatt.github.io/periop-mu55/slides/case/03_spinal-fusion-oarm_slides.pdf"
             }
           ],
           "status": "ok"
@@ -1507,8 +1507,8 @@
           "docs": [
             {
               "label": "รายงาน",
-              "tracking": "05-6911805_thyroidectomy-nims.pdf",
-              "url": "https://kttwatt.github.io/periop-mu55/slides/case/05-6911805_thyroidectomy-nims.pdf"
+              "tracking": "05_thyroidectomy-nims.pdf",
+              "url": "https://kttwatt.github.io/periop-mu55/slides/case/05_thyroidectomy-nims.pdf"
             }
           ],
           "status": "ok"
@@ -1527,8 +1527,8 @@
           "docs": [
             {
               "label": "รายงาน",
-              "tracking": "06-6911806_bipolep-prostate.pdf",
-              "url": "https://kttwatt.github.io/periop-mu55/slides/case/06-6911806_bipolep-prostate.pdf"
+              "tracking": "06_bipolep.pdf",
+              "url": "https://kttwatt.github.io/periop-mu55/slides/case/06_bipolep.pdf"
             }
           ],
           "status": "ok"
@@ -1575,8 +1575,8 @@
           "docs": [
             {
               "label": "รายงาน",
-              "tracking": "09-6911809_right-nsm-slnb-ibr.pdf",
-              "url": "https://kttwatt.github.io/periop-mu55/slides/case/09-6911809_right-nsm-slnb-ibr.pdf"
+              "tracking": "09_right-nsm-slnb-ibr.pdf",
+              "url": "https://kttwatt.github.io/periop-mu55/slides/case/09_right-nsm-slnb-ibr.pdf"
             }
           ],
           "status": "ok"
@@ -1609,8 +1609,8 @@
           "docs": [
             {
               "label": "รายงาน",
-              "tracking": "11-abg-alveolar-bone-graft.pdf",
-              "url": "https://kttwatt.github.io/periop-mu55/slides/case/11-abg-alveolar-bone-graft.pdf"
+              "tracking": "11_abg-cleft-bone-graft.pdf",
+              "url": "https://kttwatt.github.io/periop-mu55/slides/case/11_abg-cleft-bone-graft.pdf"
             }
           ],
           "status": "ok"
@@ -1671,8 +1671,8 @@
           "docs": [
             {
               "label": "รายงาน",
-              "tracking": "15-6911815_ppv25g-iol-removal-silicone-oil.pdf",
-              "url": "https://kttwatt.github.io/periop-mu55/slides/case/15-6911815_ppv25g-iol-removal-silicone-oil.pdf"
+              "tracking": "15_ppv25g-vitrectomy.pdf",
+              "url": "https://kttwatt.github.io/periop-mu55/slides/case/15_ppv25g-vitrectomy.pdf"
             }
           ],
           "status": "ok"
@@ -1719,8 +1719,8 @@
           "docs": [
             {
               "label": "รายงาน",
-              "tracking": "18-6911818_rirs-kidney-stone.pdf",
-              "url": "https://kttwatt.github.io/periop-mu55/slides/case/18-6911818_rirs-kidney-stone.pdf"
+              "tracking": "18_rirs-kidney-stone.pdf",
+              "url": "https://kttwatt.github.io/periop-mu55/slides/case/18_rirs-kidney-stone.pdf"
             }
           ],
           "status": "ok"
@@ -1739,8 +1739,8 @@
           "docs": [
             {
               "label": "รายงาน",
-              "tracking": "19-6911819_parotidectomy-nims.pdf",
-              "url": "https://kttwatt.github.io/periop-mu55/slides/case/19-6911819_parotidectomy-nims.pdf"
+              "tracking": "19_parotidectomy-nims.pdf",
+              "url": "https://kttwatt.github.io/periop-mu55/slides/case/19_parotidectomy-nims.pdf"
             }
           ],
           "status": "ok"
@@ -1759,8 +1759,8 @@
           "docs": [
             {
               "label": "รายงาน",
-              "tracking": "20-6911820_turp-prostate.pdf",
-              "url": "https://kttwatt.github.io/periop-mu55/slides/case/20-6911820_turp-prostate.pdf"
+              "tracking": "20_turp.pdf",
+              "url": "https://kttwatt.github.io/periop-mu55/slides/case/20_turp.pdf"
             }
           ],
           "status": "ok"
@@ -1807,8 +1807,8 @@
           "docs": [
             {
               "label": "รายงาน",
-              "tracking": "23-6911823_sta-mca-bypass-moya-moya.pdf",
-              "url": "https://kttwatt.github.io/periop-mu55/slides/case/23-6911823_sta-mca-bypass-moya-moya.pdf"
+              "tracking": "23_sta-mca-bypass.pdf",
+              "url": "https://kttwatt.github.io/periop-mu55/slides/case/23_sta-mca-bypass.pdf"
             }
           ],
           "status": "ok"
@@ -1841,8 +1841,8 @@
           "docs": [
             {
               "label": "รายงาน",
-              "tracking": "25-6911825_laminectomy-l3s1-oarm.pdf",
-              "url": "https://kttwatt.github.io/periop-mu55/slides/case/25-6911825_laminectomy-l3s1-oarm.pdf"
+              "tracking": "25_laminectomy-l3s1.pdf",
+              "url": "https://kttwatt.github.io/periop-mu55/slides/case/25_laminectomy-l3s1.pdf"
             }
           ],
           "status": "ok"
@@ -1861,8 +1861,8 @@
           "docs": [
             {
               "label": "รายงาน",
-              "tracking": "26-6911826_mastectomy-slnb.pdf",
-              "url": "https://kttwatt.github.io/periop-mu55/slides/case/26-6911826_mastectomy-slnb.pdf"
+              "tracking": "26_mastectomy-slnb.pdf",
+              "url": "https://kttwatt.github.io/periop-mu55/slides/case/26_mastectomy-slnb.pdf"
             }
           ],
           "status": "ok"
@@ -1881,8 +1881,8 @@
           "docs": [
             {
               "label": "รายงาน",
-              "tracking": "27-insulinoma-robot-assisted.pdf",
-              "url": "https://kttwatt.github.io/periop-mu55/slides/case/27-insulinoma-robot-assisted.pdf"
+              "tracking": "27_insulinoma.pdf",
+              "url": "https://kttwatt.github.io/periop-mu55/slides/case/27_insulinoma.pdf"
             }
           ],
           "status": "ok"
@@ -1915,8 +1915,8 @@
           "docs": [
             {
               "label": "รายงาน",
-              "tracking": "29-6911829_tympanoplasty.pdf",
-              "url": "https://kttwatt.github.io/periop-mu55/slides/case/29-6911829_tympanoplasty.pdf"
+              "tracking": "29_tympanoplasty.pdf",
+              "url": "https://kttwatt.github.io/periop-mu55/slides/case/29_tympanoplasty.pdf"
             }
           ],
           "status": "ok"
@@ -1935,8 +1935,8 @@
           "docs": [
             {
               "label": "รายงาน",
-              "tracking": "30-6911830_clti-bypass-angioplasty.pdf",
-              "url": "https://kttwatt.github.io/periop-mu55/slides/case/30-6911830_clti-bypass-angioplasty.pdf"
+              "tracking": "30_clti-bypass-angioplasty.pdf",
+              "url": "https://kttwatt.github.io/periop-mu55/slides/case/30_clti-bypass-angioplasty.pdf"
             }
           ],
           "status": "ok"
@@ -2011,8 +2011,8 @@
           "docs": [
             {
               "label": "รายงาน",
-              "tracking": "35-6911835_lap-lar-colostomy.pdf",
-              "url": "https://kttwatt.github.io/periop-mu55/slides/case/35-6911835_lap-lar-colostomy.pdf"
+              "tracking": "35_lap-lar-colostomy.pdf",
+              "url": "https://kttwatt.github.io/periop-mu55/slides/case/35_lap-lar-colostomy.pdf"
             }
           ],
           "status": "ok"
@@ -2031,8 +2031,8 @@
           "docs": [
             {
               "label": "รายงาน",
-              "tracking": "36-6911836_btka-bilateral-knee.pdf",
-              "url": "https://kttwatt.github.io/periop-mu55/slides/case/36-6911836_btka-bilateral-knee.pdf"
+              "tracking": "36_btka-bilateral-knee.pdf",
+              "url": "https://kttwatt.github.io/periop-mu55/slides/case/36_btka-bilateral-knee.pdf"
             }
           ],
           "status": "ok"
@@ -2051,8 +2051,8 @@
           "docs": [
             {
               "label": "รายงาน",
-              "tracking": "37-6911837_pkp-corneal-transplant.pdf",
-              "url": "https://kttwatt.github.io/periop-mu55/slides/case/37-6911837_pkp-corneal-transplant.pdf"
+              "tracking": "37_pkp-corneal-transplant.pdf",
+              "url": "https://kttwatt.github.io/periop-mu55/slides/case/37_pkp-corneal-transplant.pdf"
             }
           ],
           "status": "ok"
@@ -2071,8 +2071,8 @@
           "docs": [
             {
               "label": "รายงาน",
-              "tracking": "38-6911838_tah-bso-ovarian-cancer.pdf",
-              "url": "https://kttwatt.github.io/periop-mu55/slides/case/38-6911838_tah-bso-ovarian-cancer.pdf"
+              "tracking": "38_tah-bso.pdf",
+              "url": "https://kttwatt.github.io/periop-mu55/slides/case/38_tah-bso.pdf"
             }
           ],
           "status": "ok"
@@ -2133,8 +2133,8 @@
           "docs": [
             {
               "label": "รายงาน",
-              "tracking": "42-6911842_scoliosis-spinal-fusion-oarm.pdf",
-              "url": "https://kttwatt.github.io/periop-mu55/slides/case/42-6911842_scoliosis-spinal-fusion-oarm.pdf"
+              "tracking": "42_scoliosis-fusion-oarm.pdf",
+              "url": "https://kttwatt.github.io/periop-mu55/slides/case/42_scoliosis-fusion-oarm.pdf"
             }
           ],
           "status": "ok"
@@ -2167,8 +2167,8 @@
           "docs": [
             {
               "label": "รายงาน",
-              "tracking": "44-6911844_crif-cephalomedullary-nail.pdf",
-              "url": "https://kttwatt.github.io/periop-mu55/slides/case/44-6911844_crif-cephalomedullary-nail.pdf"
+              "tracking": "44_crif-cephalomedullary-nail.pdf",
+              "url": "https://kttwatt.github.io/periop-mu55/slides/case/44_crif-cephalomedullary-nail.pdf"
             }
           ],
           "status": "ok"
@@ -2187,8 +2187,8 @@
           "docs": [
             {
               "label": "รายงาน",
-              "tracking": "45-6911845_lap-bilateral-ovarian-cystectomy.pdf",
-              "url": "https://kttwatt.github.io/periop-mu55/slides/case/45-6911845_lap-bilateral-ovarian-cystectomy.pdf"
+              "tracking": "45_lap-bilateral-ovarian-cystectomy.pdf",
+              "url": "https://kttwatt.github.io/periop-mu55/slides/case/45_lap-bilateral-ovarian-cystectomy.pdf"
             }
           ],
           "status": "ok"
@@ -2235,8 +2235,8 @@
           "docs": [
             {
               "label": "รายงาน",
-              "tracking": "48-6911848_vats-lobectomy.pdf",
-              "url": "https://kttwatt.github.io/periop-mu55/slides/case/48-6911848_vats-lobectomy.pdf"
+              "tracking": "48_vats-lobectomy.pdf",
+              "url": "https://kttwatt.github.io/periop-mu55/slides/case/48_vats-lobectomy.pdf"
             }
           ],
           "status": "ok"
