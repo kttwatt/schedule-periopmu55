@@ -382,6 +382,10 @@ ADDITIONAL_SEMINAR_DOCS = [{
         "label": "เพิ่มเติม",
         "tracking": "group-6_aorn-images.pdf",
         "url": f"{BASE}/slides/seminar/group-6_aorn-images.pdf",
+    }, {
+        "label": "รายงาน",
+        "tracking": "group-6_supervision-report.pdf",
+        "url": f"{BASE}/slides/seminar/group-6_supervision-report.pdf",
     }],
     "status": "ok",
 }, {
