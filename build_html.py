@@ -1968,6 +1968,17 @@ DOCS_JS = """
     if (fr && !fr.getAttribute('src') && fr.getAttribute('data-src')) {
       fr.setAttribute('src', fr.getAttribute('data-src'));
     }
+    // the book lives behind a quick tunnel: if the first load dies (origin restarting),
+    // retry once with a fresh query so the tab never stays blank
+    if (fr && which === 'friends') {
+      clearTimeout(fr._watch);
+      fr._watch = setTimeout(function () {
+        if (fr._loaded) return;
+        var base = (fr.getAttribute('data-src') || '').split('&retry=')[0];
+        fr.src = base + (base.indexOf('?') < 0 ? '?' : '&') + 'retry=' + Date.now();
+      }, 7000);
+      fr.onload = function () { fr._loaded = true; clearTimeout(fr._watch); };
+    }
     if (pushHash) {
       var h = which === 'docs' ? ('#docs' + (state.exam === 'all' ? '' : '/' + state.exam))
             : which === 'friends' ? '#friends' : '#schedule';
