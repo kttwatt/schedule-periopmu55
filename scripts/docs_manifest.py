@@ -97,6 +97,8 @@ CASE_ROSTER = {
 }
 
 CASE_DOCS = {
+    1: {"topic": "Bipolar hemiarthroplasty (เปลี่ยนข้อสะโพกเทียมบางส่วน)", "sid": "6911801",
+        "files": [("01_bipolar-hemiarthroplasty.pdf", "รายงาน")]},
     4: {"topic": "Cheiloplasty + rhinoplasty (ปากแหว่งเพดานโหว่)", "sid": "6911804",
         "files": [("04_cheiloplasty-rhinoplasty.pdf", "รายงาน")]},
     7: {"topic": "Modified Bentall procedure (Aortic root aneurysm)", "sid": "6911807",

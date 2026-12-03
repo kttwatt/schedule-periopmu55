@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-03",
+  "generated": "2026-12-04",
   "exams": [
     {
       "id": "exam1",
@@ -1422,13 +1422,13 @@
     {
       "id": "case",
       "label": "Case Study",
-      "date_label": "เรียงตามเลขที่ 1–48 · มีเอกสาร 43 ราย",
+      "date_label": "เรียงตามเลขที่ 1–48 · มีเอกสาร 44 ราย",
       "urlbase": "https://kttwatt.github.io/periop-mu55/slides/case/",
       "subjects": [
         {
           "id": "case-01",
           "num": 1,
-          "name": "",
+          "name": "Bipolar hemiarthroplasty (เปลี่ยนข้อสะโพกเทียมบางส่วน)",
           "sub": "Orthopaedic surgery",
           "desc": "",
           "lecturer": "",
@@ -1436,8 +1436,14 @@
           "qrange": "",
           "qcount": "",
           "exam": "case",
-          "docs": [],
-          "status": "pending"
+          "docs": [
+            {
+              "label": "รายงาน",
+              "tracking": "01_bipolar-hemiarthroplasty.pdf",
+              "url": "https://kttwatt.github.io/periop-mu55/slides/case/01_bipolar-hemiarthroplasty.pdf"
+            }
+          ],
+          "status": "ok"
         },
         {
           "id": "case-02",
