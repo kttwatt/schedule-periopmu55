@@ -1422,7 +1422,7 @@
     {
       "id": "case",
       "label": "Case Study",
-      "date_label": "เรียงตามเลขที่ 1–48 · มีเอกสาร 24 ราย",
+      "date_label": "เรียงตามเลขที่ 1–48 · มีเอกสาร 31 ราย",
       "urlbase": "https://kttwatt.github.io/periop-mu55/slides/case/",
       "subjects": [
         {
@@ -1487,7 +1487,7 @@
         {
           "id": "case-04",
           "num": 4,
-          "name": "",
+          "name": "Cheiloplasty + rhinoplasty (ปากแหว่งเพดานโหว่)",
           "sub": "General surgery",
           "desc": "",
           "lecturer": "",
@@ -1495,8 +1495,14 @@
           "qrange": "",
           "qcount": "",
           "exam": "case",
-          "docs": [],
-          "status": "pending"
+          "docs": [
+            {
+              "label": "รายงาน",
+              "tracking": "04_cheiloplasty-rhinoplasty.pdf",
+              "url": "https://kttwatt.github.io/periop-mu55/slides/case/04_cheiloplasty-rhinoplasty.pdf"
+            }
+          ],
+          "status": "ok"
         },
         {
           "id": "case-05",
@@ -1555,7 +1561,7 @@
         {
           "id": "case-08",
           "num": 8,
-          "name": "",
+          "name": "Scissor tenotomy (กล้ามเนื้อตาทำงานผิดปกติ)",
           "sub": "Eye surgery",
           "desc": "",
           "lecturer": "",
@@ -1563,8 +1569,14 @@
           "qrange": "",
           "qcount": "",
           "exam": "case",
-          "docs": [],
-          "status": "pending"
+          "docs": [
+            {
+              "label": "รายงาน",
+              "tracking": "08_scissor-tenotomy.pdf",
+              "url": "https://kttwatt.github.io/periop-mu55/slides/case/08_scissor-tenotomy.pdf"
+            }
+          ],
+          "status": "ok"
         },
         {
           "id": "case-09",
@@ -1589,7 +1601,7 @@
         {
           "id": "case-10",
           "num": 10,
-          "name": "",
+          "name": "URSL + Double-J stent (นิ่วท่อไต)",
           "sub": "Urology surgery",
           "desc": "",
           "lecturer": "",
@@ -1597,8 +1609,14 @@
           "qrange": "",
           "qcount": "",
           "exam": "case",
-          "docs": [],
-          "status": "pending"
+          "docs": [
+            {
+              "label": "รายงาน",
+              "tracking": "10_ursl-double-j-stent.pdf",
+              "url": "https://kttwatt.github.io/periop-mu55/slides/case/10_ursl-double-j-stent.pdf"
+            }
+          ],
+          "status": "ok"
         },
         {
           "id": "case-11",
@@ -1637,7 +1655,7 @@
         {
           "id": "case-13",
           "num": 13,
-          "name": "",
+          "name": "Endometriosis — RSO + LSO (เยื่อบุโพรงมดลูกเจริญผิดที่)",
           "sub": "Obstetrics surgery",
           "desc": "",
           "lecturer": "",
@@ -1645,8 +1663,14 @@
           "qrange": "",
           "qcount": "",
           "exam": "case",
-          "docs": [],
-          "status": "pending"
+          "docs": [
+            {
+              "label": "รายงาน",
+              "tracking": "13_endometriosis-rso-lso.pdf",
+              "url": "https://kttwatt.github.io/periop-mu55/slides/case/13_endometriosis-rso-lso.pdf"
+            }
+          ],
+          "status": "ok"
         },
         {
           "id": "case-14",
@@ -1787,7 +1811,7 @@
         {
           "id": "case-22",
           "num": 22,
-          "name": "",
+          "name": "Phacoemulsification (ผ่าตัดต้อกระจก)",
           "sub": "Eye surgery",
           "desc": "",
           "lecturer": "",
@@ -1795,8 +1819,14 @@
           "qrange": "",
           "qcount": "",
           "exam": "case",
-          "docs": [],
-          "status": "pending"
+          "docs": [
+            {
+              "label": "รายงาน",
+              "tracking": "22_phacoemulsification.pdf",
+              "url": "https://kttwatt.github.io/periop-mu55/slides/case/22_phacoemulsification.pdf"
+            }
+          ],
+          "status": "ok"
         },
         {
           "id": "case-23",
@@ -1895,7 +1925,7 @@
         {
           "id": "case-28",
           "num": 28,
-          "name": "",
+          "name": "ESS — ผ่าตัดโพรงไซนัสอักเสบเรื้อรัง",
           "sub": "Ear-Nose and Throat surgery",
           "desc": "",
           "lecturer": "",
@@ -1903,8 +1933,14 @@
           "qrange": "",
           "qcount": "",
           "exam": "case",
-          "docs": [],
-          "status": "pending"
+          "docs": [
+            {
+              "label": "รายงาน",
+              "tracking": "28_ess-chronic-sinusitis.pdf",
+              "url": "https://kttwatt.github.io/periop-mu55/slides/case/28_ess-chronic-sinusitis.pdf"
+            }
+          ],
+          "status": "ok"
         },
         {
           "id": "case-29",
@@ -1949,7 +1985,7 @@
         {
           "id": "case-31",
           "num": 31,
-          "name": "",
+          "name": "DORV with subaortic VSD (แก้ไขความพิการหัวใจ)",
           "sub": "Cardiothoracic surgery",
           "desc": "",
           "lecturer": "",
@@ -1957,8 +1993,14 @@
           "qrange": "",
           "qcount": "",
           "exam": "case",
-          "docs": [],
-          "status": "pending"
+          "docs": [
+            {
+              "label": "รายงาน",
+              "tracking": "31_dorv-subaortic-vsd.pdf",
+              "url": "https://kttwatt.github.io/periop-mu55/slides/case/31_dorv-subaortic-vsd.pdf"
+            }
+          ],
+          "status": "ok"
         },
         {
           "id": "case-32",

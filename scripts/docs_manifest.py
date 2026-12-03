@@ -97,6 +97,20 @@ CASE_ROSTER = {
 }
 
 CASE_DOCS = {
+    4: {"topic": "Cheiloplasty + rhinoplasty (ปากแหว่งเพดานโหว่)", "sid": "6911804",
+        "files": [("04_cheiloplasty-rhinoplasty.pdf", "รายงาน")]},
+    8: {"topic": "Scissor tenotomy (กล้ามเนื้อตาทำงานผิดปกติ)", "sid": "6911808",
+        "files": [("08_scissor-tenotomy.pdf", "รายงาน")]},
+    10: {"topic": "URSL + Double-J stent (นิ่วท่อไต)", "sid": "6911810",
+        "files": [("10_ursl-double-j-stent.pdf", "รายงาน")]},
+    13: {"topic": "Endometriosis — RSO + LSO (เยื่อบุโพรงมดลูกเจริญผิดที่)", "sid": "6911813",
+        "files": [("13_endometriosis-rso-lso.pdf", "รายงาน")]},
+    22: {"topic": "Phacoemulsification (ผ่าตัดต้อกระจก)", "sid": "6911822",
+        "files": [("22_phacoemulsification.pdf", "รายงาน")]},
+    28: {"topic": "ESS — ผ่าตัดโพรงไซนัสอักเสบเรื้อรัง", "sid": "6911828",
+        "files": [("28_ess-chronic-sinusitis.pdf", "รายงาน")]},
+    31: {"topic": "DORV with subaortic VSD (แก้ไขความพิการหัวใจ)", "sid": "6911831",
+        "files": [("31_dorv-subaortic-vsd.pdf", "รายงาน")]},
     2: {"topic": "Orchidopexy (อัณฑะไม่ลงถุง)", "sid": "6911802",
         "files": [("02_orchidopexy.pdf", "รายงาน")]},
     3: {"topic": "Posterior spinal fusion + O-arm (osteoporotic fracture)", "sid": "6911803",
