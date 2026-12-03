@@ -162,6 +162,8 @@ CASE_DOCS = {
          "files": [("37_pkp-corneal-transplant.pdf", "รายงาน")]},
     38: {"topic": "Total abdominal hysterectomy + BSO (มะเร็งรังไข่)", "sid": "6911838",
          "files": [("38_tah-bso.pdf", "รายงาน")]},
+    40: {"topic": "Redo CABG — ผ่าตัดバイpass หลอดเลือดหัวใจซ้ำ", "sid": "6911840",
+         "files": [("40_redo-cabg.pdf", "รายงาน")]},
     41: {"topic": "Robotic-assisted gastrectomy (ตัดกระเพาะบางส่วนด้วยหุ่นยนต์)", "sid": "6911841",
          "files": [("41_robotic-gastrectomy.pdf", "รายงาน")]},
     43: {"topic": "Laparoscopic TEP hernioplasty (ไส้เลื่อนขาหนีบ)", "sid": "6911843",
