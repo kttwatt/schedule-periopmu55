@@ -103,6 +103,8 @@ CASE_DOCS = {
         "files": [("08_scissor-tenotomy.pdf", "รายงาน")]},
     10: {"topic": "URSL + Double-J stent (นิ่วท่อไต)", "sid": "6911810",
         "files": [("10_ursl-double-j-stent.pdf", "รายงาน")]},
+    12: {"topic": "Planum meningioma — ผ่าตัดนำเนื้องอกเยื่อหุ้มสมอง", "sid": "6911812",
+        "files": [("12_planum-meningioma.pdf", "รายงาน")]},
     13: {"topic": "Endometriosis — RSO + LSO (เยื่อบุโพรงมดลูกเจริญผิดที่)", "sid": "6911813",
         "files": [("13_endometriosis-rso-lso.pdf", "รายงาน")]},
     22: {"topic": "Phacoemulsification (ผ่าตัดต้อกระจก)", "sid": "6911822",
