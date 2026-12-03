@@ -28,9 +28,17 @@ def friends_url():
     try:
         with open(_FRIENDS_URL_FILE, encoding="utf-8") as f:
             url = f.read().strip()
-        return url or FRIENDS_URL_DEFAULT
     except OSError:
-        return FRIENDS_URL_DEFAULT
+        url = ""
+    url = url or FRIENDS_URL_DEFAULT
+    try:                                   # cache-buster: bump whenever the book is rebuilt
+        import hashlib
+        with open(os.path.expanduser("~/friendship/site/index.html"), "rb") as f:
+            v = hashlib.md5(f.read()).hexdigest()[:8]
+        url += ("&" if "?" in url else "?") + "v=" + v
+    except OSError:
+        pass
+    return url
 
 THAI_MONTHS = [
     "", "ม.ค.", "ก.พ.", "มี.ค.", "เม.ย.", "พ.ค.", "มิ.ย.",
