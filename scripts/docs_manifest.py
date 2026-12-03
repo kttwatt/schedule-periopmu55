@@ -110,6 +110,8 @@ CASE_DOCS = {
         "files": [("09-6911809_right-nsm-slnb-ibr.pdf", "รายงาน")]},
     11: {"topic": "Alveolar bone graft (ปากแหว่งเพดานโหว่)",
          "files": [("11-abg-alveolar-bone-graft.pdf", "รายงาน")]},
+    15: {"topic": "25G PPV + IOL removal + silicone oil (จอประสาทตา)", "sid": "6911815",
+         "files": [("15-6911815_ppv25g-iol-removal-silicone-oil.pdf", "รายงาน")]},
     18: {"topic": "RIRS (ส่องกล้องสลายนิ่วในไตผ่านท่อไต)", "sid": "6911818",
          "files": [("18-6911818_rirs-kidney-stone.pdf", "รายงาน")]},
     19: {"topic": "Superficial parotidectomy with NIMS (เนื้องอกต่อมน้ำลาย)", "sid": "6911819",

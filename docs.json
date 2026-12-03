@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-02",
+  "generated": "2026-12-03",
   "exams": [
     {
       "id": "exam1",
@@ -1417,7 +1417,7 @@
     {
       "id": "case",
       "label": "Case Study",
-      "date_label": "เรียงตามเลขที่ 1–48 · มีเอกสาร 23 ราย",
+      "date_label": "เรียงตามเลขที่ 1–48 · มีเอกสาร 24 ราย",
       "urlbase": "https://kttwatt.github.io/periop-mu55/slides/case/",
       "subjects": [
         {
@@ -1660,7 +1660,7 @@
         {
           "id": "case-15",
           "num": 15,
-          "name": "",
+          "name": "25G PPV + IOL removal + silicone oil (จอประสาทตา)",
           "sub": "Eye surgery",
           "desc": "",
           "lecturer": "",
@@ -1668,8 +1668,14 @@
           "qrange": "",
           "qcount": "",
           "exam": "case",
-          "docs": [],
-          "status": "pending"
+          "docs": [
+            {
+              "label": "รายงาน",
+              "tracking": "15-6911815_ppv25g-iol-removal-silicone-oil.pdf",
+              "url": "https://kttwatt.github.io/periop-mu55/slides/case/15-6911815_ppv25g-iol-removal-silicone-oil.pdf"
+            }
+          ],
+          "status": "ok"
         },
         {
           "id": "case-16",
