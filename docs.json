@@ -1422,7 +1422,7 @@
     {
       "id": "case",
       "label": "Case Study",
-      "date_label": "เรียงตามเลขที่ 1–48 · มีเอกสาร 34 ราย",
+      "date_label": "เรียงตามเลขที่ 1–48 · มีเอกสาร 36 ราย",
       "urlbase": "https://kttwatt.github.io/periop-mu55/slides/case/",
       "subjects": [
         {
@@ -2173,7 +2173,7 @@
         {
           "id": "case-41",
           "num": 41,
-          "name": "",
+          "name": "Robotic-assisted gastrectomy (ตัดกระเพาะบางส่วนด้วยหุ่นยนต์)",
           "sub": "General surgery",
           "desc": "",
           "lecturer": "",
@@ -2181,8 +2181,14 @@
           "qrange": "",
           "qcount": "",
           "exam": "case",
-          "docs": [],
-          "status": "pending"
+          "docs": [
+            {
+              "label": "รายงาน",
+              "tracking": "41_robotic-gastrectomy.pdf",
+              "url": "https://kttwatt.github.io/periop-mu55/slides/case/41_robotic-gastrectomy.pdf"
+            }
+          ],
+          "status": "ok"
         },
         {
           "id": "case-42",
@@ -2207,7 +2213,7 @@
         {
           "id": "case-43",
           "num": 43,
-          "name": "",
+          "name": "Laparoscopic TEP hernioplasty (ไส้เลื่อนขาหนีบ)",
           "sub": "General surgery",
           "desc": "",
           "lecturer": "",
@@ -2215,8 +2221,14 @@
           "qrange": "",
           "qcount": "",
           "exam": "case",
-          "docs": [],
-          "status": "pending"
+          "docs": [
+            {
+              "label": "รายงาน",
+              "tracking": "43_lap-tep-hernioplasty.pdf",
+              "url": "https://kttwatt.github.io/periop-mu55/slides/case/43_lap-tep-hernioplasty.pdf"
+            }
+          ],
+          "status": "ok"
         },
         {
           "id": "case-44",
