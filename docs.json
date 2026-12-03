@@ -1422,7 +1422,7 @@
     {
       "id": "case",
       "label": "Case Study",
-      "date_label": "เรียงตามเลขที่ 1–48 · มีเอกสาร 41 ราย",
+      "date_label": "เรียงตามเลขที่ 1–48 · มีเอกสาร 42 ราย",
       "urlbase": "https://kttwatt.github.io/periop-mu55/slides/case/",
       "subjects": [
         {
@@ -2169,7 +2169,7 @@
         {
           "id": "case-39",
           "num": 39,
-          "name": "",
+          "name": "EVAR — ซ่อมหลอดเลือดแดงใหญ่ช่องท้องโป่งพองผ่านสายสวน",
           "sub": "General surgery",
           "desc": "",
           "lecturer": "",
@@ -2177,8 +2177,14 @@
           "qrange": "",
           "qcount": "",
           "exam": "case",
-          "docs": [],
-          "status": "pending"
+          "docs": [
+            {
+              "label": "รายงาน",
+              "tracking": "39_evar-aaa-repair.pdf",
+              "url": "https://kttwatt.github.io/periop-mu55/slides/case/39_evar-aaa-repair.pdf"
+            }
+          ],
+          "status": "ok"
         },
         {
           "id": "case-40",
