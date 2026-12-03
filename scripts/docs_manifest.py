@@ -99,6 +99,8 @@ CASE_ROSTER = {
 CASE_DOCS = {
     4: {"topic": "Cheiloplasty + rhinoplasty (ปากแหว่งเพดานโหว่)", "sid": "6911804",
         "files": [("04_cheiloplasty-rhinoplasty.pdf", "รายงาน")]},
+    7: {"topic": "Modified Bentall procedure (Aortic root aneurysm)", "sid": "6911807",
+        "files": [("07_modified-bentall-procedure.pdf", "รายงาน")]},
     8: {"topic": "Scissor tenotomy (กล้ามเนื้อตาทำงานผิดปกติ)", "sid": "6911808",
         "files": [("08_scissor-tenotomy.pdf", "รายงาน")]},
     10: {"topic": "URSL + Double-J stent (นิ่วท่อไต)", "sid": "6911810",
