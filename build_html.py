@@ -2124,7 +2124,7 @@ def build_html(course, sessions, homework, notes):
     ) + '<span class="pill fmt-cancelled">เลื่อน</span>'
 
     title = "Perioperative MU 55"
-    DESC = "ตารางเรียน · เอกสารรายวิชา · สมุดเพื่อน — พยคร 627"
+    DESC = "ตารางเรียน · เอกสารรายวิชา · Friendship"
     homework_html = render_homework(homework, notes)
     docs = load_docs()
     js_all = JS + "\nconst DOCS = " + json.dumps(docs, ensure_ascii=False) + ";\n" + DOCS_JS
