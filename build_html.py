@@ -2124,6 +2124,7 @@ def build_html(course, sessions, homework, notes):
     ) + '<span class="pill fmt-cancelled">เลื่อน</span>'
 
     title = "Periop-mu55-schedule"
+    DESC = "ตารางเรียน · เอกสารรายวิชา · สมุดเพื่อน — พยคร 627 การพยาบาลศัลยศาสตร์ ม.มหิดล"
     homework_html = render_homework(homework, notes)
     docs = load_docs()
     js_all = JS + "\nconst DOCS = " + json.dumps(docs, ensure_ascii=False) + ";\n" + DOCS_JS
@@ -2135,6 +2136,15 @@ def build_html(course, sessions, homework, notes):
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="robots" content="noindex, nofollow, noarchive">
 <meta name="referrer" content="no-referrer">
+<meta name="description" content="{DESC}">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Periop-mu55-schedule">
+<meta property="og:title" content="Periop-mu55-schedule">
+<meta property="og:description" content="{DESC}">
+<meta property="og:url" content="https://kttwatt.github.io/schedule-periopmu55/">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Periop-mu55-schedule">
+<meta name="twitter:description" content="{DESC}">
 <title>{esc(title)}</title>
 <script data-goatcounter="https://periopmu55.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
 <style>{CSS}</style>
