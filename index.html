@@ -1515,17 +1515,6 @@ body.docs-mode #fabToday { display: none; }
   <button id="fabToday" class="fab-today" type="button" aria-label="วันนี้">
     <span class="fab-icon" aria-hidden="true">👉</span><span id="fabLabel">วันนี้</span>
   </button>
-  <div id="evalModal" class="eval-modal" role="dialog" aria-modal="true" aria-labelledby="evalTitle" hidden>
-    <div class="eval-card">
-      <button type="button" class="eval-x" id="evalClose" aria-label="ปิด">✕</button>
-      <h2 id="evalTitle">ประเมินหลักสูตร</h2>
-      <p>ช่วยประเมินการเรียนการสอนรุ่นที่ 55 ใช้เวลาประมาณ 2 นาที ความเห็นของทุกคนมีผลกับการปรับปรุงรายวิชา</p>
-      <div class="eval-actions">
-        <a class="eval-go" href="eval/">ไปประเมิน</a>
-      </div>
-      <label class="eval-noshow"><input type="checkbox" id="evalNoShow"> ไม่ต้องถามอีกในเครื่องนี้</label>
-    </div>
-  </div>
   <button id="fabTop" class="fab-top" type="button" aria-label="กลับขึ้นด้านบน" title="กลับขึ้นด้านบน">
     <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false">
       <path d="M12 4.6l7.2 7.2-1.8 1.8-4.2-4.2V20h-2.4V9.4l-4.2 4.2-1.8-1.8z" fill="currentColor"/>
@@ -2099,7 +2088,7 @@ const DOCS = {"generated": "2026-12-04", "exams": [{"id": "exam1", "label": "ส
     b.addEventListener('click', function () { showMain(b.getAttribute('data-main'), true); });
   });
 
-  // ---- course-evaluation popup ----
+  // ---- course-evaluation popup (removed) ----
   (function () {
     var modal = document.getElementById('evalModal');
     if (!modal) return;
