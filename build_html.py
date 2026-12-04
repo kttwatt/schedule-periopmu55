@@ -2123,7 +2123,7 @@ def build_html(course, sessions, homework, notes):
         for meta in FORMAT_META.values()
     ) + '<span class="pill fmt-cancelled">เลื่อน</span>'
 
-    title = "Periop-mu55-schedule"
+    title = "Perioperative MU 55"
     DESC = "ตารางเรียน · เอกสารรายวิชา · สมุดเพื่อน — พยคร 627 การพยาบาลศัลยศาสตร์ ม.มหิดล"
     homework_html = render_homework(homework, notes)
     docs = load_docs()
@@ -2138,12 +2138,12 @@ def build_html(course, sessions, homework, notes):
 <meta name="referrer" content="no-referrer">
 <meta name="description" content="{DESC}">
 <meta property="og:type" content="website">
-<meta property="og:site_name" content="Periop-mu55-schedule">
-<meta property="og:title" content="Periop-mu55-schedule">
+<meta property="og:site_name" content="{esc(title)}">
+<meta property="og:title" content="{esc(title)}">
 <meta property="og:description" content="{DESC}">
 <meta property="og:url" content="https://kttwatt.github.io/schedule-periopmu55/">
 <meta name="twitter:card" content="summary">
-<meta name="twitter:title" content="Periop-mu55-schedule">
+<meta name="twitter:title" content="{esc(title)}">
 <meta name="twitter:description" content="{DESC}">
 <title>{esc(title)}</title>
 <script data-goatcounter="https://periopmu55.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
@@ -2152,7 +2152,7 @@ def build_html(course, sessions, homework, notes):
 <body>
   <div class="container">
     <header class="course-header">
-      <div class="header-brand">Periop-mu55-schedule</div>
+      <div class="header-brand">{esc(title)}</div>
       <div class="header-program">{esc(course.get('program'))}</div>
       {period_html}
     </header>
